@@ -1,0 +1,37 @@
+Here's the JSON structure with realistic and contextually appropriate values for a single aircraft incident:
+
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Icing",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types; ATC Issue.All Types; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "Flight Crew.Diverted; Flight Crew.Overcame Equipment Problem; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During climb at 10;000 ft near the ZZZZZ intersection; the left engine failed. The plane abruptly turned and dove about 400 ft before I got manual control of it and returned to course & altitude. The FO was just returning from the lav. When he was settled; I asked him to fly while I ran the QRH. We informed ATC of our nav issue and apologized for the temporary altitude deviation. Cause was left engine failure. No recommendations to mitigate."
+}
+```
+
+Here's a breakdown of the values chosen for each field:
+
+- **Flight Conditions**: IMC (Instrument Meteorological Conditions)
+- **Weather Elements / Visibility**: Rain and Icing
+- **Light**: Night
+- **Aircraft Operator**: Air Carrier
+- **Flight Plan**: IFR (Instrument Flight Rules)
+- **Mission**: Passenger
+- **Flight Phase**: Climb and Cruise
+- **Route In Use**: Vectors
+- **Airspace**: Class C

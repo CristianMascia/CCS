@@ -1,0 +1,7 @@
+strict digraph {
+"Cabin Activity.Safety Related Duties";
+"Primary Problem.ATC Equipment / Nav Facility / Buildings";
+"Flight Plan.IFR";
+"Cabin Activity.Safety Related Duties" -> "Primary Problem.ATC Equipment / Nav Facility / Buildings";
+"Cabin Activity.Safety Related Duties" -> "Flight Plan.IFR";
+}

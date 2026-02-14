@@ -1,0 +1,16 @@
+strict digraph {
+"Qualification.Flight Crew.Air Transport Pilot (ATP)";
+"Flight Plan.IFR";
+"Result.Flight Crew.Inflight Shutdown";
+"Function.Air Traffic Control.Instructor";
+"Light.Dusk";
+"Qualification.Flight Crew.Air Transport Pilot (ATP)" -> "Flight Plan.IFR";
+"Qualification.Flight Crew.Air Transport Pilot (ATP)" -> "Result.Flight Crew.Inflight Shutdown";
+"Qualification.Flight Crew.Air Transport Pilot (ATP)" -> "Light.Dusk";
+"Flight Plan.IFR" -> "Function.Air Traffic Control.Instructor";
+"Result.Flight Crew.Inflight Shutdown" -> "Qualification.Flight Crew.Air Transport Pilot (ATP)";
+"Function.Air Traffic Control.Instructor" -> "Light.Dusk";
+"Light.Dusk" -> "Function.Air Traffic Control.Instructor";
+"Light.Dusk" -> "Flight Plan.IFR";
+"Light.Dusk" -> "Result.Flight Crew.Inflight Shutdown";
+}

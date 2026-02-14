@@ -1,0 +1,30 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Weather Elements / Visibility.Rain";
+	"Weather Elements / Visibility.Thunderstorm" -> "Aircraft Operator.Air Carrier";
+	"Weather Elements / Visibility.Thunderstorm" -> "Mission.Passenger";
+	"Weather Elements / Visibility.Thunderstorm" -> "Flight Phase.Final Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.General.None Reported / Taken";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Weather";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Aircraft";
+	"Weather Elements / Visibility.Rain" -> "Mission.Passenger";
+	"Weather Elements / Visibility.Rain" -> "Flight Phase.Final Approach";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Weather";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Weather";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Phase.Final Approach" -> "Primary Problem.Weather";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.General.None Reported / Taken";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Aircraft";
+	"Result.General.None Reported / Taken" -> "Primary Problem.Aircraft";
+	"Primary Problem.Weather" -> "Mission.Passenger";
+	"Primary Problem.Weather" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Primary Problem.Weather" -> "Result.General.None Reported / Taken";
+	"Primary Problem.Weather" -> "Primary Problem.Aircraft";
+}

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Deviation - Track/Heading.All Types",
+    "Result": "Flight Crew.Diverted; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Weather",
+    "Human Factors": "Confusion; Situational Awareness",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The aircraft encountered severe icing conditions during takeoff, leading to a sudden loss of lift. The pilot attempted to abort the takeoff but overshot the runway, resulting in a severe ground excursion. The aircraft suffered significant damage, and the flight crew made an emergency landing at an alternate airport. The incident was attributed to the weather conditions and the pilot's confusion regarding the aircraft's handling during icing conditions."
+}

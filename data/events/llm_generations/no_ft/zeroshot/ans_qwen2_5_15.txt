@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain;Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb;Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical;Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Flight Cancelled / Delayed;General.None Reported / Taken",
+    "Contributing Factors / Situations": "Weather;Human Factors;Procedure",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction;Time Pressure",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During the night VFR cargo flight, the aircraft encountered heavy rain and turbulence. The pilot was focused on navigating through the storm and maintaining the flight plan. However, due to the deteriorating visibility and the pilot's distraction from managing the weather conditions, the aircraft crossed a restricted altitude without realizing it. This led to a critical equipment failure, likely exacerbated by the stress of the situation. The crew immediately took evasive action and descended below the restricted altitude, but the delay caused a significant delay in the flight schedule. No immediate action was required on the ground, and the flight was ultimately cancelled to ensure safety."
+}
+```
+
+This JSON structure provides a comprehensive summary of an aircraft incident, including the relevant details and a realistic narrative based on the given parameters.

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Personal",
+    "Flight Plan": "VFR",
+    "Mission": "Training",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.FAR; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Evacuated; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Distraction; Human-Machine Interface; Situational Awareness",
+    "Function": "Flight Crew.Instructor; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Flight Instructor",
+    "Narrative": "The aircraft experienced a critical malfunction during the initial climb phase, resulting in a deviation from the flight plan. The crew's improper operation of the aircraft led to a loss of situational awareness, contributing to the incident."
+}

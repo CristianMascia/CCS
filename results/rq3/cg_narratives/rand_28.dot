@@ -1,0 +1,15 @@
+strict digraph {
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Aircraft Operator.Recreational / Hobbyist (UAS)";
+"Anomaly.Deviation / Discrepancy - Procedural.Maintenance";
+"Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Deviation - Speed.All Types";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor" -> "Aircraft Operator.Recreational / Hobbyist (UAS)";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor" -> "Anomaly.Deviation - Speed.All Types";
+"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Deviation / Discrepancy - Procedural.Maintenance" -> "Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Deviation / Discrepancy - Procedural.Maintenance" -> "Anomaly.Deviation - Speed.All Types";
+"Anomaly.Deviation / Discrepancy - Procedural.Maintenance" -> "Aircraft Operator.Recreational / Hobbyist (UAS)";
+"Qualification.Air Traffic Control.Fully Certified" -> "Anomaly.Deviation - Speed.All Types";
+"Qualification.Air Traffic Control.Fully Certified" -> "Aircraft Operator.Recreational / Hobbyist (UAS)";
+}

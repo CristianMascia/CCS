@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Flight Cancelled / Delayed; General.Maintenance Action",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "During the pre-flight briefing, the captain noted the forecasted thunderstorms but decided to proceed with the cargo delivery due to tight schedules. As the aircraft took off, heavy rain and low visibility began to affect the flight. The first officer, distracted by the weather, failed to notice the crossing restriction on the radar display. This led to the aircraft overshooting its intended path, crossing into restricted airspace. The air traffic controller issued a new clearance, but it was too late to avoid the situation. The aircraft had to perform a go-around and land at the nearest airport, causing significant delays and requiring maintenance checks upon landing."
+}

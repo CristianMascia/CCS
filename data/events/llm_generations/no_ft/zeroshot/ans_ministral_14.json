@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Turbulence; Windshear",
+    "Light": "Dusk",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class B",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Deviation - Altitude.Overshoot; Deviation - Speed.All Types",
+    "Result": "Flight Crew.Diverted; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Situational Awareness; Time Pressure",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The aircraft was operating in Instrument Meteorological Conditions (IMC) with visibility reduced due to turbulence and windshear. As the aircraft entered the initial climb phase, the crew encountered unexpected wind shear leading to a deviation from the planned altitude and speed. The captain, attempting to correct the situation, misinterpreted the aircraft's attitude, resulting in an overshoot during the initial approach. The crew had to execute a go-around to avoid a potential stall on final approach. The captain's situational awareness was compromised due to the high workload from the unexpected conditions, and the time pressure to maintain the flight profile contributed to the incident. The aircraft was diverted to an alternate airport, and no significant damage occurred to the aircraft or passengers."
+}

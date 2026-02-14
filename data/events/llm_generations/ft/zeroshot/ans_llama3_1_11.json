@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Aircraft.Equipment Problem Dissipated",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "At 10:45, while climbing to 35,000 ft, the aircraft encountered severe icing conditions. The captain, a seasoned pilot with over 5,000 hours of experience, failed to properly configure the aircraft's de-icing system, leading to a loss of control. The crew executed a go-around, but the aircraft sustained significant damage, resulting in the cancellation of the flight and the evacuation of all passengers. The incident highlights the importance of proper de-icing procedures and crew resource management."
+}

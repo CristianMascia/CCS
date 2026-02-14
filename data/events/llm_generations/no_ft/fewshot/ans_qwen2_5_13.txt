@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "",
+    "Cabin Activity": "",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Ground Event/Encounter.Weather / Turbulence; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "General.None Reported / Taken; Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Regained Aircraft Control; Flight Crew.Took Evasive Action",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Situational Awareness; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the VFR approach to runway 30L at JFK, the weather conditions included heavy rain and a thunderstorm. The flight crew encountered severe turbulence and gusty winds, causing the aircraft to deviate from the assigned altitude and track. The captain decided to execute a go-around due to the unexpected turbulence and poor visibility. After regaining control, the aircraft resumed the approach and landed safely. The primary cause was the severe weather conditions, which led to turbulence and gusty winds. The crew was distracted by the weather and under time pressure to complete the approach, leading to the deviations. Suggestions include enhancing situational awareness training and ensuring the flight plan accounts for potential weather-related issues."
+}
+```
+
+This JSON structure provides a detailed report of an aircraft incident based on the given dataset, including all relevant fields and values.

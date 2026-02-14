@@ -1,0 +1,22 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Took Evasive Action";
+	"Light.Daylight" -> "Result.Flight Crew.Took Evasive Action";
+	"Light.Daylight" -> "Human Factors.Situational Awareness";
+	"Light.Daylight" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Took Evasive Action";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Flight Crew.Took Evasive Action";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Plan.VFR" -> "Result.Flight Crew.Took Evasive Action";
+	"Flight Plan.VFR" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Plan.VFR" -> "Primary Problem.Aircraft";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Took Evasive Action";
+	"Primary Problem.Aircraft" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Flight Phase.Cruise" -> "Human Factors.Situational Awareness";
+	"Flight Phase.Cruise" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+}

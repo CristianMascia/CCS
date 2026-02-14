@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "Failed; Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Airspace Structure; Human Factors; Software and Automation",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Confusion",
+    "Function": "Flight Crew.First Officer; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "Approaching the departure gate, the crew began the preflight checks. During the final walkaround, the captain noticed an unusual vibration from engine #3. The crew decided to start the engine in the taxiway to further diagnose the issue. Upon starting, the engine did not seem to be running smoothly. The crew attempted to troubleshoot the problem, but the engine continued to misbehave. The crew decided to abort the takeoff and request a go-around. After the go-around, the engine issue became apparent, and the crew decided to safely divert to the nearest airport. During the diversion, the crew overcame the equipment problem and successfully landed the aircraft safely."
+}

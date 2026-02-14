@@ -1,0 +1,8 @@
+strict digraph "" {
+	"Primary Problem.Human Factors" -> "Human Factors.Communication Breakdown";
+	"Primary Problem.Human Factors" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Human Factors" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+	"Human Factors.Communication Breakdown" -> "Human Factors.Situational Awareness";
+	"Human Factors.Communication Breakdown" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+	"Human Factors.Situational Awareness" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+}

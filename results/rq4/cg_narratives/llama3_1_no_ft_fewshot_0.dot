@@ -1,0 +1,8 @@
+strict digraph "" {
+	"Problem.Malfunctioning" -> "Human Factors.Situational Awareness";
+	"Problem.Malfunctioning" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Problem.Malfunctioning" -> "Result.Flight Crew.Took Evasive Action";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Flight Crew.Took Evasive Action";
+}

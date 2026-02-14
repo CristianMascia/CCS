@@ -1,0 +1,27 @@
+Here's a JSON object representing a single aircraft incident:
+
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Turbulence; Icing",
+    "Light": "Dusk",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation / Discrepancy - Procedural.Clearance",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Software and Automation",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine",
+    "Narrative": "During initial climb; the aircraft experienced a sudden loss of power due to a faulty engine. The pilot flying executed a go-around and the pilot not flying took control of the aircraft. After regaining control, the pilots continued to the destination with the remaining engine power."
+}
+```
+
+This JSON object populates the fields with realistic and contextually appropriate values based on all the rules above for a single aircraft incident.

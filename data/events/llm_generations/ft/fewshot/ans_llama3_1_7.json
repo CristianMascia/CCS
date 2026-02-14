@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor; Deviation / Discrepancy - Procedural.Clearance",
+    "Result": "Flight Crew.Landed in Emergency Condition; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Confusion; Distraction",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Instrument",
+    "Narrative": "The aircraft experienced a malfunction during the initial climb phase, resulting in a critical failure of the aircraft's equipment. The crew's distraction and confusion contributed to the incident. The aircraft was landed in an emergency condition, and the crew took evasive action to prevent further damage."
+}

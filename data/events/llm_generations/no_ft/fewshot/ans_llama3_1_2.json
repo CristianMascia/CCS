@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "Flight Crew.Overcame Equipment Problem; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.First Officer; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "As a new Captain; on my first trip as Pilot in Command; we received notice of DG to be loaded on our aircraft; for this flight. I reviewed the procedures for this; from the FOM; to be prepared for what I needed to do. Prior to push; I received the final dangerous goods summary\"; and sent a misc code of \"DG\"; to confirm the receipt. However; instead of receiving the \"FINAL DG ACK\" message; I received the same \" final dangerous goods summary\" message. I sent the same \"DG\" misc. code; and again; received the same \"final dangerous goods summary\" message. At this point; I realized I was using an incorrect misc. code. I then sent the proper acknowledgement code; and promptly received the\" FINAL DG ACK\" message. Although I had sent the incorrect acknowledgement code prior to push back; by the time I sent the proper misc. code; we had begun to push back."
+}

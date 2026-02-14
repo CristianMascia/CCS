@@ -1,0 +1,22 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Aircraft.Aircraft Damaged";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Aircraft";
+	"Result.Aircraft.Aircraft Damaged" -> "Primary Problem.Aircraft";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Rain" -> "Result.Aircraft.Aircraft Damaged";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Aircraft";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Took Evasive Action" -> "Result.Aircraft.Aircraft Damaged";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Result.Aircraft.Aircraft Damaged";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Mission.Passenger" -> "Result.Aircraft.Aircraft Damaged";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Flight Phase.Final Approach" -> "Result.Aircraft.Aircraft Damaged";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Aircraft.Aircraft Damaged";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Flight Crew.Took Evasive Action";
+}

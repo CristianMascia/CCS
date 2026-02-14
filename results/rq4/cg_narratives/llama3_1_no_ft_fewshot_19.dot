@@ -1,0 +1,6 @@
+strict digraph "" {
+	"Light.Daylight" -> "Primary Problem.Human Factors";
+	"Mission.Passenger" -> "Primary Problem.Human Factors";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Result.General.None Reported / Taken" -> "Primary Problem.Human Factors";
+}

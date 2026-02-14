@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Turbulence; Windshear",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Ground Event/Encounter.Aircraft",
+    "Result": "Flight Crew.Diverted; Flight Crew.Landed in Emergency Condition; Air Traffic Control.Issued New Clearance; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Airspace Structure",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During the initial climb, our aircraft encountered severe turbulence and windshear. Despite the captain's attempts to stabilize the aircraft, we lost control. The crew attempted to regain control, but the aircraft began to descend rapidly. We were unable to maintain altitude and the wings struck the ground, causing a significant impact. The aircraft slid for a considerable distance, coming to a halt near the runway. The crew managed to evacuate all passengers safely. The aircraft sustained extensive damage, and the flight was diverted to the nearest airport for emergency landing."
+}

@@ -1,0 +1,27 @@
+Here is the expected JSON structure with populated fields for a single aircraft incident:
+
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Icing;Thunderstorm",
+  "Light": "Night",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Initial Climb;Climb",
+  "Route In Use": "Vectors",
+  "Airspace": "Class C",
+  "Problem": "Malfunctioning",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical;Flight Deck/Cabin/Aircraft Event.Illness / Injury",
+  "Result": "Flight Crew.Landed in Emergency Condition;Air Traffic Control.Issued New Clearance",
+  "Contributing Factors / Situations": "Aircraft;Human Factors",
+  "Primary Problem": "Human Factors",
+  "Human Factors": "Communication Breakdown;Fatigue",
+  "Function": "Flight Crew.Captain",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+  "Narrative": "At 23:45, the aircraft encountered severe icing conditions while climbing through 10,000 ft. The crew reported a loss of engine power, and the aircraft began to descend rapidly. Despite efforts to regain control, the plane crashed into a wooded area, resulting in significant damage and injuries to the passengers and crew. The investigation revealed that the crew's failure to properly monitor the aircraft's systems and their reliance on inadequate weather forecasts contributed to the accident. The primary cause was human factors, specifically communication breakdown and fatigue."
+}
+```
+
+This JSON structure includes all the required fields with realistic and contextually appropriate values based on the provided rules and guidelines. The narrative provides a detailed and objective description of the aircraft incident, highlighting the sequence of events, root causes, and final impact.

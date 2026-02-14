@@ -1,0 +1,14 @@
+strict digraph {
+"Result.Air Traffic Control.Issued New Clearance";
+"Anomaly.ATC Issue.All Types";
+"Human Factors.Physiological - Other";
+"Anomaly.Ground Excursion.Taxiway";
+"Result.Air Traffic Control.Issued New Clearance" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.ATC Issue.All Types" -> "Result.Air Traffic Control.Issued New Clearance";
+"Human Factors.Physiological - Other" -> "Result.Air Traffic Control.Issued New Clearance";
+"Human Factors.Physiological - Other" -> "Anomaly.ATC Issue.All Types";
+"Human Factors.Physiological - Other" -> "Anomaly.Ground Excursion.Taxiway";
+"Anomaly.Ground Excursion.Taxiway" -> "Human Factors.Physiological - Other";
+"Anomaly.Ground Excursion.Taxiway" -> "Result.Air Traffic Control.Issued New Clearance";
+"Anomaly.Ground Excursion.Taxiway" -> "Anomaly.ATC Issue.All Types";
+}

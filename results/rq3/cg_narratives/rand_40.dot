@@ -1,0 +1,9 @@
+strict digraph {
+"Anomaly.Inflight Event/Encounter.Object";
+"Flight Plan.VFR";
+"Cabin Activity.Safety Related Duties";
+"Weather Elements / Visibility.Turbulence";
+"Anomaly.Inflight Event/Encounter.Object" -> "Flight Plan.VFR";
+"Anomaly.Inflight Event/Encounter.Object" -> "Cabin Activity.Safety Related Duties";
+"Cabin Activity.Safety Related Duties" -> "Weather Elements / Visibility.Turbulence";
+}

@@ -1,0 +1,15 @@
+strict digraph "" {
+	"Aircraft Operator.Personal" -> "Mission.Ferry / Re-Positioning";
+	"Aircraft Operator.Personal" -> "Flight Phase.Cruise";
+	"Aircraft Operator.Personal" -> "Result.Aircraft.Equipment Problem Dissipated";
+	"Aircraft Operator.Personal" -> "Human Factors.Human-Machine Interface";
+	"Mission.Ferry / Re-Positioning" -> "Flight Phase.Cruise";
+	"Mission.Ferry / Re-Positioning" -> "Result.Aircraft.Equipment Problem Dissipated";
+	"Mission.Ferry / Re-Positioning" -> "Human Factors.Human-Machine Interface";
+	"Mission.Ferry / Re-Positioning" -> "Human Factors.Fatigue";
+	"Flight Phase.Cruise" -> "Human Factors.Human-Machine Interface";
+	"Flight Phase.Cruise" -> "Human Factors.Fatigue";
+	"Result.Aircraft.Equipment Problem Dissipated" -> "Human Factors.Human-Machine Interface";
+	"Result.Aircraft.Equipment Problem Dissipated" -> "Human Factors.Fatigue";
+	"Human Factors.Fatigue" -> "Human Factors.Human-Machine Interface";
+}

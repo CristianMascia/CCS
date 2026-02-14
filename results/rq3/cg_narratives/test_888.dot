@@ -1,0 +1,22 @@
+strict digraph "" {
+	"Light.Daylight" -> "Flight Plan.VFR";
+	"Light.Daylight" -> "Flight Phase.Final Approach";
+	"Light.Daylight" -> "Primary Problem.Human Factors";
+	"Light.Daylight" -> "Human Factors.Confusion";
+	"Flight Plan.VFR" -> "Flight Phase.Final Approach";
+	"Flight Plan.VFR" -> "Primary Problem.Human Factors";
+	"Flight Plan.VFR" -> "Human Factors.Confusion";
+	"Flight Plan.VFR" -> "Mission.Passenger";
+	"Flight Phase.Final Approach" -> "Primary Problem.Human Factors";
+	"Flight Phase.Final Approach" -> "Human Factors.Confusion";
+	"Flight Phase.Final Approach" -> "Airspace.Class D";
+	"Primary Problem.Human Factors" -> "Human Factors.Confusion";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Human Factors";
+	"Aircraft Operator.Air Carrier" -> "Human Factors.Confusion";
+	"Aircraft Operator.Air Carrier" -> "Airspace.Class D";
+	"Airspace.Class D" -> "Primary Problem.Human Factors";
+	"Airspace.Class D" -> "Human Factors.Confusion";
+	"Mission.Passenger" -> "Flight Phase.Final Approach";
+	"Mission.Passenger" -> "Primary Problem.Human Factors";
+	"Mission.Passenger" -> "Human Factors.Confusion";
+}

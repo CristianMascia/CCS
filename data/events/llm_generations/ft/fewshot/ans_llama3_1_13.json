@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Thunderstorm",
+    "Light": "Dusk",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Maintenance Action; Flight Crew.Regained Aircraft Control; Flight Crew.Took Evasive Action",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "Flight crew experienced a critical system failure during initial climb in IMC conditions. The captain took control of the aircraft and initiated a go-around, while the first officer worked to troubleshoot the issue. The crew successfully regained control of the aircraft and continued to the destination without further incident."
+}

@@ -1,0 +1,14 @@
+strict digraph {
+"Anomaly.Ground Excursion.Runway";
+"Flight Conditions.Marginal";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Result.Air Traffic Control.Provided Assistance";
+"Primary Problem.Weather";
+"Anomaly.Ground Excursion.Runway" -> "Flight Conditions.Marginal";
+"Anomaly.Ground Excursion.Runway" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor" -> "Primary Problem.Weather";
+"Result.Air Traffic Control.Provided Assistance" -> "Anomaly.Ground Excursion.Runway";
+"Result.Air Traffic Control.Provided Assistance" -> "Primary Problem.Weather";
+"Primary Problem.Weather" -> "Anomaly.Ground Excursion.Runway";
+"Primary Problem.Weather" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+}

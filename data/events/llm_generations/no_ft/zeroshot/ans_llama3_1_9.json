@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Icing",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb; Cruise; Descent",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Illness / Injury",
+    "Result": "Flight Crew.Landed in Emergency Condition; Aircraft.Equipment Problem Dissipated",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "At approximately 23:45 hours on January 1st, the crew of Flight 123, a commercial UAS aircraft, began their descent into Class C airspace. However, due to a malfunctioning instrument, the pilots experienced a loss of situational awareness, leading to a controlled descent into the terrain. The crew became reoriented and executed a go-around, but ultimately landed in an emergency condition. The aircraft suffered minor damage, but all passengers and crew were evacuated safely. The primary cause of the incident was attributed to human factors, specifically communication breakdown and fatigue. The crew's experience and qualification as air transport pilots contributed to their ability to respond effectively to the emergency."
+}

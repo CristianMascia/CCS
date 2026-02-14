@@ -1,0 +1,16 @@
+strict digraph {
+"Route In Use.Vectors";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Problem.Improperly Operated";
+"Cabin Activity.Safety Related Duties";
+"Qualification.Air Traffic Control.Fully Certified";
+"Route In Use.Vectors" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Route In Use.Vectors" -> "Problem.Improperly Operated";
+"Route In Use.Vectors" -> "Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor" -> "Cabin Activity.Safety Related Duties";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor" -> "Problem.Improperly Operated";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor" -> "Qualification.Air Traffic Control.Fully Certified";
+"Cabin Activity.Safety Related Duties" -> "Route In Use.Vectors";
+"Qualification.Air Traffic Control.Fully Certified" -> "Problem.Improperly Operated";
+"Qualification.Air Traffic Control.Fully Certified" -> "Cabin Activity.Safety Related Duties";
+}

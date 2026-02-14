@@ -1,0 +1,13 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.General.None Reported / Taken";
+	"Light.Daylight" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Phase.Final Approach" -> "Primary Problem.Aircraft";
+}

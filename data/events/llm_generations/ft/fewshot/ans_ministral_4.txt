@@ -1,0 +1,25 @@
+Certainly! Below is a structured JSON output based on the provided dataset columns for a single aircraft incident, with contextually appropriate values:
+
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Inflight Event/Encounter.Aircraft",
+    "Result": "General.None Reported / Taken; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "We were taking off on Runway 35 in an airport with a 15 kt headwind during a night takeoff in IMC conditions. The aircraft had recently received a maintenance check but the crew experienced a malfunction with the right engine. The ITT on the right engine spiked quickly and reached the temperature limit at about 800 ft-lbs of thrust, which was approximately 150 fewer than the performance calculations. The captain took control of the throttles and decided to abort the takeoff after observing the engine's malfunction. The crew managed to bring the aircraft to a stop safely without using reverse thrust, ensuring the safety of passengers and crew."
+}
+```

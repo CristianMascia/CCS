@@ -1,0 +1,22 @@
+strict digraph {
+"Result.Aircraft.Aircraft Damaged";
+"Qualification.Flight Attendant.Current";
+"Mission.Personal";
+"Function.Air Traffic Control.Approach";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Flight Conditions.IMC";
+"Result.Aircraft.Aircraft Damaged" -> "Qualification.Flight Attendant.Current";
+"Result.Aircraft.Aircraft Damaged" -> "Function.Air Traffic Control.Approach";
+"Result.Aircraft.Aircraft Damaged" -> "Mission.Personal";
+"Qualification.Flight Attendant.Current" -> "Result.Aircraft.Aircraft Damaged";
+"Mission.Personal" -> "Qualification.Flight Attendant.Current";
+"Mission.Personal" -> "Function.Air Traffic Control.Approach";
+"Mission.Personal" -> "Result.Aircraft.Aircraft Damaged";
+"Function.Air Traffic Control.Approach" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Function.Air Traffic Control.Approach" -> "Qualification.Flight Attendant.Current";
+"Function.Air Traffic Control.Approach" -> "Mission.Personal";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met" -> "Function.Air Traffic Control.Approach";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met" -> "Mission.Personal";
+"Flight Conditions.IMC" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Flight Conditions.IMC" -> "Mission.Personal";
+}

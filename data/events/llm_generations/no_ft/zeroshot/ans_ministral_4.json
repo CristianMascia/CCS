@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Inflight Event/Encounter.Weather / Turbulence; Deviation - Speed.All Types",
+    "Result": "Aircraft.Aircraft Damaged; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Fatigue; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The flight was scheduled to land at a busy international airport during nighttime in IMC conditions. The crew encountered severe turbulence and thunderstorms en route, causing the aircraft to experience significant buffeting and airframe damage. Despite the adverse weather, the captain and first officer attempted to maintain control, but the aircraft's wings were damaged, leading to a loss of lift. The crew successfully executed a go-around and landed in an emergency condition at an alternative airport. The aircraft sustained moderate damage, and the flight was delayed. The incident was attributed to the severe weather conditions and the crew's fatigue, highlighting the importance of crew rest and situational awareness under adverse conditions."
+}

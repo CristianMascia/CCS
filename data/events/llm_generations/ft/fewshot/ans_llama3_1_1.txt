@@ -1,0 +1,27 @@
+Here's an example of a JSON object representing a single aircraft incident:
+
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb; Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class A; Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Ground Event/Encounter.Aircraft; Ground Event/Encounter.Ground Strike - Aircraft",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Landed in Emergency Condition; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction; Time Pressure; Troubleshooting; Workload",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "The aircraft experienced a critical failure of the number one engine during initial climb. The pilots immediately initiated the QRH checklist and notified air traffic control of the emergency. Due to the severity of the situation, the flight was cancelled and the aircraft was diverted to the nearest airport. Upon landing, the pilots and passengers were safely evacuated, and the aircraft was inspected for damage. The primary cause of the incident was determined to be a faulty engine component, which was likely due to inadequate maintenance practices."
+}
+```
+
+This JSON object includes all the required fields and provides a detailed description of the incident, including the flight conditions, weather elements, aircraft operator, flight plan, mission, flight phase, route in use, airspace, problem, cabin activity, anomaly, result, contributing factors, primary problem, human factors, function, qualification, and narrative.

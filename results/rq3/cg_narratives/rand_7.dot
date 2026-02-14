@@ -1,0 +1,14 @@
+strict digraph {
+"Cabin Activity.Safety Related Duties";
+"Anomaly.Aircraft Equipment.Critical";
+"Function.Flight Attendant.Flight Attendant (On Duty)";
+"Function.Ground Personnel.Ramp";
+"Aircraft Operator.Fractional";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Aircraft Equipment.Critical";
+"Cabin Activity.Safety Related Duties" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+"Cabin Activity.Safety Related Duties" -> "Aircraft Operator.Fractional";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Anomaly.Aircraft Equipment.Critical";
+"Function.Ground Personnel.Ramp" -> "Cabin Activity.Safety Related Duties";
+"Aircraft Operator.Fractional" -> "Function.Ground Personnel.Ramp";
+"Aircraft Operator.Fractional" -> "Anomaly.Aircraft Equipment.Critical";
+}

@@ -1,0 +1,11 @@
+strict digraph {
+"Mission.Photo Shoot / Video";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Function.Ground Personnel.Ramp";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Mission.Photo Shoot / Video" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met" -> "Mission.Photo Shoot / Video";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met" -> "Function.Ground Personnel.Ramp";
+"Function.Ground Personnel.Ramp" -> "Mission.Photo Shoot / Video";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Function.Ground Personnel.Ramp";
+}

@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "VFR",
+    "Mission": "Personal",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Less Severe; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance; Deviation / Discrepancy - Procedural.FAR",
+    "Result": "General.Maintenance Action; Flight Crew.Diverted; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Procedure",
+    "Human Factors": "Communication Breakdown; Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "Approaching the destination airport for a personal flight, we encountered unexpected turbulence on the Initial Approach segment. The aircraft's autopilot disengaged, and control was handed over to the pilot. During the final approach, the aircraft experienced a sudden speed variation, causing the autopilot to disengage again. The pilot attempted to regain control but encountered difficulty due to the turbulent conditions. A deviation from the designated clearance was detected by ATC, leading the controller to issue a new clearance. The pilot successfully overcame the equipment problem and executed a go-around, diverting to a nearby airport for maintenance actions. The aircraft was inspected, and the problem was attributed to a malfunctioning speed control system, which was subsequently repaired."
+}
+```

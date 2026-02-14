@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "Marginal",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Deviation - Altitude.Crossing Restriction Not Met; Deviation / Discrepancy - Procedural.Clearance",
+    "Result": "Flight Crew.Diverted; Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "At FL320, the aircraft experienced a sudden loss of engine power and an audible bang. The ECAM displayed ENG1 STALL, indicating a stall condition. The first officer attempted to troubleshoot and regain control, but the engine continued to malfunction. The captain initiated a priority landing at the nearest suitable airport, ZZZ. Despite the malfunction, the aircraft was able to make a safe landing, but the crew was concerned about the safety of the passengers. Maintenance was notified post-landing to investigate the cause of the engine failure."
+}
+```

@@ -1,0 +1,23 @@
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Icing; Thunderstorm",
+  "Light": "Night",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Takeoff / Launch; Initial Climb",
+  "Route In Use": "Direct",
+  "Airspace": "Class B",
+  "Problem": "Failed",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+  "Result": "Flight Crew.Diverted; General.Evacuated",
+  "Contributing Factors / Situations": "Aircraft; Weather",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Fatigue; Situational Awareness",
+  "Function": "Flight Crew.Pilot Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "During nighttime takeoff, the aircraft encountered severe icing and thunderstorm conditions. The captain, feeling fatigued, missed the pre-takeoff checklist, leading to an improperly operated engine. Smoke began to fill the cockpit, and the crew became disoriented, unable to recognize the smoke as a fire. ATC issued priority landing vectors to the nearest airport. The crew executed an emergency landing and the aircraft was inspected by ARFF. Maintenance found that the engine had failed due to the icing, and the aircraft was grounded for repairs."
+}
+```

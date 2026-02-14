@@ -1,0 +1,3 @@
+strict digraph "" {
+	"Problem.Malfunctioning" -> "Anomaly.Inflight Event/Encounter.Fuel Issue";
+}

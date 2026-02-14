@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class D",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.None Reported / Taken; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Weather; Human Factors; Procedure",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Fatigue",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During the initial climb phase, the pilot encountered heavy rain and thunderstorms, reducing visibility and causing turbulence. The aircraft's altimeter malfunctioned due to the severe weather conditions, leading to a crossing restriction not met. The pilot became distracted trying to maintain altitude while dealing with the equipment issue. As a result, the aircraft executed a go-around maneuver to avoid potential collision with surrounding aircraft. The crew did not report any immediate issues but decided to land at the nearest airport to ensure safety."
+}
+```
+
+This JSON structure provides a comprehensive and realistic description of an aircraft incident based on the given parameters and values.

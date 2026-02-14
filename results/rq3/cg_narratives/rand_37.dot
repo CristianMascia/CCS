@@ -1,0 +1,10 @@
+strict digraph {
+"Anomaly.Deviation - Speed.All Types";
+"Anomaly.Ground Event/Encounter.Object";
+"Result.Aircraft.Aircraft Damaged";
+"Function.Ground Personnel.Ramp";
+"Anomaly.Deviation - Speed.All Types" -> "Anomaly.Ground Event/Encounter.Object";
+"Anomaly.Deviation - Speed.All Types" -> "Function.Ground Personnel.Ramp";
+"Result.Aircraft.Aircraft Damaged" -> "Anomaly.Deviation - Speed.All Types";
+"Result.Aircraft.Aircraft Damaged" -> "Function.Ground Personnel.Ramp";
+}

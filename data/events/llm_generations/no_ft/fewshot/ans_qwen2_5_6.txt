@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "",
+    "Cabin Activity": "",
+    "Anomaly": "Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Inflight Shutdown; Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Weather; Human Factors; Procedure",
+    "Primary Problem": "Weather",
+    "Human Factors": "Confusion; Situational Awareness; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the climb and cruise phases, the aircraft encountered heavy rain and thunderstorms. The weather conditions were severe, causing significant turbulence and intermittent loss of altitude. The captain and first officer were initially attempting to maintain their planned route and altitude. However, due to the deteriorating weather conditions, the aircraft began to deviate from the planned route and altitude restrictions. The turbulence became so severe that the autopilot disconnected, forcing the crew to hand-fly the aircraft. Despite these challenges, the crew managed to execute a go-around and attempt a missed approach, eventually landing the aircraft safely in an emergency condition. The final impact was that the aircraft sustained minor structural damage, and there were no injuries on board. The primary cause of the incident was the severe weather conditions, which led to confusion and situational awareness issues among the crew. Additionally, procedural errors and communication breakdowns further exacerbated the situation."
+}
+```
+
+This structured JSON output provides a comprehensive accident report based on the provided dataset columns, with realistic and contextually appropriate values.

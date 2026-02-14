@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "General.Maintenance Action; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "On the night of January 15th, a commercial airliner experienced a critical system failure while climbing through a thunderstorm. The crew reported that the aircraft's autopilot system had failed, and they were forced to manually control the plane. Despite their best efforts, the aircraft encountered severe turbulence, causing the passengers to experience discomfort. The crew successfully overcame the equipment problem by diverting to a nearby airport and performing an emergency landing. The passengers were evacuated safely, but the aircraft suffered significant damage."
+}

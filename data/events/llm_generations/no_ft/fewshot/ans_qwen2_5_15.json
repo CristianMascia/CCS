@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise; Descent; Initial Approach; Final Approach; Landing",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Fatigue",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Instrument",
+    "Narrative": "During the takeoff from runway YYX at AAA airport under IFR conditions, heavy rain and thunderstorms were present. The aircraft experienced a critical equipment failure during initial climb. The captain and first officer were focused on maintaining altitude and speed, but due to the distraction of the equipment failure and fatigue from the long flight, they encountered difficulty in maintaining the proper altitude. As the aircraft approached the crossing restriction, the autopilot system malfunctioned, causing the aircraft to deviate from the planned route. The pilots executed a go-around, but due to the distraction and fatigue, they were unable to regain control quickly. The flight was ultimately cancelled, and maintenance was required to address the critical equipment failure. The pilots regrouped and regained control, ensuring a safe descent and landing. The incident highlighted the importance of proper equipment checks and crew coordination in adverse weather conditions."
+}

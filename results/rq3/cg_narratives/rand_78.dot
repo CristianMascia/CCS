@@ -1,0 +1,12 @@
+strict digraph {
+"Function.Maintenance.Instructor";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Light.Dusk";
+"Anomaly.Aircraft Equipment.Less Severe";
+"Function.Maintenance.Instructor" -> "Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Function.Maintenance.Instructor";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Light.Dusk";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Light.Dusk" -> "Function.Maintenance.Instructor";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Function.Maintenance.Instructor";
+}

@@ -1,0 +1,12 @@
+strict digraph {
+"Result.Aircraft.Aircraft Damaged";
+"Problem.Malfunctioning";
+"Anomaly.Deviation - Speed.All Types";
+"Function.Air Traffic Control.Instructor";
+"Result.Aircraft.Aircraft Damaged" -> "Problem.Malfunctioning";
+"Problem.Malfunctioning" -> "Anomaly.Deviation - Speed.All Types";
+"Anomaly.Deviation - Speed.All Types" -> "Result.Aircraft.Aircraft Damaged";
+"Anomaly.Deviation - Speed.All Types" -> "Problem.Malfunctioning";
+"Function.Air Traffic Control.Instructor" -> "Result.Aircraft.Aircraft Damaged";
+"Function.Air Traffic Control.Instructor" -> "Problem.Malfunctioning";
+}

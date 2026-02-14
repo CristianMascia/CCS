@@ -1,0 +1,5 @@
+strict digraph {
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Result.Air Traffic Control.Provided Assistance";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met" -> "Result.Air Traffic Control.Provided Assistance";
+}

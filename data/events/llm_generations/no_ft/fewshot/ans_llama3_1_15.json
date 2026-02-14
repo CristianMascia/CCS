@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Taxi; Takeoff / Launch; Climb; Cruise; Descent; Initial Approach; Final Approach; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types; ATC Issue.All Types; Flight Deck/Cabin/Aircraft Event.Illness / Injury; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+    "Result": "General.Flight Cancelled / Delayed; General.Maintenance Action",
+    "Contributing Factors / Situations": "Aircraft; Airport; Airspace Structure; Company Policy; Equipment / Tooling; Environment - Non Weather Related; Human Factors; Software and Automation; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Confusion; Distraction; Fatigue; Human-Machine Interface; Physiological - Other; Situational Awareness; Time Pressure; Troubleshooting; Workload",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Private; Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "The aircraft experienced a critical failure of the left engine during the initial climb phase. The crew diverted to the nearest airport and landed safely. An investigation revealed that the failure was caused by a manufacturing defect in the engine's compressor wheel. The crew's situational awareness and communication skills were praised for their role in preventing a more serious incident."
+}

@@ -1,0 +1,13 @@
+strict digraph {
+"Primary Problem.Software and Automation";
+"Qualification.Flight Crew.Private";
+"Anomaly.Deviation - Altitude.Overshoot";
+"Result.Air Traffic Control.Provided Assistance";
+"Result.General.Maintenance Action";
+"Primary Problem.Software and Automation" -> "Qualification.Flight Crew.Private";
+"Qualification.Flight Crew.Private" -> "Result.Air Traffic Control.Provided Assistance";
+"Qualification.Flight Crew.Private" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Anomaly.Deviation - Altitude.Overshoot" -> "Qualification.Flight Crew.Private";
+"Result.Air Traffic Control.Provided Assistance" -> "Result.General.Maintenance Action";
+"Result.General.Maintenance Action" -> "Anomaly.Deviation - Altitude.Overshoot";
+}

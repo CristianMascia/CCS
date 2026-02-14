@@ -1,0 +1,27 @@
+Here's the expected JSON structure populated with realistic and contextually appropriate values for a single aircraft incident:
+
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Thunderstorm",
+    "Light": "Dusk",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Maintenance Action; Flight Crew.Regained Aircraft Control; Flight Crew.Took Evasive Action",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "Flight crew experienced a critical system failure during initial climb in IMC conditions. The captain took control of the aircraft and initiated a go-around, while the first officer worked to troubleshoot the issue. The crew successfully regained control of the aircraft and continued to the destination without further incident."
+}
+```
+
+Note that the values used are based on the provided examples and the rules outlined in the problem description. The `Flight Conditions` field is set to "IMC" (Instrument Meteorological Conditions) to reflect the instrument flight rules. The `Weather Elements / Visibility` field is set to "Icing; Thunderstorm" to reflect the presence of icing and thunderstorms in the area. The `Light` field is set to "Dusk" to reflect the time of day. The `Aircraft Operator` field is set to "Air Carrier" to reflect the type of aircraft operator. The `Flight Plan` field is set to "IFR" (Instrument Flight Rules) to reflect the type of flight plan. The `Mission` field is set to "Passenger" to reflect the purpose of the flight. The `Flight Phase` field is

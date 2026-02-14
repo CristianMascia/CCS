@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class D",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "General.None Reported / Taken; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Time Pressure",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial climb, the aircraft experienced an unexpected roll and pitch oscillation. The pilot observed that Engine 2's N1 RPM was fluctuating and the ECAM displayed 'Engine 2 Stall'. The aircraft was crossing the MVA of Class D airspace when the stall occurred, causing the aircraft to deviate from its assigned altitude. The pilot initiated a climb to regain altitude and control. The aircraft continued to exhibit unusual behavior, including a sudden drop in airspeed. The pilot executed the QRH procedures and managed to stabilize the aircraft. No further anomalies were reported, and the flight continued to the destination without further issues."
+}

@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction; Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During a cargo flight from XYZ to ABC, we encountered heavy rain and thunderstorms shortly after takeoff. The First Officer was handling the flight plan and navigation, while I was monitoring the instruments. As we climbed through the clouds, the autopilot started malfunctioning, and the aircraft began to deviate from our planned route. We observed that we were crossing a restricted altitude area without proper clearance. I immediately took control and executed a go-around to avoid potential conflicts with other aircraft. The First Officer was focused on trying to stabilize the aircraft's systems, but the situation was complex due to the weather and the malfunctioning equipment. We decided to divert to a nearby airport, where we were granted permission to land. Upon landing, we discovered that the autopilot system had failed completely, leading to a delay in our cargo delivery schedule."
+}

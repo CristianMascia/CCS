@@ -1,0 +1,22 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Landing";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Human Factors.Situational Awareness";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Flight Phase.Landing" -> "Primary Problem.Aircraft";
+	"Flight Phase.Landing" -> "Human Factors.Situational Awareness";
+	"Flight Phase.Landing" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Phase.Landing" -> "Result.Flight Crew.Took Evasive Action";
+	"Primary Problem.Aircraft" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Took Evasive Action";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Flight Phase.Landing";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Human Factors.Situational Awareness";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+}

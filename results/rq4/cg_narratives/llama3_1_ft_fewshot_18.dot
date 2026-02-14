@@ -1,0 +1,7 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Human Factors.Situational Awareness";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+}

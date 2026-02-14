@@ -1,0 +1,11 @@
+strict digraph {
+"Weather Elements / Visibility.Windshear";
+"Primary Problem.Human Factors";
+"Contributing Factors / Situations.Environment - Non Weather Related";
+"Cabin Activity.Safety Related Duties";
+"Weather Elements / Visibility.Windshear" -> "Primary Problem.Human Factors";
+"Primary Problem.Human Factors" -> "Contributing Factors / Situations.Environment - Non Weather Related";
+"Contributing Factors / Situations.Environment - Non Weather Related" -> "Weather Elements / Visibility.Windshear";
+"Cabin Activity.Safety Related Duties" -> "Primary Problem.Human Factors";
+"Cabin Activity.Safety Related Duties" -> "Contributing Factors / Situations.Environment - Non Weather Related";
+}

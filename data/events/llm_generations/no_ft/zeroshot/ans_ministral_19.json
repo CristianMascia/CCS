@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Evacuated; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Confusion; Situational Awareness",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "During the nighttime flight in IMC conditions, the aircraft encountered icing and thunderstorms. The captain misinterpreted the weather radar and entered the thunderstorm zone. The aircraft's pitot tubes were iced over, causing an improper airspeed indication. The crew did not recognize the false airspeed and continued to climb. The aircraft overshot its planned altitude and entered a steep descent at an unsafe speed. The pilot attempted to execute a go-around but misjudged the altitude, causing the aircraft to collide with the ground, resulting in extensive damage and evacuation of the passengers."
+}

@@ -1,0 +1,10 @@
+strict digraph {
+"Result.Aircraft.Equipment Problem Dissipated";
+"Flight Plan.IFR";
+"Function.Ground Personnel.Ramp";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Flight Plan.IFR";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Function.Ground Personnel.Ramp";
+"Flight Plan.IFR" -> "Function.Ground Personnel.Ramp";
+"Flight Plan.IFR" -> "Result.Aircraft.Equipment Problem Dissipated";
+"Function.Ground Personnel.Ramp" -> "Result.Aircraft.Equipment Problem Dissipated";
+}

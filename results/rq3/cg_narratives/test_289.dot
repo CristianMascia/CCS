@@ -1,0 +1,3 @@
+strict digraph "" {
+	"Contributing Factors / Situations.Human Factors" -> "Problem.Improperly Operated";
+}

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Descent",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "General.Evacuated; General.None Reported / Taken; Flight Crew.Diverted; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Communication Breakdown; Situational Awareness",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Flight Instructor",
+    "Narrative": "While on initial descent in VMC conditions, the aircraft encountered severe turbulence. The pilot flying reported a sudden change in the aircraft's attitude, causing the aircraft to become unstable and shake violently. The first officer tried to regain control but was unable to stabilize the aircraft. The crew communicated the situation to ATC and requested assistance. Despite the turbulence, the aircraft remained in control, but the crew decided to divert to the nearest suitable airport due to the safety concerns. The passengers were evacuated safely, and the aircraft landed without incident."
+}

@@ -1,0 +1,3 @@
+strict digraph "" {
+	"Problem.Malfunctioning" -> "Result.Flight Crew.Rejected Takeoff";
+}

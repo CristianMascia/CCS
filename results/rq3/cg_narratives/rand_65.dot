@@ -1,0 +1,12 @@
+strict digraph {
+"Function.Air Traffic Control.Enroute";
+"Flight Conditions.VMC";
+"Light.Night";
+"Function.Flight Crew.Pilot Flying";
+"Function.Air Traffic Control.Enroute" -> "Flight Conditions.VMC";
+"Function.Air Traffic Control.Enroute" -> "Function.Flight Crew.Pilot Flying";
+"Flight Conditions.VMC" -> "Function.Flight Crew.Pilot Flying";
+"Flight Conditions.VMC" -> "Light.Night";
+"Light.Night" -> "Function.Air Traffic Control.Enroute";
+"Light.Night" -> "Function.Flight Crew.Pilot Flying";
+}

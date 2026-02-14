@@ -1,0 +1,32 @@
+Here's the expected JSON structure with populated fields for a single aircraft incident:
+
+```json
+{
+  "Flight Conditions": "VMC",
+  "Weather Elements / Visibility": "Icing; Rain",
+  "Light": "Daylight",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Initial Climb; Climb",
+  "Route In Use": "Direct",
+  "Airspace": "Class B",
+  "Problem": "Failed",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+  "Result": "Flight Crew.Became Reoriented; Flight Crew.Took Evasive Action",
+  "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+  "Primary Problem": "Human Factors",
+  "Human Factors": "Situational Awareness; Workload",
+  "Function": "Flight Crew.First Officer; Flight Crew.Pilot Not Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "On Day 0 around XA:40pm local time; we were on the stadium visual to runway 29. We were turning from COPKO; which had an altitude crossing restriction of 700ft; to CHUMR. During our turn; ATC gave us a low altitude alert and advised we climb immediately. According to our instruments; we were at 650ft in the turn to cross CHUMR at 500ft. The FMS was loaded correctly and the snowflake was centered. The PAPIs were not operative. The captain was PF. He momentarily stopped the descent after the ATC alert and then continued for the runway. Both the captain and I have never done the approach before. In the gusty conditions; we momentarily dipped below published altitude even though we are dead center on the snowflake."
+}
+```
+
+This JSON structure reflects a plausible aircraft incident with the following details:
+
+* The flight conditions were Visual Meteorological Conditions (VMC) with icing and rain present.
+* The aircraft was operated by an Air Carrier and was following an Instrument Flight Rules (IFR) flight plan.
+* The mission was a passenger flight, and the flight phases involved initial climb and climb.
+* The route in use was a direct

@@ -1,0 +1,11 @@
+strict digraph {
+"Anomaly.Ground Incursion.Runway";
+"Function.Air Traffic Control.Approach";
+"Anomaly.ATC Issue.All Types";
+"Anomaly.Ground Event/Encounter.Ground Equipment Issue";
+"Anomaly.Ground Incursion.Runway" -> "Function.Air Traffic Control.Approach";
+"Anomaly.Ground Incursion.Runway" -> "Anomaly.Ground Event/Encounter.Ground Equipment Issue";
+"Function.Air Traffic Control.Approach" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.ATC Issue.All Types" -> "Anomaly.Ground Incursion.Runway";
+"Anomaly.ATC Issue.All Types" -> "Anomaly.Ground Event/Encounter.Ground Equipment Issue";
+}

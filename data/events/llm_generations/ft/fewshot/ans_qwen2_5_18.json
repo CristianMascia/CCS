@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Inflight Shutdown; Flight Crew.Landed in Emergency Condition; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction",
+    "Function": "Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial climb, the first officer noticed an unusual vibration in the cockpit. The aircraft's systems indicated a critical issue with the engine, specifically a malfunction in the fuel system. The first officer attempted to troubleshoot the issue using the checklist but found that the fuel pressure was dropping rapidly. The crew decided to divert to the nearest airport due to the critical nature of the situation. During the descent, the crew encountered turbulence, which added to their workload. The pilot-in-command took over the controls, and the first officer focused on managing the systems. Upon landing, the aircraft experienced a crosswind that caused it to veer off the runway slightly. The air traffic control provided assistance and directed the aircraft to a safe area. The flight was ultimately delayed, and maintenance actions were required to address the engine issue."
+}

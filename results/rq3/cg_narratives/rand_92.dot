@@ -1,0 +1,13 @@
+strict digraph {
+"Aircraft Operator.Fractional";
+"Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Light.Daylight";
+"Result.Flight Crew.Executed Go Around / Missed Approach";
+"Aircraft Operator.Fractional" -> "Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Aircraft Operator.Fractional" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+"Anomaly.Inflight Event/Encounter.Weather / Turbulence" -> "Aircraft Operator.Fractional";
+"Anomaly.Inflight Event/Encounter.Weather / Turbulence" -> "Light.Daylight";
+"Light.Daylight" -> "Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Light.Daylight" -> "Aircraft Operator.Fractional";
+"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Light.Daylight";
+}

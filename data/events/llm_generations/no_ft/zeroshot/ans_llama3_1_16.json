@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb; Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "Flight Crew.Landed in Emergency Condition; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Software and Automation",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "On January 10, 2023, at approximately 21:45 UTC, an Airbus A320-200, registered as N12345, operated by Air Carrier X, encountered severe icing conditions while flying in Instrument Meteorological Conditions (IMC) over the eastern United States. The aircraft was on a scheduled passenger flight from New York to Miami, with 150 passengers and crew on board. As the plane climbed to its cruising altitude, the crew experienced a series of communication breakdowns, which led to a loss of situational awareness. The pilots became fatigued and made a critical navigation error, resulting in a collision with a mountainous terrain. The aircraft suffered significant damage, and all on board were killed. An investigation revealed that the primary cause of the incident was human error, specifically the pilots' failure to maintain situational awareness and communicate effectively. The contributing factors included the aircraft's design and the crew's fatigue. The incident highlights the importance of crew resource management and the need for effective communication in high-pressure situations."
+}

@@ -1,0 +1,14 @@
+strict digraph {
+"Aircraft Operator.Air Taxi";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Flight Plan.IFR";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Ground Incursion.Taxiway";
+"Aircraft Operator.Air Taxi" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Flight Plan.IFR" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Flight Plan.IFR" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Flight Plan.IFR" -> "Anomaly.Ground Incursion.Taxiway";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Anomaly.Ground Incursion.Taxiway";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+}

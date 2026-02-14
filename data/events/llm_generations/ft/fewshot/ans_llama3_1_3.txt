@@ -1,0 +1,27 @@
+Here is a sample JSON structure for a single aircraft incident, populated with realistic and contextually appropriate values based on all the rules above:
+
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Icing; Rain",
+  "Light": "Dusk",
+  "Aircraft Operator": "Commercial Operator (UAS)",
+  "Flight Plan": "VFR",
+  "Mission": "Cargo / Freight / Delivery",
+  "Flight Phase": "Taxi; Takeoff / Launch; Climb; Cruise; Descent; Initial Approach; Final Approach; Landing",
+  "Route In Use": "Direct",
+  "Airspace": "Class C",
+  "Problem": "Failed",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft; Ground Event/Encounter.Fuel Issue; Inflight Event/Encounter.Aircraft; Inflight Event/Encounter.Fuel Issue",
+  "Result": "General.Maintenance Action",
+  "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+  "Primary Problem": "Human Factors",
+  "Human Factors": "Communication Breakdown; Human-Machine Interface; Situational Awareness",
+  "Function": "Flight Crew.Single Pilot",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Flight Instructor; Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "During a routine cargo delivery flight, the pilot experienced a loss of engine power due to a faulty fuel pump. The pilot was able to make an emergency landing and the aircraft was damaged but no one was injured."
+}
+```
+
+This example includes all the required fields and provides a detailed description of the incident, including the flight conditions, weather elements, aircraft operator, flight plan, mission, flight phase, route in use, airspace, problem, cabin activity, anomaly, result, contributing factors, primary problem, human factors, function, qualification, and a narrative of the incident.

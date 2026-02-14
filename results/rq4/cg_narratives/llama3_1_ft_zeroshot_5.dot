@@ -1,0 +1,7 @@
+strict digraph "" {
+	"Primary Problem.Aircraft" -> "Light.Daylight";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Flight Phase.Final Approach" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Aircraft";
+}

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types",
+    "Result": "Flight Crew.Took Evasive Action; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Fatigue",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "The aircraft was attempting a nighttime takeoff in IMC conditions with thunderstorm and turbulence. The pilot reported a critical equipment failure during the initial climb. The pilot attempted to take evasive action but the aircraft encountered severe turbulence, leading to a loss of control and a hard landing. The aircraft sustained significant damage, and the flight was cancelled due to the incident. The incident highlighted the importance of crew situational awareness and the need for better communication during critical phases of flight."
+}

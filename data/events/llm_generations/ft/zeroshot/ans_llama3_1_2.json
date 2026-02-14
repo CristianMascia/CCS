@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Climb; Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "General.Maintenance Action; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The aircraft was on a cargo delivery mission from New York to Chicago when it encountered icing conditions and turbulence. The crew reported a malfunctioning engine and initiated a descent to maintain safe altitude. After overhauling the equipment, the crew continued the flight and landed safely. The incident was attributed to human factors, including communication breakdown and fatigue, which contributed to the malfunctioning of the engine. The crew's ability to overcome the problem and maintain control of the aircraft prevented a more severe outcome."
+}

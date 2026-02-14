@@ -1,0 +1,23 @@
+Here's the JSON output for a single aircraft incident based on the provided dataset and examples:
+
+```json
+{
+  "Flight Conditions": "VMC",
+  "Weather Elements / Visibility": "Icing; Rain",
+  "Light": "Daylight",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Cargo / Freight / Delivery",
+  "Flight Phase": "Climb; Cruise",
+  "Route In Use": "Direct",
+  "Airspace": "Class A",
+  "Problem": "Malfunctioning",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Result": "Air Traffic Control.Provided Assistance",
+  "Contributing Factors / Situations": "Aircraft; Human Factors",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Situational Awareness; Troubleshooting",
+  "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "Approximately 2 hours into flight; level at FL380; I scanned engine instruments and noticed the #3 engine Oil quantity ambered box 4 (qts). No other alerts or warnings presented. We decided to divert to ZZZ3 due to the potential engine issue. We coordinated with ZZZ4 center and were given clearance to ZZZ3. We planned to land with 3 engines operating. About 10 min later; quantity decreased to 3 qts. We decided that an in flight shutdown would be required according to QRH to prevent engine seizure. We were at about 380;000 weight and did not want to shut down at FL380; so we requested a descent to FL300. Once shutdown; informed ZZZ4 center that we were [requesting priority handling]. ZZZ4 offered their assistance and we said we'd like to continue to ZZZ3; and remain at FL300; no assistance required at this time. ATC replied that ZZZ1 was about 65 miles and ZZZ2 about 200. We said ZZZ1 was too close (that would cause us to rush). ZZZ3 weather was basically clear and light winds. We would be starting descent in about 80

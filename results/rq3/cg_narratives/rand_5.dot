@@ -1,0 +1,17 @@
+strict digraph {
+"Anomaly.Aircraft Equipment.Less Severe";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Weather Elements / Visibility.Icing";
+"Qualification.Maintenance.Airframe";
+"Result.General.Flight Cancelled / Delayed";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Result.General.Flight Cancelled / Delayed";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Weather Elements / Visibility.Icing";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Result.General.Flight Cancelled / Delayed";
+"Weather Elements / Visibility.Icing" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Weather Elements / Visibility.Icing" -> "Qualification.Maintenance.Airframe";
+"Qualification.Maintenance.Airframe" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Qualification.Maintenance.Airframe" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Qualification.Maintenance.Airframe" -> "Weather Elements / Visibility.Icing";
+"Result.General.Flight Cancelled / Delayed" -> "Weather Elements / Visibility.Icing";
+}

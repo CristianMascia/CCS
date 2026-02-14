@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Approach; Final Approach; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types; Deviation - Track/Heading.All Types",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Diverted; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue; Communication Breakdown",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the final approach to runway 34 at XYZ airport, the aircraft encountered heavy rain and thunderstorms. The captain noticed that the left engine's anti-ice system was malfunctioning, which was causing a decrease in thrust. The first officer attempted to communicate with ATC but faced significant delays due to the stormy weather. The aircraft crossed the restricted altitude boundary by 100 feet due to the turbulence. The captain decided to divert to nearby airport ABC to ensure safety. Upon landing, the aircraft experienced a minor skid due to wet runway conditions. The flight was cancelled, and the crew was provided assistance by ATC."
+}
+```
+
+This JSON structure represents a realistic aircraft incident where the flight faced various challenges leading to a diversion. The narrative provides a detailed account of the sequence of events, contributing factors, and the ultimate outcome.

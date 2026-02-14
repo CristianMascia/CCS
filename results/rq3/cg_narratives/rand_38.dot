@@ -1,0 +1,12 @@
+strict digraph {
+"Mission.Cargo / Freight / Delivery";
+"Airspace.Class B";
+"Anomaly.Ground Event/Encounter.Ground Equipment Issue";
+"Light.Night";
+"Mission.Cargo / Freight / Delivery" -> "Airspace.Class B";
+"Mission.Cargo / Freight / Delivery" -> "Anomaly.Ground Event/Encounter.Ground Equipment Issue";
+"Mission.Cargo / Freight / Delivery" -> "Light.Night";
+"Airspace.Class B" -> "Mission.Cargo / Freight / Delivery";
+"Airspace.Class B" -> "Light.Night";
+"Anomaly.Ground Event/Encounter.Ground Equipment Issue" -> "Airspace.Class B";
+}

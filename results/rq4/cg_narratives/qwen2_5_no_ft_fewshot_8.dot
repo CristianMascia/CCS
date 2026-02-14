@@ -1,0 +1,18 @@
+strict digraph "" {
+	"Light.Daylight" -> "Primary Problem.Human Factors";
+	"Light.Daylight" -> "Contributing Factors / Situations.Human Factors";
+	"Primary Problem.Human Factors" -> "Contributing Factors / Situations.Human Factors";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Human Factors";
+	"Aircraft Operator.Air Carrier" -> "Contributing Factors / Situations.Human Factors";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Human Factors";
+	"Result.Flight Crew.Took Evasive Action" -> "Contributing Factors / Situations.Human Factors";
+	"Mission.Passenger" -> "Primary Problem.Human Factors";
+	"Mission.Passenger" -> "Contributing Factors / Situations.Human Factors";
+	"Flight Phase.Final Approach" -> "Primary Problem.Human Factors";
+	"Flight Phase.Final Approach" -> "Contributing Factors / Situations.Human Factors";
+	"Result.General.None Reported / Taken" -> "Primary Problem.Human Factors";
+	"Result.General.None Reported / Taken" -> "Contributing Factors / Situations.Human Factors";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Human Factors";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Contributing Factors / Situations.Human Factors";
+}

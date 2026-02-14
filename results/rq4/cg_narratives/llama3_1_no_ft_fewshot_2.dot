@@ -1,0 +1,5 @@
+strict digraph "" {
+	"Mission.Passenger" -> "Flight Phase.Final Approach";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+}

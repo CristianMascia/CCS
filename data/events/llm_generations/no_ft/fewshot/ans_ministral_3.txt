@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Deviation - Track/Heading.All Types",
+    "Result": "Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue; Human-Machine Interface",
+    "Function": "Flight Crew.First Officer; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "The crew was en route to rwy 19 in heavy icing conditions with reduced visibility. During the final approach, the autopilot disengaged unexpectedly, causing an overspeed. The crew attempted to stabilize the aircraft but encountered difficulties due to reduced visibility and fatigue. They were able to land in an emergency condition, but the aircraft sustained damage."
+}

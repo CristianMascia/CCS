@@ -1,0 +1,16 @@
+strict digraph {
+"Result.Aircraft.Equipment Problem Dissipated";
+"Qualification.Maintenance.Powerplant";
+"Function.Flight Attendant.Flight Attendant (On Duty)";
+"Flight Plan.VFR";
+"Anomaly.Airspace Violation.All Types";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Qualification.Maintenance.Powerplant";
+"Qualification.Maintenance.Powerplant" -> "Result.Aircraft.Equipment Problem Dissipated";
+"Qualification.Maintenance.Powerplant" -> "Flight Plan.VFR";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Qualification.Maintenance.Powerplant";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Flight Plan.VFR";
+"Flight Plan.VFR" -> "Result.Aircraft.Equipment Problem Dissipated";
+"Flight Plan.VFR" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+"Flight Plan.VFR" -> "Anomaly.Airspace Violation.All Types";
+"Anomaly.Airspace Violation.All Types" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+}

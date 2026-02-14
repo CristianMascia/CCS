@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Turbulence; Icing",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "General.Evacuated; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "At approximately 23:00 hours, the commercial UAS cargo flight encountered severe turbulence while climbing through 10,000 feet. The pilot, with over 5,000 hours of experience, failed to adjust the aircraft's altitude in time, resulting in a critical malfunction of the aircraft's right engine. The pilot, who had been experiencing fatigue due to a 12-hour flight, became disoriented and lost situational awareness. Despite efforts to regain control, the aircraft crashed into a nearby mountain, resulting in the evacuation of all crew members. The investigation revealed that the primary cause of the incident was human factors, specifically the pilot's failure to manage fatigue and maintain situational awareness. The contributing factors included the aircraft's design and the weather conditions."
+}

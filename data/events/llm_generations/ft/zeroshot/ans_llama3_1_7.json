@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Flight Deck/Cabin/Aircraft Event.Illness / Injury; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+    "Result": "Flight Crew.Became Reoriented; Flight Crew.Diverted",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "At 23:45, while in initial climb, the crew experienced a sudden loss of cabin pressure due to a faulty cabin seal. The flight crew became reoriented and diverted to the nearest airport. Upon landing, the passengers and crew were evacuated safely. The aircraft sustained minor damage due to the sudden loss of cabin pressure. The primary cause of the incident was a communication breakdown between the flight crew and the air traffic control. The contributing factors were human factors and weather conditions. The flight crew's qualification and experience played a significant role in preventing a more severe outcome."
+}

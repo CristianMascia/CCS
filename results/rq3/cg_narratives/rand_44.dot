@@ -1,0 +1,5 @@
+strict digraph {
+"Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Anomaly.Airspace Violation.All Types";
+"Anomaly.Ground Event/Encounter.Weather / Turbulence" -> "Anomaly.Airspace Violation.All Types";
+}

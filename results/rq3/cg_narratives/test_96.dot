@@ -1,0 +1,34 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Turbulence" -> "Weather Elements / Visibility.Windshear";
+	"Weather Elements / Visibility.Turbulence" -> "Aircraft Operator.Personal";
+	"Weather Elements / Visibility.Turbulence" -> "Flight Plan.VFR";
+	"Weather Elements / Visibility.Turbulence" -> "Mission.Personal";
+	"Weather Elements / Visibility.Turbulence" -> "Flight Phase.Cruise";
+	"Weather Elements / Visibility.Turbulence" -> "Flight Phase.Final Approach";
+	"Weather Elements / Visibility.Turbulence" -> "Result.Flight Crew.Regained Aircraft Control";
+	"Weather Elements / Visibility.Windshear" -> "Aircraft Operator.Personal";
+	"Weather Elements / Visibility.Windshear" -> "Flight Plan.VFR";
+	"Weather Elements / Visibility.Windshear" -> "Mission.Personal";
+	"Weather Elements / Visibility.Windshear" -> "Flight Phase.Cruise";
+	"Weather Elements / Visibility.Windshear" -> "Flight Phase.Final Approach";
+	"Weather Elements / Visibility.Windshear" -> "Result.Flight Crew.Regained Aircraft Control";
+	"Weather Elements / Visibility.Windshear" -> "Light.Daylight";
+	"Aircraft Operator.Personal" -> "Flight Plan.VFR";
+	"Aircraft Operator.Personal" -> "Mission.Personal";
+	"Aircraft Operator.Personal" -> "Flight Phase.Cruise";
+	"Aircraft Operator.Personal" -> "Flight Phase.Final Approach";
+	"Aircraft Operator.Personal" -> "Result.Flight Crew.Regained Aircraft Control";
+	"Flight Plan.VFR" -> "Mission.Personal";
+	"Flight Plan.VFR" -> "Flight Phase.Cruise";
+	"Flight Plan.VFR" -> "Flight Phase.Final Approach";
+	"Flight Plan.VFR" -> "Result.Flight Crew.Regained Aircraft Control";
+	"Mission.Personal" -> "Flight Phase.Cruise";
+	"Mission.Personal" -> "Flight Phase.Final Approach";
+	"Mission.Personal" -> "Result.Flight Crew.Regained Aircraft Control";
+	"Flight Phase.Cruise" -> "Flight Phase.Final Approach";
+	"Flight Phase.Cruise" -> "Result.Flight Crew.Regained Aircraft Control";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Regained Aircraft Control";
+	"Light.Daylight" -> "Aircraft Operator.Personal";
+	"Light.Daylight" -> "Flight Phase.Final Approach";
+	"Light.Daylight" -> "Result.Flight Crew.Regained Aircraft Control";
+}

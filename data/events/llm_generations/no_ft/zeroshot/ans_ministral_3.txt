@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Turbulence;Windshear",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch;Initial Climb;Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical;Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "Aircraft Damaged;Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft;Weather;Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Fatigue;Communication Breakdown",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Multiengine",
+    "Narrative": "The aircraft was scheduled for a cargo delivery flight in night VMC conditions. During the initial climb, the pilot experienced significant turbulence and windshear, which caused the aircraft to deviate from the planned route. The aircraft's autopilot malfunctioned, leading to a failed autopilot control surface. The pilot, fatigued from a long day, was caught off guard and failed to react promptly to the situation. The aircraft's communication system also malfunctioned, causing a breakdown in communication with air traffic control. Despite these challenges, the pilot managed to regain control of the aircraft and execute an emergency landing at the nearest airport. The aircraft sustained significant damage, and the mission was delayed."
+}
+```

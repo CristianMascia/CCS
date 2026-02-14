@@ -1,0 +1,12 @@
+strict digraph {
+"Function.Flight Crew.Pilot Not Flying";
+"Function.Flight Attendant.Flight Attendant (On Duty)";
+"Anomaly.ATC Issue.All Types";
+"Qualification.Flight Crew.Instrument";
+"Function.Flight Crew.Pilot Not Flying" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.ATC Issue.All Types" -> "Function.Flight Crew.Pilot Not Flying";
+"Qualification.Flight Crew.Instrument" -> "Function.Flight Crew.Pilot Not Flying";
+"Qualification.Flight Crew.Instrument" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+"Qualification.Flight Crew.Instrument" -> "Anomaly.ATC Issue.All Types";
+}

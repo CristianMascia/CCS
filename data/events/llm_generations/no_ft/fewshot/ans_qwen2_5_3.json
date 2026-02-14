@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.None Reported / Taken",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction; Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Flight Instructor; Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial climb phase, the aircraft encountered heavy rain and thunderstorms. The first officer was distracted by attempting to adjust the weather radar settings, which led to a momentary lapse in monitoring the aircraft's altitude. As a result, the aircraft crossed into restricted airspace, triggering an alert. The captain took immediate action to correct the course and altitude, avoiding any potential collision. No further issues were reported, and the flight continued to its destination."
+}

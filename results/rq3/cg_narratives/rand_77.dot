@@ -1,0 +1,23 @@
+strict digraph {
+"Result.Air Traffic Control.Issued New Clearance";
+"Flight Plan.IFR";
+"Anomaly.Airspace Violation.All Types";
+"Anomaly.Ground Event/Encounter.Object";
+"Result.Aircraft.Equipment Problem Dissipated";
+"Function.Maintenance.Instructor";
+"Result.Air Traffic Control.Issued New Clearance" -> "Flight Plan.IFR";
+"Result.Air Traffic Control.Issued New Clearance" -> "Anomaly.Airspace Violation.All Types";
+"Result.Air Traffic Control.Issued New Clearance" -> "Anomaly.Ground Event/Encounter.Object";
+"Flight Plan.IFR" -> "Anomaly.Airspace Violation.All Types";
+"Flight Plan.IFR" -> "Function.Maintenance.Instructor";
+"Anomaly.Airspace Violation.All Types" -> "Flight Plan.IFR";
+"Anomaly.Airspace Violation.All Types" -> "Result.Aircraft.Equipment Problem Dissipated";
+"Anomaly.Airspace Violation.All Types" -> "Function.Maintenance.Instructor";
+"Anomaly.Ground Event/Encounter.Object" -> "Function.Maintenance.Instructor";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Anomaly.Airspace Violation.All Types";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Result.Air Traffic Control.Issued New Clearance";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Anomaly.Ground Event/Encounter.Object";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Function.Maintenance.Instructor";
+"Function.Maintenance.Instructor" -> "Result.Air Traffic Control.Issued New Clearance";
+"Function.Maintenance.Instructor" -> "Result.Aircraft.Equipment Problem Dissipated";
+}

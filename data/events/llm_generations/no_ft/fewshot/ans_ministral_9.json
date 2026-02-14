@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "Mixed",
+    "Weather Elements / Visibility": "Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Inflight Event/Encounter.Weather / Turbulence; Inflight Event/Encounter.Object",
+    "Result": "General.Evacuated; Flight Crew.Diverted; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Confusion; Fatigue",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial climb phase, the aircraft encountered significant turbulence, causing the autopilot to disengage. The pilot flying, who was fatigued from the previous flight, attempted to regain control but was unable to stabilize the aircraft. The aircraft experienced a rapid descent and a loss of altitude control, leading to a missed approach. The crew elected to divert to the nearest airport, where the aircraft landed safely with the assistance of air traffic control. The incident was attributed to the aircraft's malfunctioning autopilot and the pilot's fatigue. The weather conditions were noted as contributing factors, but the primary problem was identified as the aircraft's malfunctioning equipment."
+}

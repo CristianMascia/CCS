@@ -1,0 +1,19 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Aircraft";
+	"Weather Elements / Visibility.Thunderstorm" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Aircraft" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Rain" -> "Human Factors.Situational Awareness";
+	"Light.Daylight" -> "Human Factors.Situational Awareness";
+	"Light.Daylight" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Human Factors.Situational Awareness";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Landing";
+	"Flight Phase.Landing" -> "Human Factors.Situational Awareness";
+	"Flight Phase.Landing" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Human Factors.Situational Awareness";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+}

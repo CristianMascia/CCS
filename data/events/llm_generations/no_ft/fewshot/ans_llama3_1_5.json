@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Maintenance Action; Flight Crew.Inflight Shutdown; Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue; Workload",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "The flight departed from ZZZ1 with a crew of two. The weather was IMC with rain and turbulence. The flight plan was IFR with vectors to the destination. The aircraft experienced a malfunctioning engine during the initial climb, and the crew had to divert to an alternate airport. The cabin activity was safety-related duties during the emergency landing. The anomaly included a critical equipment failure, procedural discrepancies, and a ground event. The result was a maintenance action, an in-flight shutdown, and a landing in emergency conditions. The contributing factors included the aircraft, human factors, and weather. The primary problem was human factors, specifically communication breakdown, fatigue, and workload. The crew's qualifications included ATP, multi-engine, and instrument ratings."
+}

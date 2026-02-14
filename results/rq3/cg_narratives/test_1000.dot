@@ -1,0 +1,11 @@
+strict digraph "" {
+	"Light.Daylight" -> "Primary Problem.Human Factors";
+	"Light.Daylight" -> "Human Factors.Situational Awareness";
+	"Light.Daylight" -> "Contributing Factors / Situations.Human Factors";
+	"Primary Problem.Human Factors" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Human Factors" -> "Contributing Factors / Situations.Human Factors";
+	"Human Factors.Situational Awareness" -> "Contributing Factors / Situations.Human Factors";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Human Factors";
+	"Aircraft Operator.Air Carrier" -> "Human Factors.Situational Awareness";
+	"Aircraft Operator.Air Carrier" -> "Contributing Factors / Situations.Human Factors";
+}

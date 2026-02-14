@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance",
+    "Result": "General.Maintenance Action",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "Engine malfunction during initial climb, pilot became reoriented and executed a go-around."
+}

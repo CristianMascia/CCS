@@ -1,0 +1,16 @@
+strict digraph {
+"Anomaly.Deviation - Track/Heading.All Types";
+"Human Factors.Situational Awareness";
+"Light.Daylight";
+"Primary Problem.ATC Equipment / Nav Facility / Buildings";
+"Anomaly.ATC Issue.All Types";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Human Factors.Situational Awareness";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Light.Daylight";
+"Human Factors.Situational Awareness" -> "Light.Daylight";
+"Human Factors.Situational Awareness" -> "Anomaly.ATC Issue.All Types";
+"Human Factors.Situational Awareness" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Light.Daylight" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Primary Problem.ATC Equipment / Nav Facility / Buildings" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.ATC Issue.All Types" -> "Primary Problem.ATC Equipment / Nav Facility / Buildings";
+"Anomaly.ATC Issue.All Types" -> "Anomaly.Deviation - Track/Heading.All Types";
+}

@@ -1,0 +1,12 @@
+strict digraph {
+"Result.Aircraft.Equipment Problem Dissipated";
+"Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Airspace Violation.All Types";
+"Function.Ground Personnel.Ramp";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Qualification.Air Traffic Control.Fully Certified";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Function.Ground Personnel.Ramp";
+"Qualification.Air Traffic Control.Fully Certified" -> "Anomaly.Airspace Violation.All Types";
+"Qualification.Air Traffic Control.Fully Certified" -> "Function.Ground Personnel.Ramp";
+"Anomaly.Airspace Violation.All Types" -> "Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Airspace Violation.All Types" -> "Function.Ground Personnel.Ramp";
+}

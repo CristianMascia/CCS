@@ -1,0 +1,13 @@
+LLM,PTYPE,FT,CCS_mean,CCS_std
+llama3_1,fewshot,ft,0.319,0.19
+llama3_1,fewshot,no_ft,0.238,0.169
+llama3_1,zeroshot,ft,0.133,0.109
+llama3_1,zeroshot,no_ft,0.133,0.105
+ministral,fewshot,ft,0.171,0.068
+ministral,fewshot,no_ft,0.204,0.133
+ministral,zeroshot,ft,0.139,0.057
+ministral,zeroshot,no_ft,0.149,0.062
+qwen2_5,fewshot,ft,0.177,0.068
+qwen2_5,fewshot,no_ft,0.202,0.067
+qwen2_5,zeroshot,ft,0.155,0.063
+qwen2_5,zeroshot,no_ft,0.143,0.047

@@ -1,0 +1,19 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Anomaly": "Deviation - Altitude.Crossing Restriction Not Met; Inflight Event/Encounter.Weather / Turbulence; Inflight Event/Encounter.Aircraft",
+    "Result": "General.None Reported / Taken; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "The aircraft was flying VFR in daylight conditions when it encountered a thunderstorm with heavy rain. The captain noticed the weather radar indicating severe turbulence ahead and attempted to deviate from the planned route to avoid the most intense part of the storm. However, the aircraft crossed a restricted altitude band due to the turbulence, causing the onboard warning system to trigger. The pilot immediately responded by regaining control of the aircraft and adjusting the altitude to a safer level. The crew remained calm and focused, ensuring passenger safety throughout the incident. No further issues were reported post-incident, and the flight continued to its destination without further complications."
+}

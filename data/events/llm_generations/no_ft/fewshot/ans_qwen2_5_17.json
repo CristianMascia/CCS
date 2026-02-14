@@ -1,0 +1,19 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Critical; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Weather; Aircraft",
+    "Primary Problem": "Aircraft",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During the approach to the airport, we encountered heavy rain and thunderstorms. The weather conditions were VMC, and visibility was reduced due to the rain and turbulence. As we approached the final leg of the landing sequence, the aircraft experienced a sudden loss of power, likely due to water ingestion through the intake. The pilot attempted to maintain control but was unable to overcome the critical equipment malfunction. The aircraft executed a go-around maneuver, but due to the severe weather conditions, we were forced to land on the emergency strip. The landing was made in an emergency condition, and we were able to taxi safely to the ramp. The crew followed standard procedures and received assistance from the tower to ensure a safe outcome."
+}

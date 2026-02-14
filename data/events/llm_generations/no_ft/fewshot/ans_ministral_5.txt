@@ -1,0 +1,23 @@
+```json
+{
+  "Flight Conditions": "Mixed",
+  "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+  "Light": "Night",
+  "Aircraft Operator": "Corporate",
+  "Flight Plan": "VFR",
+  "Mission": "Ferry / Re-Positioning",
+  "Flight Phase": "Taxi; Takeoff / Launch; Climb",
+  "Route In Use": "Direct",
+  "Airspace": "Class G",
+  "Problem": "Malfunctioning",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Less Severe; Ground Excursion.Runway; Inflight Event/Encounter.Weather / Turbulence",
+  "Result": "General.None Reported / Taken",
+  "Contributing Factors / Situations": "Aircraft; Weather",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Distraction; Fatigue",
+  "Function": "Flight Crew.First Officer; Flight Crew.Pilot Not Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine",
+  "Narrative": "During the taxi to the runway, the aircraft encountered unexpected turbulence and heavy rain due to a nearby thunderstorm. The pilot flying was distracted by the sudden changes in weather conditions and misjudged the aircraft's position on the taxiway. The aircraft overshot the runway, resulting in a high-speed skid. The aircraft came to a stop just off the taxiway edge, causing minor damage. The crew decided to return to the gate for a maintenance check. The incident highlighted the importance of maintaining situational awareness and adhering to proper taxiing procedures during adverse weather conditions."
+}
+```

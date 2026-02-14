@@ -1,0 +1,7 @@
+strict digraph {
+"Result.Aircraft.Equipment Problem Dissipated";
+"Anomaly.Deviation - Altitude.Overshoot";
+"Weather Elements / Visibility.Icing";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Weather Elements / Visibility.Icing";
+}

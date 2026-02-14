@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Took Evasive Action",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "On a routine passenger flight from New York to Chicago, the crew encountered a severe thunderstorm with heavy rain and reduced visibility. Despite following standard procedures, the aircraft experienced a critical failure of its navigation system, causing the crew to lose situational awareness. The captain, a seasoned pilot with over 10,000 hours of experience, executed a go-around and took evasive action to avoid a potential collision. However, the crew was unable to regain control of the aircraft, and it was forced to make an emergency landing. Fortunately, there were no serious injuries or fatalities. The incident highlights the importance of crew resource management and the need for pilots to remain vigilant in challenging weather conditions."
+}

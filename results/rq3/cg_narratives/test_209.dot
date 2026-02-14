@@ -1,0 +1,22 @@
+strict digraph "" {
+	"Light.Night" -> "Airspace.Class C";
+	"Light.Night" -> "Problem.Improperly Operated";
+	"Light.Night" -> "Contributing Factors / Situations.Airspace Structure";
+	"Airspace.Class C" -> "Problem.Improperly Operated";
+	"Airspace.Class C" -> "Contributing Factors / Situations.Airspace Structure";
+	"Problem.Improperly Operated" -> "Contributing Factors / Situations.Airspace Structure";
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Airspace.Class C";
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Problem.Improperly Operated";
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Contributing Factors / Situations.Airspace Structure";
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Flight Plan.VFR";
+	"Flight Plan.VFR" -> "Airspace.Class C";
+	"Flight Plan.VFR" -> "Problem.Improperly Operated";
+	"Flight Plan.VFR" -> "Contributing Factors / Situations.Airspace Structure";
+	"Mission.Personal" -> "Airspace.Class C";
+	"Mission.Personal" -> "Problem.Improperly Operated";
+	"Mission.Personal" -> "Contributing Factors / Situations.Airspace Structure";
+	"Mission.Personal" -> "Route In Use.Visual Approach";
+	"Route In Use.Visual Approach" -> "Airspace.Class C";
+	"Route In Use.Visual Approach" -> "Problem.Improperly Operated";
+	"Route In Use.Visual Approach" -> "Contributing Factors / Situations.Airspace Structure";
+}

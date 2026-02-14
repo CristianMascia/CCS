@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Deviation - Track/Heading.All Types",
+    "Result": "Flight Crew.Diverted; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial approach to ZZZ Airport in nighttime conditions with IMC and thunderstorms, we encountered severe turbulence and arcing in the left engine. The left engine failed, and we were forced to divert to nearby ZZZ2 Airport. The FO was just returning from the lavatory when the emergency occurred. I immediately called for the Engine QRH and began the emergency procedures. We notified ATC of our engine failure and requested a diversion. Despite the adverse weather conditions, we successfully landed at ZZZ2, but sustained significant damage to the aircraft. We evacuated the cabin and secured the aircraft. The cabin crew ensured all passengers were accounted for and safely evacuated. The flight was cancelled, and maintenance was dispatched to ZZZ2 to assess the damage. The cause of the engine failure was later attributed to a combination of severe turbulence and a pre-existing crack in the engine casing, exacerbated by the high winds and rain."
+}

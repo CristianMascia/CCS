@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain;Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch;Initial Climb;Cruise;Descent;Final Approach;Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class D",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical;Deviation - Altitude.Crossing Restriction Not Met;Deviation - Speed.All Types",
+    "Result": "General.Flight Cancelled / Delayed;Flight Crew.Executed Go Around / Missed Approach;Flight Crew.Rejected Takeoff;Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Weather;Human Factors;Procedure",
+    "Primary Problem": "Weather",
+    "Human Factors": "Fatigue;Communication Breakdown;Time Pressure",
+    "Function": "Flight Crew.Captain;Flight Crew.First Officer;Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial;Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "During a night IFR cargo flight from City A to City B, the aircraft encountered severe thunderstorms and heavy rain. The captain decided to divert to the nearest airport due to deteriorating visibility and turbulence. However, during the go-around, the autopilot malfunctioned, causing the aircraft to overshoot the runway. The first officer took control and executed a safe landing, but the aircraft sustained minor damage. The primary issues were fatigue and communication breakdown between the crew and air traffic control, leading to a failed approach and subsequent go-around."
+}
+```
+
+This JSON structure provides a detailed and realistic scenario for an aircraft incident, following the guidelines and expected values provided.

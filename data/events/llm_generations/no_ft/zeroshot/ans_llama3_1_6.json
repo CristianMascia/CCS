@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "Flight Crew.Landed in Emergency Condition; Aircraft.Equipment Problem Dissipated",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Software and Automation",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "At approximately 22:45 hours, the commercial airliner, operated by Air Carrier, was on initial climb in Class C airspace. The flight crew, consisting of a captain and a first officer, were experiencing communication breakdown due to fatigue. The captain, who was responsible for navigating the aircraft, failed to follow standard operating procedures, leading to a critical equipment failure. The crew became reoriented and executed a go-around, but the aircraft was unable to recover from the malfunction. The aircraft landed in an emergency condition, resulting in significant damage to the aircraft and injuries to several passengers. The primary cause of the incident was the failure of the aircraft's critical equipment, which was exacerbated by human factors such as communication breakdown and fatigue."
+}

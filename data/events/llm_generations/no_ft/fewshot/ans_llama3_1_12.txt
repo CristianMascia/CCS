@@ -1,0 +1,27 @@
+Here's a JSON object representing a single aircraft incident with realistic and contextually appropriate values based on the provided rules:
+
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Icing",
+    "Light": "Daylight",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Clearance",
+    "Result": "Flight Crew.Took Evasive Action; General.Maintenance Action",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Instrument",
+    "Narrative": "While climbing to 10,000 ft in IMC conditions with a cargo of perishable goods, the pilot flying noticed a critical malfunction in the aircraft's navigation system. Despite efforts to communicate with air traffic control, the pilot took evasive action to avoid a potential collision with another aircraft. Post-flight maintenance revealed a procedural discrepancy in the clearance process, which contributed to the incident."
+}
+```
+
+This JSON object represents a realistic aircraft incident with a failed navigation system, human factors contributing to the incident, and a successful evasive action taken by the pilot flying. The contributing factors and primary problem are identified as human factors and a procedural discrepancy, respectively. The narrative provides a detailed account of the incident, including the sequence of events and the actions taken by the crew.

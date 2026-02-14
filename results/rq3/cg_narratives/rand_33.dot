@@ -1,0 +1,17 @@
+strict digraph {
+"Anomaly.Inflight Event/Encounter.Unstabilized Approach";
+"Anomaly.ATC Issue.All Types";
+"Function.Ground Personnel.Ramp";
+"Anomaly.Aircraft Equipment.Less Severe";
+"Anomaly.Ground Event/Encounter.Object";
+"Anomaly.Inflight Event/Encounter.Unstabilized Approach" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.Inflight Event/Encounter.Unstabilized Approach" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Anomaly.Inflight Event/Encounter.Unstabilized Approach" -> "Anomaly.Ground Event/Encounter.Object";
+"Function.Ground Personnel.Ramp" -> "Anomaly.ATC Issue.All Types";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Inflight Event/Encounter.Unstabilized Approach";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Function.Ground Personnel.Ramp";
+"Anomaly.Ground Event/Encounter.Object" -> "Function.Ground Personnel.Ramp";
+"Anomaly.Ground Event/Encounter.Object" -> "Anomaly.Aircraft Equipment.Less Severe";
+}

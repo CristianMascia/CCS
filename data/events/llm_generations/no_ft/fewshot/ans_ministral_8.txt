@@ -1,0 +1,23 @@
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+  "Light": "Night",
+  "Aircraft Operator": "Air Taxi",
+  "Flight Plan": "VFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Final Approach",
+  "Route In Use": "Visual Approach",
+  "Airspace": "Class G",
+  "Problem": "Failed",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Inflight Event/Encounter.Weather / Turbulence; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+  "Result": "Flight Crew.Diverted",
+  "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+  "Primary Problem": "Weather",
+  "Human Factors": "Situational Awareness",
+  "Function": "Flight Crew.First Officer; Flight Crew.Pilot Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "During a nighttime, IFR flight over thunderstorm and turbulence, the aircraft began to experience severe buffeting. The pilot flying (PF) noticed a sudden drop in altitude and a significant deviation from the intended track. The PF attempted to regain control but was overwhelmed by the turbulence and smoke/fumes entering the cockpit. The PF alerted the flight crew and asked to divert the aircraft to the nearest suitable airport. The PF initiated the emergency procedures and successfully diverted to a nearby airport where the aircraft landed safely."
+}
+```

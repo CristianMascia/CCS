@@ -1,0 +1,9 @@
+strict digraph {
+"Function.Ground Personnel.Ramp";
+"Problem.Malfunctioning";
+"Anomaly.ATC Issue.All Types";
+"Function.Ground Personnel.Ramp" -> "Problem.Malfunctioning";
+"Function.Ground Personnel.Ramp" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.ATC Issue.All Types" -> "Problem.Malfunctioning";
+"Anomaly.ATC Issue.All Types" -> "Function.Ground Personnel.Ramp";
+}

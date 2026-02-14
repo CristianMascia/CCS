@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; ATC Issue.All Types",
+    "Result": "Aircraft.Aircraft Damaged; Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors; Software and Automation",
+    "Primary Problem": "Weather",
+    "Human Factors": "Communication Breakdown; Fatigue; Situational Awareness",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Remote Pilot (UAS)",
+    "Narrative": "The aircraft, a commercial UAS, was taking off from a Class A airspace runway under IFR conditions in the night with thunderstorms and turbulence present. The pilot reported a malfunctioning flight control system, leading to a loss of control during the initial climb. The pilot attempted to regain control but was unable to stabilize the aircraft. The aircraft experienced a structural failure, resulting in a crash. The cabin crew evacuated the aircraft safely, and maintenance personnel reported that the crash was due to a combination of environmental factors and human error."
+}
+```

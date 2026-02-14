@@ -1,0 +1,5 @@
+strict digraph "" {
+	"Mission.Cargo / Freight / Delivery" -> "Problem.Improperly Operated";
+	"Mission.Cargo / Freight / Delivery" -> "Contributing Factors / Situations.Equipment / Tooling";
+	"Problem.Improperly Operated" -> "Contributing Factors / Situations.Equipment / Tooling";
+}

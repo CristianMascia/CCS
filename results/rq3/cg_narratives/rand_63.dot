@@ -1,0 +1,13 @@
+strict digraph {
+"Light.Dusk";
+"Function.Flight Crew.First Officer";
+"Function.Ground Personnel.Ramp";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Route In Use.Vectors";
+"Light.Dusk" -> "Function.Flight Crew.First Officer";
+"Light.Dusk" -> "Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Function.Flight Crew.First Officer" -> "Function.Ground Personnel.Ramp";
+"Function.Ground Personnel.Ramp" -> "Route In Use.Vectors";
+"Route In Use.Vectors" -> "Light.Dusk";
+"Route In Use.Vectors" -> "Function.Flight Crew.First Officer";
+}

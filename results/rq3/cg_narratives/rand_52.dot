@@ -1,0 +1,12 @@
+strict digraph {
+"Anomaly.Aircraft Equipment.Critical";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Function.Ground Personnel.Ramp";
+"Cabin Activity.Safety Related Duties";
+"Anomaly.Aircraft Equipment.Critical" -> "Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Anomaly.Aircraft Equipment.Critical" -> "Function.Ground Personnel.Ramp";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Aircraft Equipment.Critical";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Aircraft Equipment.Critical";
+"Cabin Activity.Safety Related Duties" -> "Function.Ground Personnel.Ramp";
+}

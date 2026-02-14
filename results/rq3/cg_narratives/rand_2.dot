@@ -1,0 +1,9 @@
+strict digraph {
+"Anomaly.Ground Incursion.Runway";
+"Weather Elements / Visibility.Thunderstorm";
+"Anomaly.Aircraft Equipment.Critical";
+"Anomaly.Ground Incursion.Runway" -> "Weather Elements / Visibility.Thunderstorm";
+"Anomaly.Ground Incursion.Runway" -> "Anomaly.Aircraft Equipment.Critical";
+"Anomaly.Aircraft Equipment.Critical" -> "Anomaly.Ground Incursion.Runway";
+"Anomaly.Aircraft Equipment.Critical" -> "Weather Elements / Visibility.Thunderstorm";
+}

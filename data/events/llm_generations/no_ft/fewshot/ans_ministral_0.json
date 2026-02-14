@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "Flight Crew.Diverted; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Situational Awareness; Communication Breakdown",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During a nighttime flight from ZZZ to ZZZ1 under IFR conditions and rain with thunderstorms in the area, we approached ZZZ1 airspace. The weather was deteriorating, making visibility challenging. During the initial approach, the aircraft began to deviate from the planned trajectory and altitude, failing to maintain the required restrictions. The crew attempted to correct the deviation but encountered severe turbulence, further complicating the situation. Despite the difficult conditions, the crew managed to regain control of the aircraft and execute a missed approach, successfully diverting to ZZZ2. The crew reported the incident to air traffic control, and maintenance personnel were notified. The incident was attributed to a combination of human factors, including situational awareness and communication breakdown, exacerbated by the adverse weather conditions."
+}

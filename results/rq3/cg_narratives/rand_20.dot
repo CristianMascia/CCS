@@ -1,0 +1,9 @@
+strict digraph {
+"Result.General.Evacuated";
+"Function.Air Traffic Control.Instructor";
+"Qualification.Flight Crew.Flight Instructor";
+"Qualification.Air Traffic Control.Fully Certified";
+"Result.General.Evacuated" -> "Function.Air Traffic Control.Instructor";
+"Function.Air Traffic Control.Instructor" -> "Qualification.Air Traffic Control.Fully Certified";
+"Qualification.Flight Crew.Flight Instructor" -> "Result.General.Evacuated";
+}

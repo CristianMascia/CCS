@@ -1,0 +1,14 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Weather Elements / Visibility.Rain";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Aircraft";
+	"Weather Elements / Visibility.Thunderstorm" -> "Human Factors.Situational Awareness";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Took Evasive Action";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Aircraft";
+	"Weather Elements / Visibility.Rain" -> "Human Factors.Situational Awareness";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Took Evasive Action";
+	"Primary Problem.Aircraft" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Took Evasive Action";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Took Evasive Action";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Flight Crew.Took Evasive Action";
+}

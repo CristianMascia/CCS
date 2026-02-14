@@ -1,0 +1,3 @@
+strict digraph "" {
+	"Flight Phase.Cruise" -> "Anomaly.Inflight Event/Encounter.Aircraft";
+}

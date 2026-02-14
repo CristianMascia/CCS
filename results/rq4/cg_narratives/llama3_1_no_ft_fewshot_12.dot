@@ -1,0 +1,15 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Flight Plan.IFR";
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Aircraft Operator.Air Carrier" -> "Human Factors.Situational Awareness";
+	"Flight Plan.IFR" -> "Human Factors.Situational Awareness";
+	"Flight Plan.IFR" -> "Primary Problem.Aircraft";
+	"Flight Plan.IFR" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Human Factors.Situational Awareness";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Human Factors.Situational Awareness" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Primary Problem.Aircraft" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Phase.Landing" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+}

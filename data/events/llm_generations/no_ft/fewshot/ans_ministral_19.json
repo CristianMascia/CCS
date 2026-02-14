@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Taxi; Takeoff / Launch; Initial Climb; Climb; Descent; Final Approach; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft; Ground Event/Encounter.Fuel Issue; Inflight Event/Encounter.Aircraft; Inflight Event/Encounter.Fuel Issue",
+    "Result": "General.Flight Cancelled / Delayed; General.Maintenance Action; Flight Crew.Diverted; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "After taking off from Runway XXL under IFR conditions in mixed weather with icing and turbulence, we encountered an electrical fault during the initial climb. The aircraft's electrical bus shed fault was reported on the ECAM, and I, as the Captain, proceeded to troubleshoot the issue. I requested vectors from ATC to work on the maintenance issue while the First Officer continued to fly the aircraft. As we were limited to no icing conditions, I requested a diversion to ZZZ to burn down fuel and avoid icing conditions at the destination. After completing the ECAM procedure and follow-up, we discussed our options and elected ZZZ as the most reasonable option for diversion. However, we faced difficulties in establishing voice communications with Dispatch and Maintenance Control. Despite our efforts, the DC ESS SHED BUS Fault remained unresolved, and we successfully diverted to ZZZ for maintenance assistance. The event was not avoidable, and there was"
+}

@@ -1,0 +1,15 @@
+strict digraph {
+"Problem.Malfunctioning";
+"Human Factors.Distraction";
+"Primary Problem.Procedure";
+"Cabin Activity.Safety Related Duties";
+"Anomaly.Ground Incursion.Runway";
+"Problem.Malfunctioning" -> "Human Factors.Distraction";
+"Problem.Malfunctioning" -> "Anomaly.Ground Incursion.Runway";
+"Human Factors.Distraction" -> "Problem.Malfunctioning";
+"Primary Problem.Procedure" -> "Problem.Malfunctioning";
+"Primary Problem.Procedure" -> "Cabin Activity.Safety Related Duties";
+"Primary Problem.Procedure" -> "Human Factors.Distraction";
+"Cabin Activity.Safety Related Duties" -> "Primary Problem.Procedure";
+"Anomaly.Ground Incursion.Runway" -> "Human Factors.Distraction";
+}

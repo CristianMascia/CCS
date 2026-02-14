@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "",
+    "Cabin Activity": "",
+    "Anomaly": "Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Became Reoriented",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Distraction; Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "On Day 0 at 14:30 local time, we were conducting a cargo delivery flight from ZZZ to AAA. The weather was marginal VMC with intermittent rain and thunderstorms. Visibility was good. The captain was PF and the first officer was PM. We were flying VFR on a direct route. During the initial climb, the captain noticed that the aircraft was slightly below the expected altitude due to turbulence. The captain decided to cross a restricted altitude of 3000 feet to avoid turbulence, which was against the clearance. The first officer immediately corrected the altitude and we resumed the climb. However, during the cruise phase, the autopilot started to exhibit unusual behavior, causing the aircraft to deviate from the planned speed. The captain, who was fatigued from a long shift, struggled to regain control. The first officer, noticing the deviation, suggested a descent to check the autopilot. The captain agreed and initiated a descent, which resulted in a delay of the flight. The autopilot eventually stabilized, but the flight was delayed by 30 minutes. The captain and first officer were both distracted by the weather and the autopilot issues, which contributed to the delay. The flight was ultimately cancelled and rescheduled for the next day."
+}
+```
+
+This narrative describes a realistic scenario where the flight crew encountered turbulence

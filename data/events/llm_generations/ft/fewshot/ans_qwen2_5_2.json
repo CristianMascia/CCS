@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Approach; Final Approach; Landing",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; General.Flight Cancelled / Delayed",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During a night cargo flight from AAA to BBB, the weather was marginal with rain and thunderstorms. The aircraft was flying under IFR with a detailed flight plan. As we approached the final approach phase, the weather conditions worsened, and the aircraft experienced severe turbulence and icing. The autopilot system failed, and the captain took manual control. Due to the deteriorating weather and turbulence, the aircraft deviated from the assigned altitude and speed restrictions. The captain decided to execute a go-around to ensure safety, which led to a delay in the delivery schedule. The flight crew communicated with ATC to request assistance and updated weather information. The primary cause of the incident was the adverse weather conditions, which led to the malfunction of the autopilot system and the need for the captain to handle the aircraft manually. The crew was fatigued from the long flight and the challenging weather conditions, contributing to the distraction and decision-making errors."
+}

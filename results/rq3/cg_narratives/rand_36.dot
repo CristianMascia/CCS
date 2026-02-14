@@ -1,0 +1,8 @@
+strict digraph {
+"Flight Plan.IFR";
+"Function.Flight Crew.Pilot Flying";
+"Light.Night";
+"Flight Plan.IFR" -> "Function.Flight Crew.Pilot Flying";
+"Function.Flight Crew.Pilot Flying" -> "Light.Night";
+"Light.Night" -> "Flight Plan.IFR";
+}

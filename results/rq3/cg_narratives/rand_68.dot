@@ -1,0 +1,20 @@
+strict digraph {
+"Mission.Photo Shoot / Video";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Cabin Activity.Safety Related Duties";
+"Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Deviation - Speed.All Types";
+"Flight Plan.IFR";
+"Mission.Photo Shoot / Video" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Mission.Photo Shoot / Video" -> "Cabin Activity.Safety Related Duties";
+"Mission.Photo Shoot / Video" -> "Anomaly.Deviation - Speed.All Types";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Flight Plan.IFR";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Deviation - Speed.All Types";
+"Cabin Activity.Safety Related Duties" -> "Flight Plan.IFR";
+"Qualification.Air Traffic Control.Fully Certified" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Qualification.Air Traffic Control.Fully Certified" -> "Flight Plan.IFR";
+"Anomaly.Deviation - Speed.All Types" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Flight Plan.IFR" -> "Mission.Photo Shoot / Video";
+"Flight Plan.IFR" -> "Anomaly.Deviation - Speed.All Types";
+}

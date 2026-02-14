@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain;Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch;Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical;Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.None Reported / Taken;Flight Crew.Inflight Shutdown",
+    "Contributing Factors / Situations": "Weather;Human Factors;Procedure",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction;Fatigue",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During takeoff, the aircraft encountered heavy rain and thunderstorms, reducing visibility and causing turbulence. The pilot, who was fatigued from a long shift, initially struggled to maintain control due to distraction from the rapidly changing conditions. As the aircraft ascended, it began to deviate from its planned altitude, crossing a restricted area. The pilot attempted to correct the course but faced difficulties due to the deteriorating weather conditions. Ultimately, the aircraft experienced a critical equipment failure, leading to an inflight shutdown. The pilot decided to execute a go-around and landed safely, without further incident."
+}
+```
+
+This JSON structure provides a detailed report of an aircraft incident, including the flight conditions, anomalies, results, contributing factors, and a narrative based on the provided guidelines.

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Cruise; Descent",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Maintenance Action; Flight Crew.Regained Aircraft Control; Flight Crew.Took Evasive Action",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Situational Awareness; Distraction; Workload",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "Flight crew wrote up both flight deck escape rope compartments opened on their own; both ropes fell out of compartments. Mechanics found both escape ropes unattached to air-frame; and thus would not have been able to be used for their functions in the event of an emergency. Also found both ropes without cotter pins installed; thus allowing anchors to release anchor plate. Found on Aircraft X prior to departure for Flight XXXX on Day 0. Review task or task cards or work areas involving dual maintenance on flight deck escape ropes."
+}

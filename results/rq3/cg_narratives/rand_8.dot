@@ -1,0 +1,7 @@
+strict digraph {
+"Qualification.Flight Attendant.Current";
+"Light.Night";
+"Qualification.Air Traffic Control.Fully Certified";
+"Qualification.Flight Attendant.Current" -> "Light.Night";
+"Qualification.Air Traffic Control.Fully Certified" -> "Light.Night";
+}

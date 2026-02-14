@@ -1,0 +1,21 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "",
+    "Cabin Activity": "",
+    "Anomaly": "Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Distraction; Fatigue; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "On Day 0 at 14:30 local time, we were conducting a VFR cargo flight from ZZZ to AAA. The weather forecast indicated scattered clouds and light rain, with visibility exceeding 10 miles. The flight plan was filed for VFR operations. During the cruise phase, the autopilot was engaged, and the aircraft was flying at an altitude of 3000 feet. However, as we approached the approach clearance for AAA, we encountered a sudden gust of wind, causing the aircraft to deviate slightly from the planned altitude. The captain noticed that the aircraft was crossing a restricted altitude of 3000 feet, which was not part of the clearance. Simultaneously, the airspeed indicator showed a slight increase, indicating a potential overspeed condition. The captain immediately reduced the throttle and corrected the altitude, but the autopilot's response was sluggish due to the turbulence. The captain decided to manually adjust the pitch and bank angles to regain control. Despite these efforts, the aircraft experienced a series of uncommanded pitch and roll movements, which were attributed to fatigue and distraction from the changing weather conditions. The captain's focus was divided between maintaining altitude, adjusting speed, and monitoring the weather radar. This led to a temporary loss of situational awareness, causing the aircraft to slightly overshoot the planned descent

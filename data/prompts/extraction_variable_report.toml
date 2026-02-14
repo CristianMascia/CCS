@@ -1,0 +1,14 @@
+system = "You are an aviation safety analyst specialized in extracting structured information from accident reports."
+
+user = """
+Task: From the avionic accident report below, select all accident-description variables that correctly describe the incident.
+
+Variables List (choose only from this list):  
+${variables}
+
+Accident Report:  
+${report}
+
+Output format: a Python-style list of strings, e.g. [var1, var2, ...].  
+Do not add any extra text, explanations, or punctuation.
+"""

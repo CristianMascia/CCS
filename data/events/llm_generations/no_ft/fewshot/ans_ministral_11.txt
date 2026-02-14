@@ -1,0 +1,27 @@
+Here is a JSON structure for an aircraft accident report based on the provided dataset columns:
+
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Turbulence; Rain",
+  "Light": "Daylight",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Taxi; Takeoff / Launch",
+  "Route In Use": "Direct",
+  "Airspace": "Class A",
+  "Problem": "Failed",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor; Deviation - Altitude.Crossing Restriction Not Met",
+  "Result": "Flight Crew.Diverted; Flight Crew.Overcame Equipment Problem; Aircraft.Equipment Problem Dissipated",
+  "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Fatigue; Communication Breakdown",
+  "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "On Day 0 around 10:30 am local time, we were taxiing to runway 7L. During our taxi, the aircraft experienced severe vibrations and a sudden increase in engine noise. The captain noticed smoke coming from the engine compartment and activated the fire extinguisher. The co-pilot reported a strong odor of fuel and attempted to contact ATC. The captain decided to divert to the nearest airport due to the smoke and fumes. ATC provided clearance and we diverted to runway 29 at XYZ airport. During our initial approach, the aircraft experienced a sudden loss in altitude and the engine noise increased significantly. The captain initiated an emergency landing and we landed safely at the alternate airport. The aircraft was inspected and maintenance identified a critical malfunction with the engine fuel system. The crew overcame the equipment problem and the aircraft was returned to service after a maintenance action."
+}
+```
+
+This JSON structure provides a realistic and contextually appropriate representation of an aircraft incident based on the given dataset columns and guidelines.

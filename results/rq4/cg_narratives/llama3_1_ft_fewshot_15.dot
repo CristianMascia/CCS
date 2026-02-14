@@ -1,0 +1,4 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+}

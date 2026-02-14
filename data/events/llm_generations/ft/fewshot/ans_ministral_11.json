@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Altitude.Overshoot",
+    "Result": "General.Evacuated; General.Maintenance Action; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Aircraft; Airspace Structure",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Workload",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "On Day 0 around XA:40pm local time, we were on the stadium visual to runway 29. We were turning from COPKO, which had an altitude crossing restriction of 700ft, to CHUMR. During our turn, ATC gave us a low altitude alert and advised us to climb immediately. According to our instruments, we were at 650ft in the turn to cross CHUMR at 500ft. The FMS was loaded correctly and the snowflake was centered. The PAPIs were not operative. The captain was PF. He momentarily stopped the descent after the ATC alert and then continued for the runway. Both the captain and I have never done the approach before. In the gusty conditions, we momentarily dipped below published altitude even though we are dead center on the snowflake."
+}

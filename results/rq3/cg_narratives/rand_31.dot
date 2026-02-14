@@ -1,0 +1,9 @@
+strict digraph {
+"Airspace.Class B";
+"Qualification.Maintenance.Airframe";
+"Flight Conditions.IMC";
+"Airspace.Class B" -> "Qualification.Maintenance.Airframe";
+"Qualification.Maintenance.Airframe" -> "Airspace.Class B";
+"Qualification.Maintenance.Airframe" -> "Flight Conditions.IMC";
+"Flight Conditions.IMC" -> "Qualification.Maintenance.Airframe";
+}

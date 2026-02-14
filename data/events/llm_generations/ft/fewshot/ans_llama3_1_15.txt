@@ -1,0 +1,27 @@
+Here's an example of a single aircraft incident in JSON format:
+
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Taxi; Parked; Takeoff / Launch; Initial Climb; Climb; Cruise; Descent; Initial Approach; Final Approach; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Ground Excursion.Runway; Ground Incursion.Runway; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Flight Cancelled / Delayed; General.Maintenance Action",
+    "Contributing Factors / Situations": "Aircraft; Environment - Non Weather Related; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Distraction; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "During takeoff, the aircraft experienced a loss of directional control due to a faulty rudder. The pilot attempted to correct the issue but was unable to regain control, resulting in a forced landing on the runway. The aircraft sustained significant damage, but all on board were evacuated safely."
+}
+```
+
+Note that I've populated the fields with realistic and contextually appropriate values based on the rules provided. The `Flight Phase` field includes multiple phases of the flight, and the `Anomaly` field includes multiple types of anomalies. The `Contributing Factors / Situations` field includes multiple factors that contributed to the incident, and the `Human Factors` field includes multiple human factors involved. The `Narrative` field provides a detailed description of the incident, including the sequence of events, root causes, and actions taken by the crew and systems.

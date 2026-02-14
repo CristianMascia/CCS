@@ -1,0 +1,7 @@
+strict digraph "" {
+	"Flight Plan.VFR" -> "Flight Phase.Descent";
+	"Flight Plan.VFR" -> "Primary Problem.Human Factors";
+	"Flight Phase.Descent" -> "Primary Problem.Human Factors";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Human Factors";
+	"Result.General.None Reported / Taken" -> "Primary Problem.Human Factors";
+}

@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain;Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb;Cruise;Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical;Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Flight Cancelled / Delayed;Flight Crew.Inflight Shutdown;Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Weather;Human Factors;Procedure",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction;Fatigue;Situational Awareness",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial;Flight Crew.Instrument",
+    "Narrative": "The aircraft was operating under Visual Flight Rules (VFR) with a cargo mission in Class B airspace. The weather conditions were poor, with heavy rain and thunderstorms, reducing visibility significantly. The pilot encountered severe turbulence and icing conditions, which distracted him from the primary task of maintaining the flight path. The pilot became fatigued due to the prolonged flight and poor weather conditions, leading to a momentary loss of situational awareness. As the aircraft approached the crossing restriction, the pilot failed to correct the course, resulting in a crossing restriction violation. This led to a go-around and a delay in the flight schedule. The aircraft's systems were functioning correctly, but the combination of weather and pilot fatigue contributed to the incident."
+}
+```
+
+This JSON structure provides a detailed report of an aircraft incident, including all the required fields and values based on the given guidelines.

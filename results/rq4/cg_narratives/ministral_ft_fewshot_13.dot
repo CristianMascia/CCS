@@ -1,0 +1,30 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Rain" -> "Flight Conditions.IMC";
+	"Weather Elements / Visibility.Rain" -> "Mission.Passenger";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Took Evasive Action";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Human Factors";
+	"Weather Elements / Visibility.Rain" -> "Human Factors.Situational Awareness";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Weather";
+	"Flight Conditions.IMC" -> "Mission.Passenger";
+	"Flight Conditions.IMC" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Conditions.IMC" -> "Result.Flight Crew.Took Evasive Action";
+	"Flight Conditions.IMC" -> "Primary Problem.Human Factors";
+	"Flight Conditions.IMC" -> "Human Factors.Situational Awareness";
+	"Flight Conditions.IMC" -> "Primary Problem.Weather";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Primary Problem.Human Factors";
+	"Mission.Passenger" -> "Human Factors.Situational Awareness";
+	"Mission.Passenger" -> "Primary Problem.Weather";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Human Factors";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Human Factors.Situational Awareness";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Weather";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Human Factors";
+	"Result.Flight Crew.Took Evasive Action" -> "Human Factors.Situational Awareness";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Weather";
+	"Primary Problem.Human Factors" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Human Factors" -> "Primary Problem.Weather";
+	"Human Factors.Situational Awareness" -> "Primary Problem.Weather";
+}

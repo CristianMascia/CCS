@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "Aircraft.Damaged; Flight Crew.Diverted; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Situational Awareness",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The aircraft was on a nighttime IFR flight in Class E airspace when it encountered severe icing conditions and thunderstorms. The captain, despite the visibility restriction, attempted to take off but the aircraft lost control due to severe turbulence. The crew made an emergency decision to abort the takeoff and execute a missed approach, but the aircraft sustained significant damage. The captain was able to regain control and divert to an alternate airport. The weather conditions were the primary cause of the incident, with the captain's situational awareness being affected by the unexpected weather."
+}
+```

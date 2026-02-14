@@ -1,0 +1,14 @@
+strict digraph {
+"Human Factors.Time Pressure";
+"Result.Flight Crew.Diverted";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Flight Phase.Landing";
+"Human Factors.Time Pressure" -> "Result.Flight Crew.Diverted";
+"Result.Flight Crew.Diverted" -> "Flight Phase.Landing";
+"Result.Flight Crew.Diverted" -> "Human Factors.Time Pressure";
+"Result.Flight Crew.Diverted" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Result.Flight Crew.Diverted";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Human Factors.Time Pressure";
+"Flight Phase.Landing" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Flight Phase.Landing" -> "Human Factors.Time Pressure";
+}

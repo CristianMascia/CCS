@@ -1,0 +1,8 @@
+strict digraph "" {
+	"Flight Phase.Cruise" -> "Flight Phase.Landing";
+	"Flight Phase.Cruise" -> "Primary Problem.Software and Automation";
+	"Flight Phase.Cruise" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+	"Flight Phase.Landing" -> "Primary Problem.Software and Automation";
+	"Flight Phase.Landing" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+	"Primary Problem.Software and Automation" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+}

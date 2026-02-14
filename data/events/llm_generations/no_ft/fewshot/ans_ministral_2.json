@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types",
+    "Result": "Flight Crew.Diverted; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Remote Pilot (UAS)",
+    "Narrative": "During the initial climb after takeoff, the aircraft encountered severe icing and turbulence. The pilot flying noticed a significant increase in the aircraft's vibration and a decrease in engine power. The icing caused the aircraft to stall, and the pilot was unable to maintain control. The pilot requested immediate assistance from ZZZ Tower and managed to divert to the nearest suitable airport, landing successfully after overcoming the icing and turbulence. The aircraft was inspected and found to have a malfunctioning engine due to the icing and turbulence. The pilot was relieved of duty due to fatigue and the aircraft was towed to a maintenance facility for further inspection."
+}

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Icing",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class C",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.FAR",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The aircraft experienced a malfunctioning of the primary flight control system during cruise at FL350. The crew declared an emergency and executed a go-around. The aircraft landed safely but with significant damage to the flight control system."
+}

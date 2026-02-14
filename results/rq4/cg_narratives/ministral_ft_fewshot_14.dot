@@ -1,0 +1,22 @@
+strict digraph "" {
+	"Light.Daylight" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Took Evasive Action" -> "Result.Aircraft.Aircraft Damaged";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Took Evasive Action" -> "Human Factors.Situational Awareness";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Aircraft Operator.Air Carrier" -> "Result.Aircraft.Aircraft Damaged";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Result.Aircraft.Aircraft Damaged" -> "Primary Problem.Aircraft";
+	"Result.Aircraft.Aircraft Damaged" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Aircraft" -> "Human Factors.Situational Awareness";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Result.Aircraft.Aircraft Damaged";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Flight Phase.Final Approach";
+	"Mission.Passenger" -> "Human Factors.Situational Awareness";
+	"Flight Phase.Final Approach" -> "Result.Aircraft.Aircraft Damaged";
+	"Flight Phase.Final Approach" -> "Primary Problem.Aircraft";
+	"Flight Phase.Final Approach" -> "Human Factors.Situational Awareness";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Aircraft";
+}

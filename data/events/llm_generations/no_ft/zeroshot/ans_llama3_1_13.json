@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "At 10:45 AM, the aircraft was cleared for takeoff from Runway 27. However, due to icing conditions, the pilot experienced difficulty maintaining control. The crew initiated a go-around, but the aircraft continued to lose altitude. The pilot-in-command declared an emergency and landed the aircraft in an emergency condition, resulting in minor damage to the aircraft. The incident was caused by a combination of human factors and weather conditions. The pilot's fatigue and communication breakdown led to the loss of control."
+}

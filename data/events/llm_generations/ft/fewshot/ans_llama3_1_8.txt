@@ -1,0 +1,30 @@
+Here's a sample JSON structure for a single aircraft incident:
+
+```json
+{
+  "Flight Conditions": "VMC",
+  "Weather Elements / Visibility": "Icing; Rain",
+  "Light": "Daylight",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "VFR",
+  "Mission": "Cargo / Freight / Delivery",
+  "Flight Phase": "Taxi; Initial Climb",
+  "Route In Use": "Direct",
+  "Airspace": "Class G",
+  "Problem": "Malfunctioning",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Less Severe; Ground Event/Encounter.Aircraft",
+  "Result": "Flight Crew.Overcame Equipment Problem",
+  "Contributing Factors / Situations": "Aircraft; Human Factors",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Communication Breakdown; Fatigue",
+  "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "At taxi. We were told that there was a mechanical issue with the aircraft. Moments later we received an alert that a critical system was malfunctioning. Shortly after that we lost all power. Also momentary flashing of flight control. I reverted to hand-flying; alerted ATC of our issue and asked to be vectored; I also told them we could not maintain RVSM without a working autopilot. I transferred the controls to the FP (PM); set up for manual and ground-based green needle navigation; verified full manual control; and ran through the FMS system loss QRH. We then went through the FMS reestablish QRH. We were able to bring them both back online but no autopilot until we ran through the FMS reestablish procedure. As we were descending as cleared out of RVSM; we were able get the autopilot back and we were cleared to return to our planned altitude. After about another 30 minutes of normal operation; the same issue happened; in pretty much the same order; and we were able to get everything back online within 2 minutes."
+}
+```
+
+Here's a breakdown of the populated fields:
+
+- **Flight Conditions**: VMC (Visual Meteorological Conditions)
+- **Weather Elements / Visibility**: Icing; Rain (multiple weather phenomena)

@@ -1,0 +1,15 @@
+strict digraph {
+"Anomaly.Inflight Event/Encounter.Object";
+"Anomaly.Ground Event/Encounter.Fuel Issue";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury";
+"Weather Elements / Visibility.Turbulence";
+"Qualification.Flight Attendant.Current";
+"Anomaly.Inflight Event/Encounter.Object" -> "Anomaly.Ground Event/Encounter.Fuel Issue";
+"Anomaly.Inflight Event/Encounter.Object" -> "Weather Elements / Visibility.Turbulence";
+"Anomaly.Ground Event/Encounter.Fuel Issue" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury";
+"Anomaly.Ground Event/Encounter.Fuel Issue" -> "Anomaly.Inflight Event/Encounter.Object";
+"Weather Elements / Visibility.Turbulence" -> "Anomaly.Ground Event/Encounter.Fuel Issue";
+"Qualification.Flight Attendant.Current" -> "Anomaly.Ground Event/Encounter.Fuel Issue";
+"Qualification.Flight Attendant.Current" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury";
+"Qualification.Flight Attendant.Current" -> "Weather Elements / Visibility.Turbulence";
+}

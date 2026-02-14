@@ -1,0 +1,29 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Weather Elements / Visibility.Rain";
+	"Weather Elements / Visibility.Thunderstorm" -> "Mission.Passenger";
+	"Weather Elements / Visibility.Thunderstorm" -> "Flight Phase.Initial Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Aircraft.Aircraft Damaged";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Aircraft";
+	"Weather Elements / Visibility.Rain" -> "Flight Phase.Initial Approach";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Rain" -> "Result.Aircraft.Aircraft Damaged";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Flight Phase.Initial Approach";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Result.Aircraft.Aircraft Damaged";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Flight Phase.Initial Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Phase.Initial Approach" -> "Result.Aircraft.Aircraft Damaged";
+	"Flight Phase.Initial Approach" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Aircraft.Aircraft Damaged";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Aircraft";
+	"Result.Aircraft.Aircraft Damaged" -> "Primary Problem.Aircraft";
+	"Light.Daylight" -> "Flight Phase.Initial Approach";
+	"Light.Daylight" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Initial Approach";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Result.Aircraft.Aircraft Damaged";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+}

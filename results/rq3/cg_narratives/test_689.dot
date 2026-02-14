@@ -1,0 +1,8 @@
+strict digraph "" {
+	"Human Factors.Confusion" -> "Human Factors.Distraction";
+	"Human Factors.Confusion" -> "Human Factors.Situational Awareness";
+	"Human Factors.Confusion" -> "Problem.Improperly Operated";
+	"Human Factors.Distraction" -> "Human Factors.Situational Awareness";
+	"Human Factors.Distraction" -> "Problem.Improperly Operated";
+	"Human Factors.Situational Awareness" -> "Problem.Improperly Operated";
+}

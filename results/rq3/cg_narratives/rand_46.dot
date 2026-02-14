@@ -1,0 +1,9 @@
+strict digraph {
+"Cabin Activity.Safety Related Duties";
+"Function.Flight Crew.Pilot Flying";
+"Weather Elements / Visibility.Turbulence";
+"Cabin Activity.Safety Related Duties" -> "Function.Flight Crew.Pilot Flying";
+"Function.Flight Crew.Pilot Flying" -> "Weather Elements / Visibility.Turbulence";
+"Weather Elements / Visibility.Turbulence" -> "Function.Flight Crew.Pilot Flying";
+"Weather Elements / Visibility.Turbulence" -> "Cabin Activity.Safety Related Duties";
+}

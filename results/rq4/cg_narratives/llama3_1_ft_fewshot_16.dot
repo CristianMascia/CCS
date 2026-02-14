@@ -1,0 +1,6 @@
+strict digraph "" {
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Aircraft";
+}

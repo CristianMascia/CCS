@@ -1,0 +1,24 @@
+strict digraph "" {
+	"Light.Daylight" -> "Primary Problem.Human Factors";
+	"Light.Daylight" -> "Anomaly.Ground Incursion.Runway";
+	"Primary Problem.Human Factors" -> "Anomaly.Ground Incursion.Runway";
+	"Primary Problem.Human Factors" -> "Problem.Improperly Operated";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Human Factors";
+	"Aircraft Operator.Air Carrier" -> "Anomaly.Ground Incursion.Runway";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Taxi";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Takeoff / Launch";
+	"Aircraft Operator.Air Carrier" -> "Route In Use.Direct";
+	"Aircraft Operator.Air Carrier" -> "Problem.Improperly Operated";
+	"Flight Phase.Taxi" -> "Primary Problem.Human Factors";
+	"Flight Phase.Taxi" -> "Anomaly.Ground Incursion.Runway";
+	"Flight Phase.Taxi" -> "Flight Phase.Takeoff / Launch";
+	"Flight Phase.Taxi" -> "Problem.Improperly Operated";
+	"Flight Phase.Takeoff / Launch" -> "Primary Problem.Human Factors";
+	"Flight Phase.Takeoff / Launch" -> "Anomaly.Ground Incursion.Runway";
+	"Flight Phase.Takeoff / Launch" -> "Route In Use.Direct";
+	"Flight Phase.Takeoff / Launch" -> "Problem.Improperly Operated";
+	"Route In Use.Direct" -> "Primary Problem.Human Factors";
+	"Route In Use.Direct" -> "Anomaly.Ground Incursion.Runway";
+	"Route In Use.Direct" -> "Problem.Improperly Operated";
+	"Problem.Improperly Operated" -> "Anomaly.Ground Incursion.Runway";
+}

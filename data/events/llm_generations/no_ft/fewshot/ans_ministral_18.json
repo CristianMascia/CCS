@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Windshear",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Deviation - Speed.All Types; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "Flight Crew.Took Evasive Action; Flight Crew.Diverted",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Communication Breakdown",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine",
+    "Narrative": "During the takeoff, the aircraft encountered severe windshear conditions, causing a significant deviation from the intended flight path. The captain attempted to correct the situation but encountered difficulty in maintaining control. The aircraft began to lose altitude rapidly, and the captain decided to abort the takeoff, taking evasive action by turning the aircraft away from the runway. The aircraft was safely diverted to a nearby airport. Upon landing, the aircraft experienced an equipment malfunction due to the high winds, which caused a minor damage to the aircraft. The flight crew reported communication issues with the air traffic control, leading to a breakdown in their situational awareness. The incident was handled professionally, and the aircraft was safely landed with no injuries to the passengers or crew."
+}

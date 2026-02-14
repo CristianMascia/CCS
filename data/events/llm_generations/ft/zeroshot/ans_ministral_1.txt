@@ -1,0 +1,27 @@
+Here is a JSON template with realistic and contextually appropriate values for an aircraft incident:
+
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "VFR",
+    "Mission": "Ferry / Re-Positioning",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Deviation - Speed.All Types; Deviation - Track/Heading.All Types",
+    "Result": "Aircraft.Equipment Problem Dissipated; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Situational Awareness; Confusion",
+    "Function": "Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Private",
+    "Narrative": "The aircraft encountered severe turbulence and decreased visibility due to a thunderstorm during the night. The flight crew, particularly the First Officer, experienced confusion and situational awareness issues. They did not follow the correct procedures for handling the situation, leading to a misjudgment of the aircraft's position and speed. The aircraft deviated from the intended route and altitude. Despite the initial confusion, the Captain managed to regain control of the aircraft and execute a successful go-around maneuver. The aircraft was damaged but landed safely on the nearest airport with minor injuries to the crew."
+}
+```
+
+This JSON structure provides a detailed and realistic account of an aircraft incident, adhering to the guidelines and rules provided.

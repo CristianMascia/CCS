@@ -1,0 +1,28 @@
+strict digraph "" {
+	"Flight Plan.VFR" -> "Mission.Training";
+	"Flight Plan.VFR" -> "Flight Phase.Final Approach";
+	"Flight Plan.VFR" -> "Flight Phase.Landing";
+	"Flight Plan.VFR" -> "Contributing Factors / Situations.Human Factors";
+	"Flight Plan.VFR" -> "Primary Problem.Human Factors";
+	"Flight Plan.VFR" -> "Anomaly.Ground Excursion.Runway";
+	"Mission.Training" -> "Flight Phase.Final Approach";
+	"Mission.Training" -> "Flight Phase.Landing";
+	"Mission.Training" -> "Contributing Factors / Situations.Human Factors";
+	"Mission.Training" -> "Primary Problem.Human Factors";
+	"Mission.Training" -> "Anomaly.Ground Excursion.Runway";
+	"Flight Phase.Final Approach" -> "Flight Phase.Landing";
+	"Flight Phase.Final Approach" -> "Contributing Factors / Situations.Human Factors";
+	"Flight Phase.Final Approach" -> "Primary Problem.Human Factors";
+	"Flight Phase.Final Approach" -> "Anomaly.Ground Excursion.Runway";
+	"Flight Phase.Final Approach" -> "Airspace.Class D";
+	"Flight Phase.Landing" -> "Contributing Factors / Situations.Human Factors";
+	"Flight Phase.Landing" -> "Primary Problem.Human Factors";
+	"Flight Phase.Landing" -> "Anomaly.Ground Excursion.Runway";
+	"Flight Phase.Landing" -> "Airspace.Class D";
+	"Contributing Factors / Situations.Human Factors" -> "Primary Problem.Human Factors";
+	"Contributing Factors / Situations.Human Factors" -> "Anomaly.Ground Excursion.Runway";
+	"Primary Problem.Human Factors" -> "Anomaly.Ground Excursion.Runway";
+	"Airspace.Class D" -> "Contributing Factors / Situations.Human Factors";
+	"Airspace.Class D" -> "Primary Problem.Human Factors";
+	"Airspace.Class D" -> "Anomaly.Ground Excursion.Runway";
+}

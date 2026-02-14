@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; General.Maintenance Action",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During climb phase at FL250; we encountered severe turbulence and heavy rain. The aircraft began to deviate from the assigned altitude and speed. The left engine experienced a sudden surge in vibration, which the Captain identified as a potential failure. The Captain initiated a go-around procedure and requested vectors back to the departure airport. During the go-around, the aircraft crossed the assigned altitude restriction, which triggered a warning. The First Officer immediately adjusted the altitude to comply with the restrictions. After completing the go-around, we conducted a thorough maintenance check on the left engine and found no immediate issues. We then resumed our cargo delivery mission with a revised flight plan."
+}
+```
+
+This JSON structure provides a realistic scenario based on the given guidelines, including all necessary fields and values.

@@ -1,0 +1,8 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Aircraft";
+	"Flight Phase.Final Approach" -> "Primary Problem.Aircraft";
+}

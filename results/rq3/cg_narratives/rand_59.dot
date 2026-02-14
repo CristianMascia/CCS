@@ -1,0 +1,13 @@
+strict digraph {
+"Cabin Activity.Safety Related Duties";
+"Anomaly.Deviation - Speed.All Types";
+"Result.Air Traffic Control.Provided Assistance";
+"Qualification.Flight Attendant.Current";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Deviation - Speed.All Types";
+"Cabin Activity.Safety Related Duties" -> "Result.Air Traffic Control.Provided Assistance";
+"Cabin Activity.Safety Related Duties" -> "Qualification.Flight Attendant.Current";
+"Anomaly.Deviation - Speed.All Types" -> "Cabin Activity.Safety Related Duties";
+"Anomaly.Deviation - Speed.All Types" -> "Result.Air Traffic Control.Provided Assistance";
+"Qualification.Flight Attendant.Current" -> "Anomaly.Deviation - Speed.All Types";
+"Qualification.Flight Attendant.Current" -> "Result.Air Traffic Control.Provided Assistance";
+}

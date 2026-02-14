@@ -1,0 +1,8 @@
+strict digraph {
+"Anomaly.Deviation - Speed.All Types";
+"Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Airspace.Class E";
+"Anomaly.Deviation - Speed.All Types" -> "Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Airspace.Class E" -> "Anomaly.Deviation - Speed.All Types";
+"Airspace.Class E" -> "Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+}

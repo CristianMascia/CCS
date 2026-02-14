@@ -1,0 +1,30 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Weather Elements / Visibility.Rain";
+	"Weather Elements / Visibility.Thunderstorm" -> "Mission.Passenger";
+	"Weather Elements / Visibility.Thunderstorm" -> "Flight Phase.Initial Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Took Evasive Action";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.General.None Reported / Taken";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Weather";
+	"Weather Elements / Visibility.Rain" -> "Mission.Passenger";
+	"Weather Elements / Visibility.Rain" -> "Flight Phase.Initial Approach";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Took Evasive Action";
+	"Weather Elements / Visibility.Rain" -> "Result.General.None Reported / Taken";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Weather";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Result.General.None Reported / Taken";
+	"Flight Phase.Initial Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Phase.Initial Approach" -> "Result.Flight Crew.Took Evasive Action";
+	"Flight Phase.Initial Approach" -> "Primary Problem.Weather";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Result.General.None Reported / Taken";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Weather";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Weather";
+	"Primary Problem.Weather" -> "Mission.Passenger";
+	"Primary Problem.Weather" -> "Result.General.None Reported / Taken";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Weather";
+}

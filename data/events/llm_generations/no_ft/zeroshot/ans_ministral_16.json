@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "Marginal",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue",
+    "Function": "Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "The aircraft, a commercial cargo drone, was flying under IFR conditions in a marginal weather situation characterized by icing and turbulence. The drone encountered an unexpected icing event during the initial climb phase, causing a loss of control. The pilot, a commercial pilot, was unable to maintain control and the drone entered an unstabilized descent. The air traffic controller provided assistance by issuing a new clearance and the pilot executed a go-around, successfully avoiding a crash. The drone was damaged but the crew managed to land it safely in an emergency condition."
+}

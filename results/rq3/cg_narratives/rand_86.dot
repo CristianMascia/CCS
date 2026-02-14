@@ -1,0 +1,13 @@
+strict digraph {
+"Cabin Activity.Safety Related Duties";
+"Anomaly.Ground Incursion.Taxiway";
+"Flight Plan.IFR";
+"Contributing Factors / Situations.Software and Automation";
+"Function.Flight Crew.Single Pilot";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Ground Incursion.Taxiway";
+"Anomaly.Ground Incursion.Taxiway" -> "Contributing Factors / Situations.Software and Automation";
+"Flight Plan.IFR" -> "Anomaly.Ground Incursion.Taxiway";
+"Contributing Factors / Situations.Software and Automation" -> "Flight Plan.IFR";
+"Contributing Factors / Situations.Software and Automation" -> "Function.Flight Crew.Single Pilot";
+"Function.Flight Crew.Single Pilot" -> "Anomaly.Ground Incursion.Taxiway";
+}

@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Cruise; Descent",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Less Severe; Inflight Event/Encounter.Aircraft",
+    "Result": "Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Software and Automation",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During cruise phase, we encountered severe turbulence and rain. The aircraft's systems began to malfunction, including the autopilot and some critical avionics. The Captain took over manual control and initiated troubleshooting procedures. We faced challenges with the MCDU and other critical systems, which required quick action to regain control. After several attempts, we managed to restore the MCDU and autopilot functions. The crew communicated effectively with ATC and requested vectors to avoid further turbulence. We successfully landed the aircraft safely, and no significant damage occurred. The primary issues were attributed to the aircraft's systems and human factors, particularly situational awareness and troubleshooting under stress."
+}

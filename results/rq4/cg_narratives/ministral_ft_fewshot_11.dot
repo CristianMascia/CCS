@@ -1,0 +1,24 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Flight Plan.IFR";
+	"Weather Elements / Visibility.Thunderstorm" -> "Mission.Passenger";
+	"Weather Elements / Visibility.Thunderstorm" -> "Flight Phase.Final Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Aircraft";
+	"Flight Plan.IFR" -> "Flight Phase.Final Approach";
+	"Flight Plan.IFR" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Plan.IFR" -> "Primary Problem.Aircraft";
+	"Flight Plan.IFR" -> "Result.General.None Reported / Taken";
+	"Mission.Passenger" -> "Flight Phase.Final Approach";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Phase.Final Approach" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Aircraft";
+	"Weather Elements / Visibility.Rain" -> "Flight Phase.Final Approach";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Aircraft";
+	"Light.Daylight" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Final Approach";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Result.General.None Reported / Taken" -> "Primary Problem.Aircraft";
+}

@@ -1,0 +1,15 @@
+strict digraph "" {
+	"Light.Daylight" -> "Flight Phase.Final Approach";
+	"Light.Daylight" -> "Route In Use.Visual Approach";
+	"Light.Daylight" -> "Contributing Factors / Situations.Airspace Structure";
+	"Flight Phase.Final Approach" -> "Route In Use.Visual Approach";
+	"Flight Phase.Final Approach" -> "Contributing Factors / Situations.Airspace Structure";
+	"Route In Use.Visual Approach" -> "Contributing Factors / Situations.Airspace Structure";
+	"Flight Plan.VFR" -> "Flight Phase.Final Approach";
+	"Flight Plan.VFR" -> "Route In Use.Visual Approach";
+	"Flight Plan.VFR" -> "Contributing Factors / Situations.Airspace Structure";
+	"Flight Plan.VFR" -> "Mission.Passenger";
+	"Mission.Passenger" -> "Flight Phase.Final Approach";
+	"Mission.Passenger" -> "Route In Use.Visual Approach";
+	"Mission.Passenger" -> "Contributing Factors / Situations.Airspace Structure";
+}

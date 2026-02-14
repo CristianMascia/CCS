@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Icing",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "Approximately 2 hours into flight; level at FL380; I scanned engine instruments and noticed the #3 engine Oil quantity ambered box 4 (qts). No other alerts or warnings presented. Additionally; other engine parameters were normal. We did not notice if the drop to 4 qts was instant or a gradual loss. Soon after; the amber boxed 4 changed to a simple white 4; and alternated back n forth. We referred to QRH; which directed us to monitor. We made contact with dispatch and maintenance control to discuss further. Since this was planned flight to ZZZ; we the crew; decided it was not a good idea to continue and would require to divert. We discussed ZZZ1; 200 nm away and ZZZ2; 400 nm or so. Quantity stayed steady at 4qts. Dispatch suggested ZZZ3 as preferred field. We said ok since engine was running and no further decrease in oil qty.  We coordinated with ZZZ4 center and we're given clearance to ZZZ3.  We planned to land with 3 engines operating.  About 10 min later; quantity decreased to 3 qts."
+}

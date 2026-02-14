@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Critical; Inflight Event/Encounter.Aircraft",
+    "Result": "General.None Reported / Taken",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "At approximately 1 hour and 30 minutes into the flight, level at FL350, we noticed a sudden decrease in engine power on the #2 engine. The engine parameters indicated a loss of thrust, accompanied by an increase in exhaust gas temperature (EGT). The captain immediately checked the engine instruments and confirmed a possible fuel supply issue. We initiated the engine checklist, but the situation did not improve. The EGT continued to rise, and the engine performance degraded further. The captain decided to perform a go-around to investigate the issue. After executing the go-around procedure, we observed a significant improvement in engine performance, but the EGT remained elevated. We continued the approach and landed safely at the destination airport. No immediate issues were found upon inspection of the engine post-flight, but maintenance recommended further diagnostic tests to ensure safety."
+}

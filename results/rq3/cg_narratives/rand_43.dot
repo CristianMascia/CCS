@@ -1,0 +1,12 @@
+strict digraph {
+"Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Anomaly.Ground Excursion.Taxiway";
+"Result.Aircraft.Aircraft Damaged";
+"Qualification.Maintenance.Airframe";
+"Anomaly.Ground Event/Encounter.Weather / Turbulence" -> "Anomaly.Ground Excursion.Taxiway";
+"Anomaly.Ground Excursion.Taxiway" -> "Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Anomaly.Ground Excursion.Taxiway" -> "Result.Aircraft.Aircraft Damaged";
+"Anomaly.Ground Excursion.Taxiway" -> "Qualification.Maintenance.Airframe";
+"Result.Aircraft.Aircraft Damaged" -> "Anomaly.Ground Excursion.Taxiway";
+"Qualification.Maintenance.Airframe" -> "Result.Aircraft.Aircraft Damaged";
+}

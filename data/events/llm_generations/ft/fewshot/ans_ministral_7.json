@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Turbulence; Windshear",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Final Approach; Landing",
+    "Route In Use": "Vectors",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Inflight Event/Encounter.Object; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "General.Evacuated; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Situational Awareness; Communication Breakdown",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine",
+    "Narrative": "During the final approach to airport ZZZZ, the captain and first officer were both distracted by cabin activity. The captain was conducting a routine safety briefing while the first officer was focusing on the flight controls. Just after entering the airport's airspace, the aircraft encountered sudden turbulence and a strong windshear. The captain noticed a large object near the aircraft, which he initially believed was part of the airport's infrastructure. However, it was later identified as a large bird. The captain attempted to maneuver the aircraft away from the object but misinterpreted the wind shear conditions, causing the aircraft to lose control. The aircraft descended rapidly, and the crew had to take evasive action to regain control. Despite their best efforts, the aircraft impacted the ground, resulting in significant damage. The cabin crew evacuated all passengers safely, and a thorough investigation is underway to determine the exact cause of the incident and prevent future occurrences."
+}

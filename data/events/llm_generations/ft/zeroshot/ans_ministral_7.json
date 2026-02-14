@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical",
+    "Result": "Flight Crew.Diverted; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Software and Automation",
+    "Primary Problem": "Software and Automation",
+    "Human Factors": "Fatigue; Communication Breakdown",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Commercial",
+    "Narrative": "The aircraft took off in VMC (Visual Meteorological Conditions) with moderate rain and turbulence. The aircraft operator was an air carrier flying a passenger mission in IFR (Instrument Flight Rules) conditions. The flight plan was direct, and the route was in Class A airspace. During the initial climb, the aircraft encountered a critical malfunction with the fuel system, causing a fuel issue. Despite the captain's attempt to regain aircraft control, the crew was forced to divert to an alternate airport. The aircraft sustained significant damage, but no injuries were reported. The contributing factors included the malfunctioning aircraft equipment, human fatigue, and communication breakdown."
+}

@@ -1,0 +1,10 @@
+strict digraph {
+"Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Light.Night";
+"Anomaly.Ground Incursion.Runway";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met" -> "Anomaly.Ground Incursion.Runway";
+"Light.Night" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Anomaly.Ground Incursion.Runway" -> "Anomaly.Deviation - Track/Heading.All Types";
+}

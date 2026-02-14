@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Inflight Shutdown; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue; Communication Breakdown",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial climb from ZZZ airport; the aircraft encountered heavy rain and thunderstorms. The captain noticed the aircraft's performance degrading and decided to divert to YYY airport due to crossing restrictions and severe turbulence. The ECAM displayed an APU (Auxiliary Power Unit) fault, and the captain initiated the corresponding checklist. However, the checklist was lengthy and complex, causing communication breakdown between the captain and first officer. Despite the efforts to maintain control, the aircraft experienced a significant drop in altitude, crossing a restricted altitude band. ATC provided assistance, and the aircraft safely landed at YYY. The post-incident analysis revealed that the APU issue was due to moisture ingress into the APU components, exacerbated by the weather conditions. The captain suggested enhancing the pre-flight weather checks and implementing stricter procedures for dealing with APU faults."
+}

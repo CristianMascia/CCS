@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "Mixed",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise; Descent; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.None Reported / Taken; Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Weather",
+    "Human Factors": "Fatigue; Distraction",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "During the night, the aircraft was flying through mixed weather conditions, including icing and rain. The flight crew was operating under IFR and had a cargo delivery mission. During the cruise phase, the aircraft encountered severe turbulence, which led to a loss of situational awareness among the pilots. Fatigue and distraction further contributed to the situation. The aircraft deviated from its assigned altitude, crossing a restriction not met due to the turbulence and the deteriorating weather conditions. The flight crew executed a go-around and landed the aircraft safely, but the incident highlighted the need for better fatigue management and improved procedures for handling extreme weather conditions."
+}
+```
+
+This JSON structure provides a comprehensive report of an aircraft incident, incorporating various factors and conditions that could have contributed to the event.

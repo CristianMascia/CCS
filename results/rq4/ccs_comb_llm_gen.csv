@@ -1,0 +1,535 @@
+LLM,PTYPE,FT,REP,Target,ACE,LowerBound,UpperBound
+llama3_1,fewshot,ft,0,Result.Flight Crew.Diverted,0.05115,0.04095,0.06235
+llama3_1,fewshot,ft,0,Result.Flight Crew.Overcame Equipment Problem,0.4423999999999999,0.4175,0.4642
+llama3_1,fewshot,ft,0,Result.Flight Crew.Regained Aircraft Control,0.2421916452645434,0.20995,0.265
+llama3_1,fewshot,ft,1,Result.General.Flight Cancelled / Delayed,0.4670477184376481,0.44265,0.4881
+llama3_1,fewshot,ft,1,Result.Flight Crew.Landed in Emergency Condition,0.0273139937888427,0.0158,0.03815
+llama3_1,fewshot,ft,1,Result.Flight Crew.Overcame Equipment Problem,0.10495,0.09165,0.12425
+llama3_1,fewshot,ft,2,Result.Flight Crew.Overcame Equipment Problem,0.0725,0.0606,0.0890499999999999
+llama3_1,fewshot,ft,2,Result.Flight Crew.Rejected Takeoff,0.0309999900658925,0.025,0.041
+llama3_1,fewshot,ft,3,Result.General.Maintenance Action,0.9197282945594564,0.9082,0.9302
+llama3_1,fewshot,ft,4,Result.General.Evacuated,-0.0023407832431872,-0.0113499999999999,0.01
+llama3_1,fewshot,ft,4,Result.Aircraft.Aircraft Damaged,0.4599999949359729,0.4446,0.4823
+llama3_1,fewshot,ft,5,Result.General.Maintenance Action,0.1758649790735336,0.1648,0.2042
+llama3_1,fewshot,ft,6,Result.Flight Crew.Became Reoriented,0.671562785878063,0.65495,0.71115
+llama3_1,fewshot,ft,6,Result.Air Traffic Control.Issued New Clearance,0.5510414134467142,0.51735,0.5695
+llama3_1,fewshot,ft,7,Result.Flight Crew.Landed in Emergency Condition,0.046,0.0366,0.05405
+llama3_1,fewshot,ft,7,Result.Aircraft.Aircraft Damaged,0.004,0.0,0.00705
+llama3_1,fewshot,ft,8,Result.Flight Crew.Overcame Equipment Problem,0.5292000000000001,0.50135,0.5613499999999999
+llama3_1,fewshot,ft,9,Result.General.Flight Cancelled / Delayed,0.2180867839934871,0.1972,0.2382
+llama3_1,fewshot,ft,9,Result.Flight Crew.Overcame Equipment Problem,0.3059999925494194,0.28435,0.3221
+llama3_1,fewshot,ft,10,Result.Flight Crew.Overcame Equipment Problem,0.3125183810897709,0.29085,0.3461999999999999
+llama3_1,fewshot,ft,11,Result.Flight Crew.Became Reoriented,0.01765,0.0068,0.0281
+llama3_1,fewshot,ft,11,Result.Flight Crew.Took Evasive Action,0.5319414569732799,0.5076,0.55855
+llama3_1,fewshot,ft,12,Result.Flight Crew.Executed Go Around / Missed Approach,0.002999994491337,0.0,0.008
+llama3_1,fewshot,ft,13,Result.General.Maintenance Action,0.6735842509964831,0.6524,0.6952499999999999
+llama3_1,fewshot,ft,13,Result.Flight Crew.Regained Aircraft Control,0.0379999904098843,0.02595,0.04305
+llama3_1,fewshot,ft,13,Result.Flight Crew.Took Evasive Action,-0.0235894075440431,-0.03215,-0.0158999999999999
+llama3_1,fewshot,ft,14,Result.Air Traffic Control.Provided Assistance,0.269,0.2459,0.2874
+llama3_1,fewshot,ft,15,Result.General.Flight Cancelled / Delayed,0.004999998428644,0.0019,0.0083
+llama3_1,fewshot,ft,15,Result.General.Maintenance Action,0.0386663547764265,0.0328,0.048
+llama3_1,fewshot,ft,16,Result.General.Flight Cancelled / Delayed,0.5911086353319829,0.5762499999999999,0.60445
+llama3_1,fewshot,ft,16,Result.General.Maintenance Action,0.0499999974062766,0.04275,0.0602
+llama3_1,fewshot,ft,16,Result.Flight Crew.Landed in Emergency Condition,0.0999999934072621,0.08585,0.118
+llama3_1,fewshot,ft,16,Result.Air Traffic Control.Provided Assistance,0.3650999999999999,0.35095,0.3909999999999999
+llama3_1,fewshot,ft,17,Result.Flight Crew.Diverted,0.0059999977481641,0.00295,0.013
+llama3_1,fewshot,ft,17,Result.Flight Crew.Landed in Emergency Condition,-0.00275,-0.0052999999999999,0.0
+llama3_1,fewshot,ft,17,Result.Air Traffic Control.Issued New Clearance,-0.00885,-0.01205,-0.0059499999999999
+llama3_1,fewshot,ft,17,Result.Air Traffic Control.Provided Assistance,-0.0010169524364305,-0.00705,0.00935
+llama3_1,fewshot,ft,18,Result.General.Maintenance Action,0.6602010843327335,0.6308,0.68115
+llama3_1,fewshot,ft,18,Result.Flight Crew.Inflight Shutdown,0.0089999986253336,0.00055,0.01405
+llama3_1,fewshot,ft,19,Result.General.Flight Cancelled / Delayed,0.7027868097828904,0.68475,0.7166
+llama3_1,fewshot,ft,19,Result.Flight Crew.Diverted,0.2274507575214461,0.20895,0.2440999999999999
+llama3_1,fewshot,ft,19,Result.Air Traffic Control.Provided Assistance,0.8102948980787918,0.8008,0.8331
+llama3_1,fewshot,no_ft,0,Result.Flight Crew.Executed Go Around / Missed Approach,0.0605499999999999,0.0479499999999999,0.07335
+llama3_1,fewshot,no_ft,0,Result.Flight Crew.Overcame Equipment Problem,0.0093506798116542,0.00195,0.01305
+llama3_1,fewshot,no_ft,1,Result.Flight Crew.Became Reoriented,0.1115454327822823,0.10475,0.13135
+llama3_1,fewshot,no_ft,1,Result.Air Traffic Control.Issued New Clearance,0.0659010267132352,0.05155,0.07725
+llama3_1,fewshot,no_ft,1,Result.Air Traffic Control.Provided Assistance,0.6689999925494193,0.65175,0.6891999999999999
+llama3_1,fewshot,no_ft,2,Result.Flight Crew.Overcame Equipment Problem,0.0843,0.07275,0.0961
+llama3_1,fewshot,no_ft,2,Result.Air Traffic Control.Issued New Clearance,0.0659999925494194,0.0519,0.0811
+llama3_1,fewshot,no_ft,3,Result.General.None Reported / Taken,-0.40685,-0.4420499999999999,-0.37955
+llama3_1,fewshot,no_ft,4,Result.General.Evacuated,-0.0010000074505805,-0.0070499999999999,0.00815
+llama3_1,fewshot,no_ft,4,Result.Flight Crew.Overcame Equipment Problem,0.023646527284547,0.016,0.0310499999999999
+llama3_1,fewshot,no_ft,5,Result.General.Maintenance Action,0.364,0.3288,0.3884
+llama3_1,fewshot,no_ft,5,Result.Flight Crew.Inflight Shutdown,0.0050999999999999,-0.0071999999999999,0.0131
+llama3_1,fewshot,no_ft,5,Result.Flight Crew.Landed in Emergency Condition,0.0304654645146174,0.01795,0.03925
+llama3_1,fewshot,no_ft,6,Result.Flight Crew.Became Reoriented,0.5796394981650886,0.5629,0.61
+llama3_1,fewshot,no_ft,6,Result.Air Traffic Control.Issued New Clearance,0.7687,0.75,0.78915
+llama3_1,fewshot,no_ft,7,Result.Flight Crew.Became Reoriented,-0.0070000019558213,-0.01005,0.0
+llama3_1,fewshot,no_ft,7,Result.Flight Crew.Executed Go Around / Missed Approach,0.04825,0.04085,0.05405
+llama3_1,fewshot,no_ft,8,Result.Flight Crew.Took Evasive Action,0.0599999925494193,0.04785,0.0801
+llama3_1,fewshot,no_ft,8,Result.Air Traffic Control.Issued New Clearance,0.193825901529358,0.1819,0.2165
+llama3_1,fewshot,no_ft,9,Result.General.Flight Cancelled / Delayed,0.0189999943869121,0.012,0.02725
+llama3_1,fewshot,no_ft,9,Result.Flight Crew.Overcame Equipment Problem,0.0266,0.01895,0.03315
+llama3_1,fewshot,no_ft,10,Result.Flight Crew.Diverted,0.1709209622077826,0.1538,0.18625
+llama3_1,fewshot,no_ft,10,Result.Flight Crew.Overcame Equipment Problem,0.3129753465195346,0.2986999999999999,0.3411999999999999
+llama3_1,fewshot,no_ft,11,Result.Flight Crew.Became Reoriented,0.0139999911775312,0.00685,0.0203
+llama3_1,fewshot,no_ft,11,Result.Flight Crew.Took Evasive Action,0.5320997970493029,0.5107,0.5773499999999999
+llama3_1,fewshot,no_ft,12,Result.General.Maintenance Action,0.0558999999999999,0.0447,0.0661
+llama3_1,fewshot,no_ft,12,Result.Flight Crew.Took Evasive Action,0.1085328075813649,0.0845,0.123
+llama3_1,fewshot,no_ft,13,Result.General.Maintenance Action,0.3308,0.3055,0.3566499999999999
+llama3_1,fewshot,no_ft,13,Result.Flight Crew.Regained Aircraft Control,0.0153,0.0089,0.02105
+llama3_1,fewshot,no_ft,13,Result.Flight Crew.Took Evasive Action,-0.02515,-0.03115,-0.0198499999999999
+llama3_1,fewshot,no_ft,14,Result.Air Traffic Control.Provided Assistance,0.27535,0.25575,0.2961499999999999
+llama3_1,fewshot,no_ft,15,Result.General.Flight Cancelled / Delayed,0.0317631601222048,0.024,0.04035
+llama3_1,fewshot,no_ft,15,Result.General.Maintenance Action,-0.0018499999999999,-0.0050499999999999,0.0
+llama3_1,fewshot,no_ft,16,Result.General.Flight Cancelled / Delayed,0.7470999999999999,0.7259,0.7594
+llama3_1,fewshot,no_ft,16,Result.General.Maintenance Action,0.7186919112575295,0.6898,0.7325
+llama3_1,fewshot,no_ft,16,Result.Flight Crew.Landed in Emergency Condition,0.2619999926466974,0.24695,0.2773
+llama3_1,fewshot,no_ft,16,Result.Air Traffic Control.Provided Assistance,0.7919500000000002,0.77095,0.8103499999999999
+llama3_1,fewshot,no_ft,17,Result.Flight Crew.Diverted,-2.581599014016321e-10,-0.0020499999999999,0.00105
+llama3_1,fewshot,no_ft,17,Result.Flight Crew.Landed in Emergency Condition,0.003,-0.0020499999999999,0.0081
+llama3_1,fewshot,no_ft,18,Result.General.Maintenance Action,0.4164499999999999,0.39895,0.4391
+llama3_1,fewshot,no_ft,18,Result.Flight Crew.Diverted,0.0029999900658925,0.00095,0.00605
+llama3_1,fewshot,no_ft,19,Result.General.Flight Cancelled / Delayed,0.703640422634908,0.6798000000000001,0.7281
+llama3_1,fewshot,no_ft,19,Result.Flight Crew.Diverted,0.2290311936204943,0.20955,0.2543
+llama3_1,fewshot,no_ft,19,Result.Air Traffic Control.Provided Assistance,0.8041178791964335,0.7899,0.82775
+llama3_1,zeroshot,ft,0,Result.Flight Crew.Executed Go Around / Missed Approach,-0.00135,-0.002,0.0
+llama3_1,zeroshot,ft,0,Result.Flight Crew.Took Evasive Action,0.7036146005055618,0.6859999999999999,0.7172
+llama3_1,zeroshot,ft,1,Result.General.Maintenance Action,0.003999998391574,0.002,0.0081
+llama3_1,zeroshot,ft,1,Result.Flight Crew.Overcame Equipment Problem,0.0390080082851536,0.026,0.0501
+llama3_1,zeroshot,ft,2,Result.General.Maintenance Action,0.00555,0.0009,0.0081
+llama3_1,zeroshot,ft,2,Result.Flight Crew.Overcame Equipment Problem,0.0044164671875644,-0.0010999999999999,0.00805
+llama3_1,zeroshot,ft,3,Result.General.Maintenance Action,0.0059999978560353,0.00195,0.014
+llama3_1,zeroshot,ft,3,Result.Flight Crew.Executed Go Around / Missed Approach,0.0139999960540601,0.0069,0.0221
+llama3_1,zeroshot,ft,4,Result.General.Maintenance Action,0.0165645371059136,0.00885,0.02105
+llama3_1,zeroshot,ft,4,Result.Flight Crew.Rejected Takeoff,-2.956567933117232e-09,-0.001,0.001
+llama3_1,zeroshot,ft,5,Result.General.Evacuated,8.673617379884036e-20,-0.00805,0.0081
+llama3_1,zeroshot,ft,5,Result.Flight Crew.Overcame Equipment Problem,0.0033,-0.0020999999999999,0.00805
+llama3_1,zeroshot,ft,6,Result.Flight Crew.Landed in Emergency Condition,0.01505,0.0059,0.02315
+llama3_1,zeroshot,ft,6,Result.Aircraft.Equipment Problem Dissipated,-3.9489750411196055e-09,-0.001,0.0
+llama3_1,zeroshot,ft,7,Result.Flight Crew.Became Reoriented,0.0037051488518048,-0.0022499999999999,0.01
+llama3_1,zeroshot,ft,7,Result.Flight Crew.Diverted,0.4077,0.3917,0.4281
+llama3_1,zeroshot,ft,8,Result.Flight Crew.Landed in Emergency Condition,0.0173950341701478,0.01285,0.0271
+llama3_1,zeroshot,ft,8,Result.Air Traffic Control.Issued New Clearance,0.014,0.0037,0.02115
+llama3_1,zeroshot,ft,9,Result.Flight Crew.Landed in Emergency Condition,0.0069999920573572,-4.999999999999916e-05,0.0141
+llama3_1,zeroshot,ft,9,Result.Aircraft.Equipment Problem Dissipated,-3.30250328269715e-09,-0.001,0.0
+llama3_1,zeroshot,ft,10,Result.Flight Crew.Executed Go Around / Missed Approach,0.003999988079071,0.0,0.00805
+llama3_1,zeroshot,ft,11,Result.Flight Crew.Executed Go Around / Missed Approach,0.035,0.0249,0.0431
+llama3_1,zeroshot,ft,11,Result.Aircraft.Equipment Problem Dissipated,0.001,0.0,0.003
+llama3_1,zeroshot,ft,12,Result.General.Maintenance Action,-8.940696716398998e-09,-0.002,0.00305
+llama3_1,zeroshot,ft,12,Result.Flight Crew.Overcame Equipment Problem,0.1972437181207963,0.17695,0.2128
+llama3_1,zeroshot,ft,13,Result.Flight Crew.Landed in Emergency Condition,-0.0020000127724238,-0.0040499999999999,-0.0009499999999999
+llama3_1,zeroshot,ft,14,Result.Flight Crew.Landed in Emergency Condition,0.0109999923260526,0.00595,0.019
+llama3_1,zeroshot,ft,15,Result.Flight Crew.Landed in Emergency Condition,0.01675,0.0098,0.024
+llama3_1,zeroshot,ft,15,Result.Aircraft.Aircraft Damaged,0.0141,0.00695,0.01925
+llama3_1,zeroshot,ft,16,Result.Flight Crew.Landed in Emergency Condition,0.0139999961702132,0.00795,0.0249999999999999
+llama3_1,zeroshot,ft,16,Result.Air Traffic Control.Issued New Clearance,0.0452113907599406,0.02495,0.05505
+llama3_1,zeroshot,ft,17,Result.General.Evacuated,-0.001338058488434,-0.0121999999999999,0.0082
+llama3_1,zeroshot,ft,17,Result.Flight Crew.Landed in Emergency Condition,0.01255,0.00595,0.017
+llama3_1,zeroshot,ft,18,Result.Flight Crew.Landed in Emergency Condition,0.0039999970197677,-0.0010999999999999,0.013
+llama3_1,zeroshot,ft,18,Result.Air Traffic Control.Issued New Clearance,0.0255,0.0108,0.03915
+llama3_1,zeroshot,ft,19,Result.Flight Crew.Landed in Emergency Condition,0.0099999978423589,0.00295,0.01345
+llama3_1,zeroshot,ft,19,Result.Aircraft.Equipment Problem Dissipated,0.0009999884102079,0.0,0.002
+llama3_1,zeroshot,no_ft,0,Result.Flight Crew.Executed Go Around / Missed Approach,-0.00100000778412,-0.003,0.00105
+llama3_1,zeroshot,no_ft,0,Result.Flight Crew.Took Evasive Action,0.6979999973117758,0.6706,0.7256
+llama3_1,zeroshot,no_ft,1,Result.General.Maintenance Action,0.0049999989175471,0.00295,0.00905
+llama3_1,zeroshot,no_ft,1,Result.Flight Crew.Overcame Equipment Problem,0.03715,0.02795,0.0442
+llama3_1,zeroshot,no_ft,2,Result.General.Maintenance Action,0.004999994970862,0.0,0.01105
+llama3_1,zeroshot,no_ft,2,Result.Flight Crew.Overcame Equipment Problem,0.0026537084515329,-0.001,0.0092
+llama3_1,zeroshot,no_ft,3,Result.General.Maintenance Action,0.00925,0.0029,0.01505
+llama3_1,zeroshot,no_ft,3,Result.Flight Crew.Executed Go Around / Missed Approach,0.014999988079071,0.0059,0.01905
+llama3_1,zeroshot,no_ft,4,Result.General.Maintenance Action,0.0119999968215457,0.00785,0.0202
+llama3_1,zeroshot,no_ft,4,Result.Flight Crew.Rejected Takeoff,-7.748099190778116e-10,0.0,0.00105
+llama3_1,zeroshot,no_ft,5,Result.General.Evacuated,-2.015412919669987e-09,-0.0080999999999999,0.00715
+llama3_1,zeroshot,no_ft,5,Result.Flight Crew.Overcame Equipment Problem,0.0029999994388348,-0.001,0.00705
+llama3_1,zeroshot,no_ft,6,Result.Flight Crew.Landed in Emergency Condition,0.0149999900658925,0.0118,0.022
+llama3_1,zeroshot,no_ft,6,Result.Aircraft.Equipment Problem Dissipated,-7.888850043777325e-09,-0.001,5.000000000000072e-05
+llama3_1,zeroshot,no_ft,7,Result.Flight Crew.Became Reoriented,0.0062,0.0009,0.0122
+llama3_1,zeroshot,no_ft,7,Result.Flight Crew.Diverted,0.4134542345329149,0.39285,0.43755
+llama3_1,zeroshot,no_ft,8,Result.Flight Crew.Landed in Emergency Condition,0.0179999966476281,0.00885,0.02505
+llama3_1,zeroshot,no_ft,8,Result.Air Traffic Control.Issued New Clearance,0.013,0.00485,0.02255
+llama3_1,zeroshot,no_ft,9,Result.Flight Crew.Landed in Emergency Condition,0.0069999964331707,0.001,0.01405
+llama3_1,zeroshot,no_ft,9,Result.Aircraft.Equipment Problem Dissipated,-5.478723459851004e-09,0.0,5.000000000000072e-05
+llama3_1,zeroshot,no_ft,10,Result.Flight Crew.Executed Go Around / Missed Approach,0.002999998176895,0.0009,0.007
+llama3_1,zeroshot,no_ft,11,Result.Flight Crew.Executed Go Around / Missed Approach,0.0349999929127278,0.0269,0.0422
+llama3_1,zeroshot,no_ft,11,Result.Aircraft.Equipment Problem Dissipated,0.0009999948491581,0.0,0.002
+llama3_1,zeroshot,no_ft,12,Result.General.Maintenance Action,-1.11758708955017e-08,-0.0031499999999999,0.00205
+llama3_1,zeroshot,no_ft,12,Result.Flight Crew.Overcame Equipment Problem,0.1921,0.17195,0.2134
+llama3_1,zeroshot,no_ft,13,Result.Flight Crew.Landed in Emergency Condition,-0.0040000074505805,-0.00805,-0.0008999999999999
+llama3_1,zeroshot,no_ft,14,Result.Flight Crew.Landed in Emergency Condition,0.0097296109773397,0.00395,0.0153
+llama3_1,zeroshot,no_ft,15,Result.Flight Crew.Landed in Emergency Condition,0.0169999925494194,0.00995,0.0243
+llama3_1,zeroshot,no_ft,15,Result.Aircraft.Aircraft Damaged,0.0139999984804627,0.00975,0.018
+llama3_1,zeroshot,no_ft,16,Result.Flight Crew.Landed in Emergency Condition,0.0127041448821848,0.009,0.022
+llama3_1,zeroshot,no_ft,16,Result.Air Traffic Control.Issued New Clearance,0.0423953760913997,0.02675,0.06215
+llama3_1,zeroshot,no_ft,17,Result.General.Evacuated,-2.9355083737652822e-09,-0.00405,0.0049999999999999
+llama3_1,zeroshot,no_ft,17,Result.Flight Crew.Landed in Emergency Condition,0.0129999925494194,0.0055,0.0181
+llama3_1,zeroshot,no_ft,18,Result.Flight Crew.Landed in Emergency Condition,0.0079999885519265,0.002,0.0122
+llama3_1,zeroshot,no_ft,18,Result.Air Traffic Control.Issued New Clearance,0.0239999962747097,0.01585,0.0364
+llama3_1,zeroshot,no_ft,19,Result.Flight Crew.Landed in Emergency Condition,0.0129999925494194,0.00795,0.01915
+llama3_1,zeroshot,no_ft,19,Result.Aircraft.Equipment Problem Dissipated,-5.381771338796268e-10,0.0,0.001
+ministral,fewshot,ft,0,Result.Flight Crew.Diverted,0.0059999900658925,0.00185,0.01
+ministral,fewshot,ft,0,Result.Air Traffic Control.Issued New Clearance,0.0281059860351789,0.01595,0.0382
+ministral,fewshot,ft,1,Result.Flight Crew.Became Reoriented,-0.0049,-0.0099999999999999,0.00205
+ministral,fewshot,ft,1,Result.Flight Crew.Diverted,0.0929999963612538,0.07755,0.1002499999999999
+ministral,fewshot,ft,1,Result.Air Traffic Control.Issued New Clearance,-0.0040000016695528,-0.008,0.00335
+ministral,fewshot,ft,1,Result.Air Traffic Control.Provided Assistance,0.655712374503715,0.62675,0.6812999999999999
+ministral,fewshot,ft,1,Result.Aircraft.Aircraft Damaged,0.0684726890151249,0.0569,0.0752
+ministral,fewshot,ft,2,Result.Flight Crew.Diverted,0.00295,0.00095,0.006
+ministral,fewshot,ft,2,Result.Air Traffic Control.Issued New Clearance,0.0079999907078618,-4.99999999999992e-05,0.0134
+ministral,fewshot,ft,3,Result.Flight Crew.Diverted,0.0019999986535018,0.00095,0.00605
+ministral,fewshot,ft,3,Result.Flight Crew.Landed in Emergency Condition,-0.0020000039710989,-0.005,0.0003
+ministral,fewshot,ft,4,Result.General.None Reported / Taken,-0.5190000054444948,-0.5396,-0.49085
+ministral,fewshot,ft,4,Result.Flight Crew.Regained Aircraft Control,0.0029999946884741,0.001,0.00605
+ministral,fewshot,ft,5,Result.General.Evacuated,0.0017,-0.0051499999999999,0.0091
+ministral,fewshot,ft,5,Result.Flight Crew.Landed in Emergency Condition,-0.0010000028882703,-0.0030499999999999,0.0022
+ministral,fewshot,ft,6,Result.General.Evacuated,0.0019999967891595,-0.0052999999999999,0.00825
+ministral,fewshot,ft,6,Result.Air Traffic Control.Issued New Clearance,0.3072836206379686,0.27975,0.328
+ministral,fewshot,ft,7,Result.General.Evacuated,-2.799362287778822e-09,-0.0080499999999999,0.00905
+ministral,fewshot,ft,7,Result.Aircraft.Aircraft Damaged,-1.2506465879298484e-08,-0.003,0.001
+ministral,fewshot,ft,8,Result.Flight Crew.Diverted,-1.1289745749051318e-09,-0.0010499999999999,0.002
+ministral,fewshot,ft,8,Result.Air Traffic Control.Issued New Clearance,0.4027,0.3719,0.43145
+ministral,fewshot,ft,9,Result.General.Maintenance Action,0.0497891740538133,0.0397,0.0552
+ministral,fewshot,ft,9,Result.Aircraft.Aircraft Damaged,-5.863525300660224e-09,-0.003,0.003
+ministral,fewshot,ft,10,Result.Flight Crew.Diverted,-0.0010000017561442,-0.002,0.002
+ministral,fewshot,ft,10,Result.Flight Crew.Landed in Emergency Condition,0.0019999926549908,-0.0050499999999999,0.00505
+ministral,fewshot,ft,11,Result.General.Evacuated,-0.0002193849955353,-0.0062499999999999,0.01105
+ministral,fewshot,ft,11,Result.General.Maintenance Action,0.001999997143376,-0.001,0.00525
+ministral,fewshot,ft,11,Result.Flight Crew.Regained Aircraft Control,0.0019999906931418,-0.001,0.00405
+ministral,fewshot,ft,12,Result.Flight Crew.Became Reoriented,0.0048946872801128,-0.0009999999999999,0.0181
+ministral,fewshot,ft,12,Result.Flight Crew.Diverted,0.0039999994388348,-4.999999999999916e-05,0.00805
+ministral,fewshot,ft,12,Result.Flight Crew.Regained Aircraft Control,0.003999994958576,0.0,0.007
+ministral,fewshot,ft,12,Result.Air Traffic Control.Issued New Clearance,0.0437708009517495,0.02965,0.059
+ministral,fewshot,ft,13,Result.General.None Reported / Taken,-0.2140586640209909,-0.25115,-0.2007
+ministral,fewshot,ft,13,Result.Flight Crew.Became Reoriented,0.0894299557079581,0.07205,0.10325
+ministral,fewshot,ft,13,Result.Flight Crew.Took Evasive Action,0.0669999955416588,0.0477,0.0860499999999999
+ministral,fewshot,ft,14,Result.General.Evacuated,-0.0020000059604644,-0.0070499999999999,0.0113
+ministral,fewshot,ft,15,Result.Flight Crew.Executed Go Around / Missed Approach,0.0039999966919732,-9.999999999999832e-05,0.0082
+ministral,fewshot,ft,15,Result.Air Traffic Control.Issued New Clearance,0.0269999975624966,0.01645,0.03705
+ministral,fewshot,ft,16,Result.General.Maintenance Action,-3.634049495626054e-09,-0.002,0.002
+ministral,fewshot,ft,16,Result.Flight Crew.Executed Go Around / Missed Approach,0.0009999902666754,-0.002,0.00205
+ministral,fewshot,ft,16,Result.Flight Crew.Landed in Emergency Condition,0.0009999950329462,-0.002,0.0061
+ministral,fewshot,ft,17,Result.Flight Crew.Diverted,0.5688419063517824,0.5392,0.58605
+ministral,fewshot,ft,17,Result.Flight Crew.Landed in Emergency Condition,0.2039999974733492,0.1839,0.22225
+ministral,fewshot,ft,17,Result.Air Traffic Control.Issued New Clearance,0.10335,0.0859,0.1142
+ministral,fewshot,ft,17,Result.Air Traffic Control.Provided Assistance,0.0839999981596806,0.074,0.09725
+ministral,fewshot,ft,18,Result.General.Flight Cancelled / Delayed,0.3842099824999554,0.36785,0.4135
+ministral,fewshot,ft,18,Result.General.Maintenance Action,0.0009999889379941,-0.0021499999999999,0.0032
+ministral,fewshot,ft,18,Result.Flight Crew.Inflight Shutdown,0.0074,0.00065,0.0171
+ministral,fewshot,ft,18,Result.Flight Crew.Landed in Emergency Condition,0.05095,0.03985,0.0623
+ministral,fewshot,ft,18,Result.Air Traffic Control.Provided Assistance,0.0057819205017262,-0.001,0.01255
+ministral,fewshot,ft,19,Result.General.Maintenance Action,0.09735,0.0867,0.10805
+ministral,fewshot,ft,19,Result.Flight Crew.Diverted,0.0589999910593032,0.0496,0.0671
+ministral,fewshot,ft,19,Result.Flight Crew.Overcame Equipment Problem,0.06045,0.0514,0.0732
+ministral,fewshot,no_ft,0,Result.Flight Crew.Diverted,-0.0010000049039087,-0.0020999999999999,0.0
+ministral,fewshot,no_ft,0,Result.Flight Crew.Executed Go Around / Missed Approach,0.0069999953235218,0.002,0.01115
+ministral,fewshot,no_ft,1,Result.General.Maintenance Action,-1.3038516044209993e-08,-0.0040499999999999,0.0022
+ministral,fewshot,no_ft,1,Result.Flight Crew.Diverted,-2.2192491430693753e-09,-0.002,0.0021
+ministral,fewshot,no_ft,1,Result.Flight Crew.Overcame Equipment Problem,0.4199999900658925,0.3898,0.43305
+ministral,fewshot,no_ft,2,Result.Flight Crew.Diverted,0.0599999974864725,0.05175,0.07025
+ministral,fewshot,no_ft,2,Result.Air Traffic Control.Provided Assistance,0.096999996422752,0.07555,0.1101
+ministral,fewshot,no_ft,3,Result.Flight Crew.Landed in Emergency Condition,0.0596999999999999,0.046,0.0681499999999999
+ministral,fewshot,no_ft,4,Result.General.Flight Cancelled / Delayed,0.3828021696722145,0.35455,0.4032
+ministral,fewshot,no_ft,4,Result.Flight Crew.Overcame Equipment Problem,0.3009999983493642,0.2801,0.3135
+ministral,fewshot,no_ft,5,Result.General.None Reported / Taken,-0.3029332234240439,-0.34365,-0.2758
+ministral,fewshot,no_ft,6,Result.Flight Crew.Diverted,-8.51494925367181e-09,-0.001,0.001
+ministral,fewshot,no_ft,6,Result.Air Traffic Control.Issued New Clearance,0.2599999979869798,0.23045,0.28625
+ministral,fewshot,no_ft,7,Result.Flight Crew.Executed Go Around / Missed Approach,-0.0020000026655012,-0.0030499999999999,0.0
+ministral,fewshot,no_ft,7,Result.Flight Crew.Landed in Emergency Condition,0.061693584236208,0.0498,0.07055
+ministral,fewshot,no_ft,7,Result.Aircraft.Equipment Problem Dissipated,-8.536348024930016e-10,0.0,0.001
+ministral,fewshot,no_ft,8,Result.Flight Crew.Diverted,0.004999996727831,0.00095,0.00915
+ministral,fewshot,no_ft,9,Result.General.Evacuated,0.0012458669615786,-0.00905,0.0081
+ministral,fewshot,no_ft,9,Result.Flight Crew.Diverted,0.0069999900658925,0.00395,0.01005
+ministral,fewshot,no_ft,9,Result.Flight Crew.Executed Go Around / Missed Approach,0.0039999978382695,0.00195,0.00905
+ministral,fewshot,no_ft,10,Result.General.Evacuated,0.0050499999999999,-0.00605,0.01505
+ministral,fewshot,no_ft,10,Result.Flight Crew.Diverted,0.0039999960859744,0.0009,0.00915
+ministral,fewshot,no_ft,11,Result.Flight Crew.Diverted,0.0009999988399566,-0.001,0.005
+ministral,fewshot,no_ft,11,Result.Flight Crew.Overcame Equipment Problem,0.0419999969082717,0.0339,0.055
+ministral,fewshot,no_ft,11,Result.Aircraft.Equipment Problem Dissipated,0.0069999888886855,0.004,0.011
+ministral,fewshot,no_ft,12,Result.Flight Crew.Diverted,0.0059999896717058,0.00195,0.0091
+ministral,fewshot,no_ft,12,Result.Flight Crew.Overcame Equipment Problem,0.0400551064993625,0.03195,0.04635
+ministral,fewshot,no_ft,12,Result.Air Traffic Control.Issued New Clearance,0.025,0.0176,0.03405
+ministral,fewshot,no_ft,12,Result.Air Traffic Control.Provided Assistance,0.1176314519890046,0.1063,0.1351
+ministral,fewshot,no_ft,13,Result.General.Maintenance Action,0.2389999972030826,0.22585,0.25
+ministral,fewshot,no_ft,13,Result.Flight Crew.Regained Aircraft Control,0.0149999972066409,0.01295,0.02335
+ministral,fewshot,no_ft,13,Result.Flight Crew.Took Evasive Action,0.0529999925494194,0.0379,0.0679999999999999
+ministral,fewshot,no_ft,14,Result.Flight Crew.Executed Go Around / Missed Approach,0.0089999986427954,0.00595,0.01505
+ministral,fewshot,no_ft,14,Result.Flight Crew.Overcame Equipment Problem,0.0039999962747097,0.002,0.00805
+ministral,fewshot,no_ft,15,Result.General.Flight Cancelled / Delayed,0.3970350337936796,0.379,0.44315
+ministral,fewshot,no_ft,15,Result.General.Maintenance Action,0.0923961941468874,0.08195,0.1063
+ministral,fewshot,no_ft,16,Result.General.Evacuated,0.0021999999999999,-0.00505,0.0081
+ministral,fewshot,no_ft,16,Result.General.None Reported / Taken,-0.1273959884421094,-0.16325,-0.08075
+ministral,fewshot,no_ft,16,Result.Flight Crew.Diverted,0.015999995297759,0.00895,0.0231
+ministral,fewshot,no_ft,16,Result.Air Traffic Control.Provided Assistance,0.0455,0.0316,0.059
+ministral,fewshot,no_ft,17,Result.Flight Crew.Diverted,0.0199999916127754,0.012,0.0272
+ministral,fewshot,no_ft,17,Result.Flight Crew.Landed in Emergency Condition,0.13035,0.1128999999999999,0.1432
+ministral,fewshot,no_ft,17,Result.Air Traffic Control.Issued New Clearance,0.0049999982827528,0.00085,0.012
+ministral,fewshot,no_ft,18,Result.Flight Crew.Diverted,0.0015,-0.0010499999999999,0.004
+ministral,fewshot,no_ft,18,Result.Flight Crew.Took Evasive Action,-0.0147,-0.0241499999999999,-0.0077499999999999
+ministral,fewshot,no_ft,19,Result.General.Flight Cancelled / Delayed,0.5891552521699703,0.56575,0.6169
+ministral,fewshot,no_ft,19,Result.General.Maintenance Action,0.9802,0.96985,0.98605
+ministral,fewshot,no_ft,19,Result.Flight Crew.Diverted,0.3966457220218572,0.38175,0.42635
+ministral,fewshot,no_ft,19,Result.Air Traffic Control.Provided Assistance,0.8594499999999998,0.8398,0.8802
+ministral,zeroshot,ft,0,Result.General.Evacuated,-0.0024825278219233,-0.0100999999999999,0.01025
+ministral,zeroshot,ft,1,Result.Flight Crew.Regained Aircraft Control,-2.4246522676449315e-09,-0.002,0.003
+ministral,zeroshot,ft,1,Result.Aircraft.Equipment Problem Dissipated,-3.7647002559709525e-09,-4.999999999999916e-05,0.0
+ministral,zeroshot,ft,2,Result.Flight Crew.Overcame Equipment Problem,0.0069999931134809,0.0009,0.01235
+ministral,zeroshot,ft,2,Result.Aircraft.Aircraft Damaged,0.00825,0.00495,0.01205
+ministral,zeroshot,ft,3,Result.Flight Crew.Overcame Equipment Problem,0.001999995194373,-0.0010499999999999,0.00505
+ministral,zeroshot,ft,3,Result.Aircraft.Aircraft Damaged,-8.614490839469e-09,-0.0020499999999999,0.00105
+ministral,zeroshot,ft,4,Result.Flight Crew.Regained Aircraft Control,-1.6993106578453395e-09,-0.0010499999999999,0.002
+ministral,zeroshot,ft,4,Result.Aircraft.Aircraft Damaged,0.00585,0.00195,0.0101
+ministral,zeroshot,ft,5,Result.General.Evacuated,0.00375,-0.0042499999999999,0.012
+ministral,zeroshot,ft,5,Result.Flight Crew.Landed in Emergency Condition,0.0167,0.0118,0.0214
+ministral,zeroshot,ft,6,Result.Flight Crew.Took Evasive Action,0.0700666657671054,0.044,0.0920499999999999
+ministral,zeroshot,ft,6,Result.Aircraft.Aircraft Damaged,0.01285,0.007,0.0171
+ministral,zeroshot,ft,7,Result.Flight Crew.Diverted,-0.00065,-0.0020499999999999,0.0
+ministral,zeroshot,ft,7,Result.Aircraft.Aircraft Damaged,-1.1920928955098534e-08,-0.001,0.001
+ministral,zeroshot,ft,8,Result.Flight Crew.Took Evasive Action,-0.0120000022181567,-0.021,-0.0058999999999999
+ministral,zeroshot,ft,8,Result.Aircraft.Aircraft Damaged,-1.1420723395043788e-08,-0.0010499999999999,0.00105
+ministral,zeroshot,ft,9,Result.Flight Crew.Diverted,0.0689999958810501,0.05585,0.0813
+ministral,zeroshot,ft,9,Result.Aircraft.Aircraft Damaged,0.0049999929745451,0.00195,0.0061
+ministral,zeroshot,ft,10,Result.Flight Crew.Regained Aircraft Control,0.00155,0.0,0.00305
+ministral,zeroshot,ft,10,Result.Aircraft.Equipment Problem Dissipated,-7.4505805968385185e-09,-0.0001499999999999,5.000000000000072e-05
+ministral,zeroshot,ft,11,Result.Flight Crew.Became Reoriented,-0.0080000038035563,-0.0161,-0.0028999999999999
+ministral,zeroshot,ft,11,Result.Aircraft.Aircraft Damaged,0.0061,0.00295,0.00905
+ministral,zeroshot,ft,12,Result.Flight Crew.Executed Go Around / Missed Approach,0.0049999954013164,0.00085,0.00815
+ministral,zeroshot,ft,13,Result.Flight Crew.Landed in Emergency Condition,0.0009999950601734,-0.002,0.0053
+ministral,zeroshot,ft,13,Result.Aircraft.Aircraft Damaged,0.0089999962747097,0.0069,0.01515
+ministral,zeroshot,ft,14,Result.Flight Crew.Diverted,0.2404,0.2228,0.25805
+ministral,zeroshot,ft,14,Result.Flight Crew.Executed Go Around / Missed Approach,0.0099,0.00495,0.016
+ministral,zeroshot,ft,15,Result.Flight Crew.Diverted,0.0001,-0.0020499999999999,0.002
+ministral,zeroshot,ft,15,Result.Flight Crew.Executed Go Around / Missed Approach,0.0193406939103077,0.013,0.0291
+ministral,zeroshot,ft,16,Result.Flight Crew.Executed Go Around / Missed Approach,0.0039999984462611,0.0009,0.008
+ministral,zeroshot,ft,16,Result.Air Traffic Control.Provided Assistance,0.0199999935131777,0.0099,0.031
+ministral,zeroshot,ft,17,Result.Flight Crew.Executed Go Around / Missed Approach,0.0029999953582972,0.00095,0.006
+ministral,zeroshot,ft,17,Result.Aircraft.Equipment Problem Dissipated,-3.2661874843991932e-09,0.0,0.001
+ministral,zeroshot,ft,18,Result.Flight Crew.Executed Go Around / Missed Approach,0.0344812995354356,0.0257,0.04305
+ministral,zeroshot,ft,19,Result.General.Evacuated,-0.0020000049670537,-0.00505,0.00705
+ministral,zeroshot,ft,19,Result.Aircraft.Aircraft Damaged,0.0065,0.0029,0.01005
+ministral,zeroshot,no_ft,0,Result.General.Evacuated,0.0009999900658925,-0.0049999999999999,0.00625
+ministral,zeroshot,no_ft,1,Result.Flight Crew.Regained Aircraft Control,0.0009999950196805,-0.002,0.003
+ministral,zeroshot,no_ft,1,Result.Aircraft.Equipment Problem Dissipated,-3.764700255964176e-09,-4.999999999999916e-05,0.0
+ministral,zeroshot,no_ft,2,Result.Flight Crew.Overcame Equipment Problem,0.00835,0.00395,0.0123
+ministral,zeroshot,no_ft,2,Result.Aircraft.Aircraft Damaged,0.0076827700290442,0.0049,0.01505
+ministral,zeroshot,no_ft,3,Result.Flight Crew.Overcame Equipment Problem,0.0026913036747675,-0.0040999999999999,0.00605
+ministral,zeroshot,no_ft,3,Result.Aircraft.Aircraft Damaged,0.0,-0.0020499999999999,0.00115
+ministral,zeroshot,no_ft,4,Result.Flight Crew.Regained Aircraft Control,-7.415729863906599e-09,-0.0010499999999999,0.002
+ministral,zeroshot,no_ft,4,Result.Aircraft.Aircraft Damaged,0.00665,0.002,0.01005
+ministral,zeroshot,no_ft,5,Result.General.Evacuated,0.0076530085788802,-0.0051499999999999,0.013
+ministral,zeroshot,no_ft,5,Result.Flight Crew.Landed in Emergency Condition,0.0159999888241291,0.00795,0.02215
+ministral,zeroshot,no_ft,6,Result.Flight Crew.Took Evasive Action,0.0662,0.0495,0.0810499999999999
+ministral,zeroshot,no_ft,6,Result.Aircraft.Aircraft Damaged,0.01395,0.00695,0.0231
+ministral,zeroshot,no_ft,7,Result.Flight Crew.Diverted,-9.707133145962865e-09,-0.002,0.001
+ministral,zeroshot,no_ft,7,Result.Aircraft.Aircraft Damaged,-0.0010000004821955,-0.002,0.00105
+ministral,zeroshot,no_ft,8,Result.Flight Crew.Took Evasive Action,-0.0140000038178383,-0.019,-0.0039499999999999
+ministral,zeroshot,no_ft,8,Result.Aircraft.Aircraft Damaged,-1.2416386908174349e-08,-0.0010499999999999,0.002
+ministral,zeroshot,no_ft,9,Result.Flight Crew.Diverted,0.0683448656459393,0.06085,0.0814
+ministral,zeroshot,no_ft,9,Result.Aircraft.Aircraft Damaged,0.0039999888241291,0.00095,0.011
+ministral,zeroshot,no_ft,10,Result.Flight Crew.Regained Aircraft Control,0.00165,0.0,0.00405
+ministral,zeroshot,no_ft,10,Result.Aircraft.Equipment Problem Dissipated,0.0,0.0,0.0
+ministral,zeroshot,no_ft,11,Result.Flight Crew.Became Reoriented,-0.00725,-0.01205,-0.003
+ministral,zeroshot,no_ft,11,Result.Aircraft.Aircraft Damaged,0.0059999944455802,0.0019,0.01015
+ministral,zeroshot,no_ft,12,Result.Flight Crew.Executed Go Around / Missed Approach,0.0036,-0.001,0.0091
+ministral,zeroshot,no_ft,13,Result.Flight Crew.Landed in Emergency Condition,0.0019999925494194,-0.002,0.00505
+ministral,zeroshot,no_ft,13,Result.Aircraft.Aircraft Damaged,0.0108,0.0078,0.01415
+ministral,zeroshot,no_ft,14,Result.Flight Crew.Diverted,0.2335,0.2144,0.26105
+ministral,zeroshot,no_ft,14,Result.Flight Crew.Executed Go Around / Missed Approach,0.0089999974657521,0.00585,0.01515
+ministral,zeroshot,no_ft,15,Result.Flight Crew.Diverted,-4.892313482321854e-09,-0.0030499999999999,0.003
+ministral,zeroshot,no_ft,15,Result.Flight Crew.Executed Go Around / Missed Approach,0.02085,0.0149,0.0262
+ministral,zeroshot,no_ft,16,Result.Flight Crew.Executed Go Around / Missed Approach,0.002999993327938,-0.0021499999999999,0.007
+ministral,zeroshot,no_ft,16,Result.Air Traffic Control.Provided Assistance,0.017519984324054,0.0086,0.02945
+ministral,zeroshot,no_ft,17,Result.Flight Crew.Executed Go Around / Missed Approach,0.0029999967635515,0.00095,0.00705
+ministral,zeroshot,no_ft,17,Result.Aircraft.Equipment Problem Dissipated,-5.478723459851004e-09,0.0,5.000000000000072e-05
+ministral,zeroshot,no_ft,18,Result.Flight Crew.Executed Go Around / Missed Approach,0.0377010444447654,0.0314,0.05
+ministral,zeroshot,no_ft,19,Result.General.Evacuated,-0.0020000099341074,-0.0091499999999999,0.00505
+ministral,zeroshot,no_ft,19,Result.Aircraft.Aircraft Damaged,0.0049999928740341,0.00195,0.0112
+qwen2_5,fewshot,ft,0,Result.General.Maintenance Action,0.048107388249919,0.03595,0.0559999999999999
+qwen2_5,fewshot,ft,0,Result.Flight Crew.Executed Go Around / Missed Approach,0.0032844290436892,-4.999999999999916e-05,0.0061
+qwen2_5,fewshot,ft,1,Result.General.Flight Cancelled / Delayed,0.5069999950329462,0.48175,0.5348
+qwen2_5,fewshot,ft,1,Result.Flight Crew.Became Reoriented,-0.0096402540831912,-0.0180499999999999,-0.0049499999999999
+qwen2_5,fewshot,ft,1,Result.Air Traffic Control.Issued New Clearance,0.0079999925494194,0.00095,0.0169999999999999
+qwen2_5,fewshot,ft,2,Result.General.Flight Cancelled / Delayed,-1.255185596410989e-09,-0.0040499999999999,0.006
+qwen2_5,fewshot,ft,2,Result.Flight Crew.Executed Go Around / Missed Approach,0.0029999971514642,-0.001,0.007
+qwen2_5,fewshot,ft,3,Result.General.Maintenance Action,0.001,-0.002,0.00505
+qwen2_5,fewshot,ft,3,Result.Flight Crew.Executed Go Around / Missed Approach,0.0039999937067077,0.0,0.009
+qwen2_5,fewshot,ft,3,Result.Flight Crew.Inflight Shutdown,0.00225,-0.0081499999999999,0.012
+qwen2_5,fewshot,ft,4,Result.General.None Reported / Taken,-0.45625,-0.48485,-0.4229
+qwen2_5,fewshot,ft,4,Result.Flight Crew.Rejected Takeoff,-5.321843283574766e-09,-4.999999999999916e-05,0.001
+qwen2_5,fewshot,ft,5,Result.General.None Reported / Taken,-0.4574,-0.4813,-0.4337
+qwen2_5,fewshot,ft,5,Result.Flight Crew.Regained Aircraft Control,0.0089999928993634,0.0049,0.014
+qwen2_5,fewshot,ft,6,Result.General.Flight Cancelled / Delayed,-5.8692256337016454e-09,-0.0050999999999999,0.00405
+qwen2_5,fewshot,ft,6,Result.Flight Crew.Executed Go Around / Missed Approach,0.0036499999999999,-4.999999999999916e-05,0.01005
+qwen2_5,fewshot,ft,7,Result.General.None Reported / Taken,-0.480872840950087,-0.49215,-0.4578
+qwen2_5,fewshot,ft,7,Result.Flight Crew.Executed Go Around / Missed Approach,0.0049999981216183,0.00295,0.0101
+qwen2_5,fewshot,ft,8,Result.Flight Crew.Overcame Equipment Problem,0.0229999943656312,0.01885,0.02945
+qwen2_5,fewshot,ft,9,Result.General.Maintenance Action,0.0209999925494194,0.0149,0.02925
+qwen2_5,fewshot,ft,9,Result.Flight Crew.Regained Aircraft Control,0.0009999911753917,-0.001,0.003
+qwen2_5,fewshot,ft,10,Result.General.None Reported / Taken,-0.5298499999999999,-0.55305,-0.5032
+qwen2_5,fewshot,ft,10,Result.Flight Crew.Regained Aircraft Control,0.002,-4.999999999999916e-05,0.00505
+qwen2_5,fewshot,ft,11,Result.General.Flight Cancelled / Delayed,-1.2625271414837323e-09,-0.005,0.0031
+qwen2_5,fewshot,ft,11,Result.Flight Crew.Overcame Equipment Problem,-0.00115,-0.0040499999999999,0.002
+qwen2_5,fewshot,ft,12,Result.General.Flight Cancelled / Delayed,0.08375,0.0708999999999999,0.0999999999999999
+qwen2_5,fewshot,ft,12,Result.Flight Crew.Diverted,0.0003,-0.0010499999999999,0.00105
+qwen2_5,fewshot,ft,12,Result.Air Traffic Control.Provided Assistance,0.0699499999999999,0.0548,0.0842
+qwen2_5,fewshot,ft,13,Result.General.None Reported / Taken,-0.4737257912006977,-0.50075,-0.43185
+qwen2_5,fewshot,ft,13,Result.Flight Crew.Regained Aircraft Control,-2.2735768270224638e-09,-0.0010499999999999,0.002
+qwen2_5,fewshot,ft,13,Result.Flight Crew.Took Evasive Action,0.6429270230187684,0.6259,0.6542
+qwen2_5,fewshot,ft,14,Result.General.None Reported / Taken,-0.5179000000000001,-0.5384,-0.4977499999999999
+qwen2_5,fewshot,ft,15,Result.General.Flight Cancelled / Delayed,0.0285732851050431,0.01785,0.04015
+qwen2_5,fewshot,ft,15,Result.General.Maintenance Action,0.0079,0.001,0.01405
+qwen2_5,fewshot,ft,15,Result.Flight Crew.Executed Go Around / Missed Approach,0.00575,0.0019,0.01115
+qwen2_5,fewshot,ft,16,Result.General.None Reported / Taken,-0.2330000037162691,-0.27185,-0.2049
+qwen2_5,fewshot,ft,16,Result.Flight Crew.Became Reoriented,0.0489999961714354,0.0389,0.0581
+qwen2_5,fewshot,ft,17,Result.General.None Reported / Taken,-0.0224118288036494,-0.0586499999999999,-0.00475
+qwen2_5,fewshot,ft,17,Result.Flight Crew.Regained Aircraft Control,0.00725,0.00295,0.01105
+qwen2_5,fewshot,ft,18,Result.General.Flight Cancelled / Delayed,0.0470007644080227,0.0349,0.05505
+qwen2_5,fewshot,ft,18,Result.Flight Crew.Inflight Shutdown,0.0029999944149698,-0.0064999999999999,0.01305
+qwen2_5,fewshot,ft,18,Result.Flight Crew.Landed in Emergency Condition,-0.0010000010381107,-0.0060499999999999,0.002
+qwen2_5,fewshot,ft,18,Result.Air Traffic Control.Provided Assistance,0.0706911586485426,0.06095,0.0834
+qwen2_5,fewshot,ft,19,Result.General.Flight Cancelled / Delayed,0.1136,0.095,0.1321
+qwen2_5,fewshot,ft,19,Result.Flight Crew.Inflight Shutdown,0.0059999943239533,-0.0040999999999999,0.01165
+qwen2_5,fewshot,ft,19,Result.Air Traffic Control.Provided Assistance,0.0759999900658925,0.0627,0.0881499999999999
+qwen2_5,fewshot,no_ft,0,Result.General.Flight Cancelled / Delayed,0.0789999914767151,0.06785,0.0902
+qwen2_5,fewshot,no_ft,0,Result.Flight Crew.Executed Go Around / Missed Approach,0.0049999985942366,0.001,0.00805
+qwen2_5,fewshot,no_ft,1,Result.General.Flight Cancelled / Delayed,0.0159999925494194,0.00895,0.02105
+qwen2_5,fewshot,no_ft,1,Result.Flight Crew.Landed in Emergency Condition,-0.00395,-0.00805,-0.0019499999999999
+qwen2_5,fewshot,no_ft,1,Result.Flight Crew.Overcame Equipment Problem,0.0006,-0.0030999999999999,0.00425
+qwen2_5,fewshot,no_ft,2,Result.General.None Reported / Taken,-0.5264118647468513,-0.5625,-0.4999
+qwen2_5,fewshot,no_ft,2,Result.Flight Crew.Inflight Shutdown,0.00295,-0.0070499999999999,0.0141
+qwen2_5,fewshot,no_ft,3,Result.General.None Reported / Taken,-0.525802590596459,-0.5545,-0.50195
+qwen2_5,fewshot,no_ft,4,Result.General.Flight Cancelled / Delayed,0.0326,0.02585,0.04205
+qwen2_5,fewshot,no_ft,4,Result.Flight Crew.Executed Go Around / Missed Approach,0.00655,0.002,0.011
+qwen2_5,fewshot,no_ft,5,Result.General.None Reported / Taken,-0.4970000032185279,-0.5252,-0.4638
+qwen2_5,fewshot,no_ft,6,Result.Flight Crew.Executed Go Around / Missed Approach,0.0009999969702582,-9.999999999999832e-05,0.003
+qwen2_5,fewshot,no_ft,6,Result.Flight Crew.Inflight Shutdown,-0.0010499999999999,-0.0090499999999999,0.00625
+qwen2_5,fewshot,no_ft,6,Result.Flight Crew.Landed in Emergency Condition,-0.0040000111758708,-0.00805,-0.002
+qwen2_5,fewshot,no_ft,7,Result.General.None Reported / Taken,-0.3918,-0.42805,-0.3506499999999999
+qwen2_5,fewshot,no_ft,7,Result.Flight Crew.Rejected Takeoff,-5.478723459844228e-09,0.0,5.000000000000072e-05
+qwen2_5,fewshot,no_ft,8,Result.General.None Reported / Taken,-0.452134912716142,-0.4939999999999999,-0.43665
+qwen2_5,fewshot,no_ft,9,Result.General.None Reported / Taken,-0.5212440732140914,-0.5384,-0.505
+qwen2_5,fewshot,no_ft,9,Result.Flight Crew.Executed Go Around / Missed Approach,0.00375,0.0,0.00705
+qwen2_5,fewshot,no_ft,10,Result.General.Maintenance Action,-0.0020000039276861,-0.0040499999999999,0.0011
+qwen2_5,fewshot,no_ft,10,Result.Flight Crew.Executed Go Around / Missed Approach,0.0364,0.02785,0.04415
+qwen2_5,fewshot,no_ft,11,Result.General.Flight Cancelled / Delayed,0.0005299265249552,-0.004,0.00205
+qwen2_5,fewshot,no_ft,11,Result.Flight Crew.Became Reoriented,0.3975486881073682,0.3699,0.4100499999999999
+qwen2_5,fewshot,no_ft,12,Result.General.Flight Cancelled / Delayed,0.0281755582188824,0.0228,0.03215
+qwen2_5,fewshot,no_ft,12,Result.Flight Crew.Diverted,-9.934107462517637e-09,-0.002,0.001
+qwen2_5,fewshot,no_ft,12,Result.Air Traffic Control.Provided Assistance,0.027414480346594,0.0117,0.0332
+qwen2_5,fewshot,no_ft,13,Result.General.None Reported / Taken,-0.5027401488849546,-0.52585,-0.4705999999999999
+qwen2_5,fewshot,no_ft,13,Result.Flight Crew.Executed Go Around / Missed Approach,0.0079999910593032,0.00185,0.01135
+qwen2_5,fewshot,no_ft,13,Result.Flight Crew.Regained Aircraft Control,0.0059999980938261,0.002,0.01015
+qwen2_5,fewshot,no_ft,13,Result.Flight Crew.Took Evasive Action,0.6309999978483836,0.6087,0.6514
+qwen2_5,fewshot,no_ft,14,Result.General.None Reported / Taken,-0.5170000000000001,-0.5427500000000001,-0.4939
+qwen2_5,fewshot,no_ft,15,Result.General.Flight Cancelled / Delayed,0.0028,-0.0010499999999999,0.0064
+qwen2_5,fewshot,no_ft,15,Result.Flight Crew.Executed Go Around / Missed Approach,0.0019999979918191,0.0,0.007
+qwen2_5,fewshot,no_ft,15,Result.Flight Crew.Regained Aircraft Control,0.000999996066399,-0.001,0.00305
+qwen2_5,fewshot,no_ft,16,Result.General.None Reported / Taken,-0.516263682225315,-0.5452,-0.4987499999999999
+qwen2_5,fewshot,no_ft,16,Result.Flight Crew.Executed Go Around / Missed Approach,0.00045,-0.0020499999999999,0.003
+qwen2_5,fewshot,no_ft,17,Result.Flight Crew.Executed Go Around / Missed Approach,0.0059999928698504,0.001,0.011
+qwen2_5,fewshot,no_ft,17,Result.Flight Crew.Landed in Emergency Condition,0.0209999934602779,0.0139499999999999,0.03235
+qwen2_5,fewshot,no_ft,18,Result.General.Maintenance Action,0.1719999975166366,0.1538,0.19545
+qwen2_5,fewshot,no_ft,18,Result.Flight Crew.Inflight Shutdown,0.0027752160421505,-0.0062999999999999,0.0071
+qwen2_5,fewshot,no_ft,18,Result.Flight Crew.Landed in Emergency Condition,-0.0020000052385728,-0.0041499999999999,0.00105
+qwen2_5,fewshot,no_ft,18,Result.Air Traffic Control.Provided Assistance,0.021593258229,0.01395,0.03715
+qwen2_5,fewshot,no_ft,19,Result.General.Flight Cancelled / Delayed,0.10685,0.09295,0.1210499999999999
+qwen2_5,fewshot,no_ft,19,Result.General.Maintenance Action,0.02205,0.0109,0.033
+qwen2_5,fewshot,no_ft,19,Result.Flight Crew.Diverted,0.00025,-0.0020499999999999,0.00205
+qwen2_5,fewshot,no_ft,19,Result.Air Traffic Control.Provided Assistance,0.6351000000000001,0.61755,0.6521
+qwen2_5,zeroshot,ft,0,Result.General.Flight Cancelled / Delayed,0.0179999945373306,0.0108,0.02435
+qwen2_5,zeroshot,ft,0,Result.Flight Crew.Inflight Shutdown,-0.0020000016935545,-0.0071499999999999,0.0119999999999999
+qwen2_5,zeroshot,ft,0,Result.Flight Crew.Rejected Takeoff,-2.7202581674503636e-09,-0.001,0.00105
+qwen2_5,zeroshot,ft,1,Result.General.Flight Cancelled / Delayed,0.0009999976309947,-0.002,0.00605
+qwen2_5,zeroshot,ft,1,Result.Flight Crew.Executed Go Around / Missed Approach,0.00295,-4.999999999999916e-05,0.00605
+qwen2_5,zeroshot,ft,1,Result.Aircraft.Aircraft Damaged,0.01135,0.0059,0.0162
+qwen2_5,zeroshot,ft,2,Result.General.Flight Cancelled / Delayed,0.0179999900658925,0.01095,0.02615
+qwen2_5,zeroshot,ft,2,Result.Flight Crew.Executed Go Around / Missed Approach,0.0019999995549666,-0.0011499999999999,0.0061
+qwen2_5,zeroshot,ft,3,Result.General.None Reported / Taken,-0.4203345819769762,-0.4552,-0.4049
+qwen2_5,zeroshot,ft,3,Result.Flight Crew.Inflight Shutdown,0.0083350953327535,-0.0061,0.01905
+qwen2_5,zeroshot,ft,4,Result.General.None Reported / Taken,-0.3746863877335372,-0.4207499999999999,-0.3462
+qwen2_5,zeroshot,ft,4,Result.Flight Crew.Inflight Shutdown,-0.001000002214465,-0.0090999999999999,0.00805
+qwen2_5,zeroshot,ft,4,Result.Flight Crew.Regained Aircraft Control,0.0133659481266374,0.0069,0.0162
+qwen2_5,zeroshot,ft,5,Result.General.Flight Cancelled / Delayed,-0.00255,-0.0050999999999999,0.00015
+qwen2_5,zeroshot,ft,5,Result.General.Maintenance Action,-0.0020000048120114,-0.0050499999999999,5.000000000000072e-05
+qwen2_5,zeroshot,ft,6,Result.General.Maintenance Action,0.0129999958178401,0.008,0.01805
+qwen2_5,zeroshot,ft,6,Result.Flight Crew.Inflight Shutdown,0.0052366792275799,-0.004,0.01415
+qwen2_5,zeroshot,ft,6,Result.Flight Crew.Rejected Takeoff,-3.1630316493037957e-09,-0.001,0.003
+qwen2_5,zeroshot,ft,7,Result.General.None Reported / Taken,-0.4164163128162309,-0.4423500000000001,-0.39075
+qwen2_5,zeroshot,ft,7,Result.Flight Crew.Landed in Emergency Condition,-0.0040000049670537,-0.0060999999999999,0.0
+qwen2_5,zeroshot,ft,7,Result.Flight Crew.Regained Aircraft Control,0.0029999906132407,0.0009,0.00505
+qwen2_5,zeroshot,ft,8,Result.General.None Reported / Taken,-0.4747116771467943,-0.4874,-0.44185
+qwen2_5,zeroshot,ft,8,Result.Flight Crew.Executed Go Around / Missed Approach,0.0169999987448144,0.01195,0.02405
+qwen2_5,zeroshot,ft,8,Result.Flight Crew.Landed in Emergency Condition,-0.0050000038696759,-0.008,-0.0028999999999999
+qwen2_5,zeroshot,ft,9,Result.General.Flight Cancelled / Delayed,0.0009999982638604,-0.003,0.006
+qwen2_5,zeroshot,ft,9,Result.General.Maintenance Action,0.003,-0.003,0.0071
+qwen2_5,zeroshot,ft,9,Result.Flight Crew.Executed Go Around / Missed Approach,0.0019999949723685,-0.001,0.00605
+qwen2_5,zeroshot,ft,10,Result.General.None Reported / Taken,-0.4289751787548643,-0.45885,-0.38905
+qwen2_5,zeroshot,ft,10,Result.Flight Crew.Executed Go Around / Missed Approach,0.0029999965968209,-4.999999999999916e-05,0.0061
+qwen2_5,zeroshot,ft,11,Result.General.None Reported / Taken,-0.4170000074505806,-0.4590999999999999,-0.39365
+qwen2_5,zeroshot,ft,11,Result.Flight Crew.Inflight Shutdown,0.001999996426779,-0.0060499999999999,0.0095
+qwen2_5,zeroshot,ft,11,Result.Flight Crew.Regained Aircraft Control,0.002,-4.999999999999916e-05,0.004
+qwen2_5,zeroshot,ft,12,Result.General.Flight Cancelled / Delayed,0.0009999970836091,-0.0051999999999999,0.00405
+qwen2_5,zeroshot,ft,12,Result.Flight Crew.Executed Go Around / Missed Approach,0.0039999970126304,0.00095,0.00905
+qwen2_5,zeroshot,ft,12,Result.Flight Crew.Inflight Shutdown,-0.0004245455982155,-0.0072499999999999,0.0121
+qwen2_5,zeroshot,ft,13,Result.General.Flight Cancelled / Delayed,0.020999999183894,0.0159,0.03305
+qwen2_5,zeroshot,ft,13,Result.Flight Crew.Inflight Shutdown,-0.00055,-0.0080999999999999,0.0077
+qwen2_5,zeroshot,ft,14,Result.General.Maintenance Action,0.00445,0.00095,0.00705
+qwen2_5,zeroshot,ft,14,Result.Flight Crew.Executed Go Around / Missed Approach,0.0179999958307375,0.0127,0.0231
+qwen2_5,zeroshot,ft,14,Result.Aircraft.Aircraft Damaged,0.0119999875823656,0.00595,0.01505
+qwen2_5,zeroshot,ft,15,Result.General.Flight Cancelled / Delayed,0.0019999954272393,-0.0031499999999999,0.00715
+qwen2_5,zeroshot,ft,15,Result.General.None Reported / Taken,-0.4321438986980253,-0.4474000000000001,-0.39915
+qwen2_5,zeroshot,ft,16,Result.General.Flight Cancelled / Delayed,0.0019999957263717,-0.0020999999999999,0.00505
+qwen2_5,zeroshot,ft,16,Result.General.Maintenance Action,0.0029999940395355,0.001,0.00815
+qwen2_5,zeroshot,ft,17,Result.General.Flight Cancelled / Delayed,0.0009999967217898,-0.0020999999999999,0.00405
+qwen2_5,zeroshot,ft,17,Result.Flight Crew.Executed Go Around / Missed Approach,0.002,-0.0010499999999999,0.00505
+qwen2_5,zeroshot,ft,17,Result.Flight Crew.Rejected Takeoff,-1.5584713604268467e-09,0.0,0.00105
+qwen2_5,zeroshot,ft,17,Result.Aircraft.Aircraft Damaged,0.0179999900658925,0.01295,0.0281
+qwen2_5,zeroshot,ft,18,Result.General.None Reported / Taken,-0.4232700560869999,-0.4503,-0.40595
+qwen2_5,zeroshot,ft,18,Result.Flight Crew.Executed Go Around / Missed Approach,0.00175,-0.0010499999999999,0.00605
+qwen2_5,zeroshot,ft,19,Result.General.Flight Cancelled / Delayed,0.0009999983502002,-0.0020499999999999,0.00505
+qwen2_5,zeroshot,ft,19,Result.Flight Crew.Executed Go Around / Missed Approach,0.0019999900658925,-0.0020499999999999,0.007
+qwen2_5,zeroshot,ft,19,Result.Aircraft.Aircraft Damaged,0.0616062044413401,0.0479,0.07525
+qwen2_5,zeroshot,no_ft,0,Result.General.Flight Cancelled / Delayed,0.0159999960319543,0.01095,0.023
+qwen2_5,zeroshot,no_ft,0,Result.Flight Crew.Inflight Shutdown,0.00305,-0.0071499999999999,0.01205
+qwen2_5,zeroshot,no_ft,0,Result.Flight Crew.Rejected Takeoff,-2.055739713711664e-09,-4.999999999999916e-05,0.00205
+qwen2_5,zeroshot,no_ft,1,Result.General.Flight Cancelled / Delayed,0.0032567673659404,-4.999999999999916e-05,0.0111
+qwen2_5,zeroshot,no_ft,1,Result.Flight Crew.Executed Go Around / Missed Approach,0.0039999919936556,-0.0010499999999999,0.006
+qwen2_5,zeroshot,no_ft,1,Result.Aircraft.Aircraft Damaged,0.0099999931135642,0.00495,0.0171
+qwen2_5,zeroshot,no_ft,2,Result.General.Flight Cancelled / Delayed,0.0179999912374719,0.01185,0.0232
+qwen2_5,zeroshot,no_ft,2,Result.Flight Crew.Executed Go Around / Missed Approach,0.0029999875823656,-4.999999999999916e-05,0.0053
+qwen2_5,zeroshot,no_ft,3,Result.General.None Reported / Taken,-0.424000006165698,-0.4494499999999999,-0.39875
+qwen2_5,zeroshot,no_ft,3,Result.Flight Crew.Inflight Shutdown,-0.0030000066952056,-0.0111499999999999,0.0081
+qwen2_5,zeroshot,no_ft,4,Result.General.None Reported / Taken,-0.38225,-0.4006,-0.36545
+qwen2_5,zeroshot,no_ft,4,Result.Flight Crew.Inflight Shutdown,0.0007424618670762,-0.0111499999999999,0.0081
+qwen2_5,zeroshot,no_ft,4,Result.Flight Crew.Regained Aircraft Control,0.0139999980068576,0.00995,0.0231
+qwen2_5,zeroshot,no_ft,5,Result.General.Flight Cancelled / Delayed,-0.00165,-0.0040999999999999,0.00105
+qwen2_5,zeroshot,no_ft,5,Result.General.Maintenance Action,-0.0020000008193526,-0.0040999999999999,0.0
+qwen2_5,zeroshot,no_ft,6,Result.General.Maintenance Action,0.0109999962592513,0.00695,0.02305
+qwen2_5,zeroshot,no_ft,6,Result.Flight Crew.Inflight Shutdown,0.0056509107505223,-0.0025499999999999,0.01145
+qwen2_5,zeroshot,no_ft,6,Result.Flight Crew.Rejected Takeoff,0.0009999868252779,0.0,0.00205
+qwen2_5,zeroshot,no_ft,7,Result.General.None Reported / Taken,-0.4225101818428858,-0.4514500000000001,-0.38875
+qwen2_5,zeroshot,no_ft,7,Result.Flight Crew.Landed in Emergency Condition,-0.0030000058990897,-0.0060499999999999,0.0
+qwen2_5,zeroshot,no_ft,7,Result.Flight Crew.Regained Aircraft Control,0.0019999925494194,-4.999999999999916e-05,0.0041
+qwen2_5,zeroshot,no_ft,8,Result.General.None Reported / Taken,-0.4637808948707879,-0.48715,-0.43265
+qwen2_5,zeroshot,no_ft,8,Result.Flight Crew.Executed Go Around / Missed Approach,0.0189999900658925,0.01095,0.0242
+qwen2_5,zeroshot,no_ft,8,Result.Flight Crew.Landed in Emergency Condition,-0.0040000083264595,-0.008,-0.001
+qwen2_5,zeroshot,no_ft,9,Result.General.Flight Cancelled / Delayed,0.0009,-0.003,0.0061
+qwen2_5,zeroshot,no_ft,9,Result.General.Maintenance Action,0.00345,-0.002,0.008
+qwen2_5,zeroshot,no_ft,9,Result.Flight Crew.Executed Go Around / Missed Approach,0.00215,-0.0021499999999999,0.00505
+qwen2_5,zeroshot,no_ft,10,Result.General.None Reported / Taken,-0.4204354272968871,-0.43825,-0.3989
+qwen2_5,zeroshot,no_ft,10,Result.Flight Crew.Executed Go Around / Missed Approach,0.0026,-0.0010999999999999,0.00615
+qwen2_5,zeroshot,no_ft,11,Result.General.None Reported / Taken,-0.4271000000000001,-0.44845,-0.39475
+qwen2_5,zeroshot,no_ft,11,Result.Flight Crew.Inflight Shutdown,0.00015,-0.0080999999999999,0.0081
+qwen2_5,zeroshot,no_ft,11,Result.Flight Crew.Regained Aircraft Control,0.00235,0.0,0.0041
+qwen2_5,zeroshot,no_ft,12,Result.General.Flight Cancelled / Delayed,0.0019999977033862,-0.0030999999999999,0.00605
+qwen2_5,zeroshot,no_ft,12,Result.Flight Crew.Executed Go Around / Missed Approach,0.0039999950329462,0.0009,0.0072
+qwen2_5,zeroshot,no_ft,12,Result.Flight Crew.Inflight Shutdown,0.0039999925494194,-0.0061499999999999,0.01135
+qwen2_5,zeroshot,no_ft,13,Result.General.Flight Cancelled / Delayed,0.0249999989401454,0.0139,0.0352
+qwen2_5,zeroshot,no_ft,13,Result.Flight Crew.Inflight Shutdown,0.0039999900658925,-0.0061999999999999,0.00865
+qwen2_5,zeroshot,no_ft,14,Result.General.Maintenance Action,0.0029999962954779,0.0,0.0071
+qwen2_5,zeroshot,no_ft,14,Result.Flight Crew.Executed Go Around / Missed Approach,0.0149271699741813,0.0099499999999999,0.02325
+qwen2_5,zeroshot,no_ft,14,Result.Aircraft.Aircraft Damaged,0.0119999975452251,0.00395,0.0169999999999999
+qwen2_5,zeroshot,no_ft,15,Result.General.Flight Cancelled / Delayed,-3.163527066133508e-09,-0.0030499999999999,0.00505
+qwen2_5,zeroshot,no_ft,15,Result.General.None Reported / Taken,-0.4191401897913765,-0.45635,-0.4046
+qwen2_5,zeroshot,no_ft,16,Result.General.Flight Cancelled / Delayed,0.00035,-0.0060499999999999,0.00415
+qwen2_5,zeroshot,no_ft,16,Result.General.Maintenance Action,0.0039999925494194,0.0,0.0071
+qwen2_5,zeroshot,no_ft,17,Result.General.Flight Cancelled / Delayed,0.0014168169002603,-0.0040499999999999,0.00405
+qwen2_5,zeroshot,no_ft,17,Result.Flight Crew.Executed Go Around / Missed Approach,0.0009999919243102,-0.0010499999999999,0.00505
+qwen2_5,zeroshot,no_ft,17,Result.Flight Crew.Rejected Takeoff,-3.3238400136080715e-09,-4.999999999999916e-05,0.002
+qwen2_5,zeroshot,no_ft,17,Result.Aircraft.Aircraft Damaged,0.0199999993204145,0.01495,0.02705
+qwen2_5,zeroshot,no_ft,18,Result.General.None Reported / Taken,-0.4222,-0.44315,-0.3917
+qwen2_5,zeroshot,no_ft,18,Result.Flight Crew.Executed Go Around / Missed Approach,0.0019999963601403,0.0009,0.00605
+qwen2_5,zeroshot,no_ft,19,Result.General.Flight Cancelled / Delayed,0.0009999953983658,-0.004,0.0051
+qwen2_5,zeroshot,no_ft,19,Result.Flight Crew.Executed Go Around / Missed Approach,0.0019999973756489,-0.0010499999999999,0.0051
+qwen2_5,zeroshot,no_ft,19,Result.Aircraft.Aircraft Damaged,0.0574310769422951,0.0509499999999999,0.06605

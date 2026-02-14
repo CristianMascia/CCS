@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Overshoot; Deviation / Discrepancy - Procedural.MEL / CDL",
+    "Result": "Flight Crew.Diverted; Flight Crew.Landed in Emergency Condition; Air Traffic Control.Issued New Clearance; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Commercial",
+    "Narrative": "After completing a routine preflight inspection and discovering a malfunctioning engine, I decided to divert to the nearest airport. I informed air traffic control of the issue and requested clearance to land. The flight was safely completed, but the malfunctioning engine was a concern for the remainder of the flight. Upon landing, I notified maintenance personnel of the issue, and they were able to repair the engine before the next flight."
+}

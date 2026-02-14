@@ -1,0 +1,7 @@
+strict digraph {
+"Result.General.Flight Cancelled / Delayed";
+"Qualification.Maintenance.Powerplant";
+"Anomaly.Ground Event/Encounter.Ground Equipment Issue";
+"Result.General.Flight Cancelled / Delayed" -> "Qualification.Maintenance.Powerplant";
+"Qualification.Maintenance.Powerplant" -> "Anomaly.Ground Event/Encounter.Ground Equipment Issue";
+}

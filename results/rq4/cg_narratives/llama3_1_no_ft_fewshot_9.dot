@@ -1,0 +1,10 @@
+strict digraph "" {
+	"Light.Daylight" -> "Result.Flight Crew.Took Evasive Action";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Flight Plan.IFR" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Took Evasive Action";
+	"Flight Phase.Final Approach" -> "Primary Problem.Aircraft";
+}

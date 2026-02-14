@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain; Thunderstorm; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Evacuated",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "Approximately 15 minutes into flight at an altitude of 25,000 feet; during a routine pre-flight check, the captain noticed an unusual reading on the engine instruments indicating a sudden drop in oil pressure. This was immediately communicated to the co-pilot and the crew decided to take immediate action. They requested a descent to lower altitudes to assess the situation safely. After entering the descent profile, the crew attempted to restart the engine but it failed to respond. They made an emergency landing at the nearest available airport."
+}
+```

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types; ATC Issue.All Types; Deviation - Speed.All Types; Deviation - Track/Heading.All Types",
+    "Result": "Flight Crew.Took Evasive Action; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Software and Automation",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Confusion; Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the cruise phase, the aircraft experienced a sudden loss of altitude due to a faulty autopilot system. The pilots took evasive action by manually flying the aircraft, but it was too late, and the plane crashed into a nearby mountain. The primary contributing factor was human error, as the pilots failed to properly configure the autopilot system. The secondary contributing factors were the faulty autopilot system and the inadequate training of the pilots. The narrative is based on a plausible scenario with precise technical details."
+}

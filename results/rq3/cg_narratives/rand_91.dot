@@ -1,0 +1,27 @@
+strict digraph {
+"Function.Maintenance.Instructor";
+"Qualification.Air Traffic Control.Fully Certified";
+"Result.Flight Crew.Rejected Takeoff";
+"Primary Problem.Aircraft";
+"Function.Air Traffic Control.Instructor";
+"Anomaly.Aircraft Equipment.Critical";
+"Function.Maintenance.Instructor" -> "Qualification.Air Traffic Control.Fully Certified";
+"Function.Maintenance.Instructor" -> "Result.Flight Crew.Rejected Takeoff";
+"Function.Maintenance.Instructor" -> "Primary Problem.Aircraft";
+"Qualification.Air Traffic Control.Fully Certified" -> "Result.Flight Crew.Rejected Takeoff";
+"Qualification.Air Traffic Control.Fully Certified" -> "Primary Problem.Aircraft";
+"Qualification.Air Traffic Control.Fully Certified" -> "Function.Air Traffic Control.Instructor";
+"Qualification.Air Traffic Control.Fully Certified" -> "Function.Maintenance.Instructor";
+"Result.Flight Crew.Rejected Takeoff" -> "Function.Maintenance.Instructor";
+"Result.Flight Crew.Rejected Takeoff" -> "Qualification.Air Traffic Control.Fully Certified";
+"Result.Flight Crew.Rejected Takeoff" -> "Function.Air Traffic Control.Instructor";
+"Primary Problem.Aircraft" -> "Function.Air Traffic Control.Instructor";
+"Primary Problem.Aircraft" -> "Function.Maintenance.Instructor";
+"Primary Problem.Aircraft" -> "Qualification.Air Traffic Control.Fully Certified";
+"Primary Problem.Aircraft" -> "Anomaly.Aircraft Equipment.Critical";
+"Function.Air Traffic Control.Instructor" -> "Function.Maintenance.Instructor";
+"Anomaly.Aircraft Equipment.Critical" -> "Function.Air Traffic Control.Instructor";
+"Anomaly.Aircraft Equipment.Critical" -> "Primary Problem.Aircraft";
+"Anomaly.Aircraft Equipment.Critical" -> "Function.Maintenance.Instructor";
+"Anomaly.Aircraft Equipment.Critical" -> "Result.Flight Crew.Rejected Takeoff";
+}

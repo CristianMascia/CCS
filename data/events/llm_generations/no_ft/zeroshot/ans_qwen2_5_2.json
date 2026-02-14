@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction; Fatigue",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During the takeoff phase of the flight, the pilot encountered rain and turbulence, reducing visibility and increasing workload. The aircraft's systems indicated a critical equipment failure, likely due to the adverse conditions. The pilot attempted to maintain the flight path but was unable to do so due to the distraction and fatigue from managing multiple tasks simultaneously. The flight crew executed a go-around procedure to ensure safety, leading to a delay in the cargo delivery schedule."
+}

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "Marginal",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Dusk",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft; Ground Event/Encounter.Weather / Turbulence",
+    "Result": "Flight Crew.Became Reoriented; Flight Crew.Diverted; Air Traffic Control.Issued New Clearance; Air Traffic Control.Provided Assistance; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Airport; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue; Confusion; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During our initial climb after taking off from KZZZ; we encountered unexpected severe turbulence. The aircraft's autopilot disengaged; and I had to manually control the aircraft. The autopilot failed to re-engage, and the aircraft began to oscillate. I notified the First Officer to take control of the manual flight controls. The wind shear and turbulence caused the aircraft to lose altitude rapidly, and we had to divert to the nearest airport. The autopilot malfunction was later determined to be the primary cause of the incident. While en route to the diversion, we encountered an unexpected thunderstorm and had to deviate from our planned route. The aircraft sustained minor damage to the control surfaces during the turbulence."
+}

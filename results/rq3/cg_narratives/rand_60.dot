@@ -1,0 +1,15 @@
+strict digraph {
+"Function.Flight Attendant.Flight Attendant (On Duty)";
+"Problem.Malfunctioning";
+"Function.Maintenance.Instructor";
+"Result.Flight Crew.Took Evasive Action";
+"Anomaly.Airspace Violation.All Types";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Problem.Malfunctioning";
+"Problem.Malfunctioning" -> "Function.Maintenance.Instructor";
+"Problem.Malfunctioning" -> "Result.Flight Crew.Took Evasive Action";
+"Problem.Malfunctioning" -> "Anomaly.Airspace Violation.All Types";
+"Function.Maintenance.Instructor" -> "Result.Flight Crew.Took Evasive Action";
+"Result.Flight Crew.Took Evasive Action" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+"Result.Flight Crew.Took Evasive Action" -> "Anomaly.Airspace Violation.All Types";
+"Anomaly.Airspace Violation.All Types" -> "Function.Maintenance.Instructor";
+}

@@ -1,0 +1,20 @@
+strict digraph {
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury";
+"Anomaly.Ground Excursion.Taxiway";
+"Light.Daylight";
+"Problem.Failed";
+"Human Factors.Human-Machine Interface";
+"Function.Air Traffic Control.Instructor";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury" -> "Anomaly.Ground Excursion.Taxiway";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury" -> "Light.Daylight";
+"Light.Daylight" -> "Anomaly.Ground Excursion.Taxiway";
+"Light.Daylight" -> "Human Factors.Human-Machine Interface";
+"Light.Daylight" -> "Function.Air Traffic Control.Instructor";
+"Problem.Failed" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury";
+"Problem.Failed" -> "Light.Daylight";
+"Human Factors.Human-Machine Interface" -> "Function.Air Traffic Control.Instructor";
+"Human Factors.Human-Machine Interface" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury";
+"Human Factors.Human-Machine Interface" -> "Light.Daylight";
+"Function.Air Traffic Control.Instructor" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Illness / Injury";
+"Function.Air Traffic Control.Instructor" -> "Light.Daylight";
+}

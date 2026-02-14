@@ -1,0 +1,55 @@
+system = "You are an aviation safety analyst specialized in extracting structured information from accident reports."
+
+user = """You will be provided with two variables (**A** and **B**) and an **aviation accident report**.
+## Task
+Analyze the report and determine whether a **causal relationship between A and B, and **in which direction**, is supported or reasonably implied**, considering:
+- The events and conditions described in the report
+- Common aviation, meteorological, and operational knowledge
+- Typical cause-effect relationships relevant to aviation accidents
+
+The causal relationship **does not need to be explicitly stated** in the report, but it **must be plausible and consistent** with the described scenario.
+
+## Causal Relationship Definitions
+Choose **one** of the following outcomes:
+
+1. **A -> B**  
+   The report suggests that **A caused, contributed to, precipitated, or directly led to B**.
+
+2. **B -> A**  
+   The report suggests that **B caused, contributed to, precipitated, or directly led to A**.
+
+3. **No causal relationship**  
+   The report provides **no evidence** that **A** and **B** are causally linked, or the relationship is merely correlational, unclear, or unrelated.
+
+## Guidance for Inference
+- You **may infer causality** using established aviation and environmental cause-effect knowledge.
+- Prefer **causal explanations that fit the accident narrative**.
+- Do **not** invent new events not suggested by the report.
+
+Before selecting an answer, you **must consider both possible directions**:
+- Could **A -> B** in this scenario?
+- Could **B -> A** in this scenario?
+
+Select the direction that is **better supported or more plausible** given the report.
+
+## Input
+- **A:** ${A}  
+- **B:** ${B}  
+- **Report:** ${report}
+
+## Output Format (STRICT)
+- The response **must begin exactly with**:  
+  The answer is:
+- Immediately follow with **a single number only**:
+  - 1 for **A -> B**
+  - 2 for **B -> A**
+  - 3 for **No causal relationship**
+- **Do not include any additional text, explanation, or formatting.**
+
+### Example
+**A:** Runway excursion  
+**B:** Brake failure  
+**Report:** “The aircraft experienced a brake system failure during landing, resulting in a runway excursion.”
+
+The answer is: 2
+"""

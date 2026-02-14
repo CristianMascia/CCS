@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise; Descent; Final Approach; Landing",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Executed Go Around / Missed Approach; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Fatigue; Distraction; Time Pressure",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Instrument",
+    "Narrative": "During the night, an air carrier's cargo flight encountered heavy rain and thunderstorms while en route. The captain decided to vector to an alternate airport due to deteriorating weather conditions. During takeoff, the aircraft experienced severe turbulence and crosswinds, causing the autopilot to disconnect. The first officer took over manual control but faced difficulty maintaining altitude, crossing a restricted area. The crew executed a go-around to ensure safety, but the aircraft sustained minor damage. The flight was delayed, and the aircraft underwent maintenance upon landing."
+}

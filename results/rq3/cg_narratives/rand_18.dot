@@ -1,0 +1,17 @@
+strict digraph {
+"Anomaly.ATC Issue.All Types";
+"Function.Air Traffic Control.Enroute";
+"Weather Elements / Visibility.Thunderstorm";
+"Contributing Factors / Situations.Company Policy";
+"Function.Maintenance.Instructor";
+"Anomaly.ATC Issue.All Types" -> "Function.Air Traffic Control.Enroute";
+"Anomaly.ATC Issue.All Types" -> "Contributing Factors / Situations.Company Policy";
+"Anomaly.ATC Issue.All Types" -> "Function.Maintenance.Instructor";
+"Function.Air Traffic Control.Enroute" -> "Anomaly.ATC Issue.All Types";
+"Function.Air Traffic Control.Enroute" -> "Function.Maintenance.Instructor";
+"Weather Elements / Visibility.Thunderstorm" -> "Anomaly.ATC Issue.All Types";
+"Weather Elements / Visibility.Thunderstorm" -> "Function.Air Traffic Control.Enroute";
+"Contributing Factors / Situations.Company Policy" -> "Function.Maintenance.Instructor";
+"Contributing Factors / Situations.Company Policy" -> "Weather Elements / Visibility.Thunderstorm";
+"Contributing Factors / Situations.Company Policy" -> "Function.Air Traffic Control.Enroute";
+}

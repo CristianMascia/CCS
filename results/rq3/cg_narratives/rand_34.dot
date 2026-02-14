@@ -1,0 +1,22 @@
+strict digraph {
+"Function.Maintenance.Instructor";
+"Primary Problem.Human Factors";
+"Aircraft Operator.Personal";
+"Human Factors.Troubleshooting";
+"Function.Flight Crew.First Officer";
+"Anomaly.Airspace Violation.All Types";
+"Function.Maintenance.Instructor" -> "Primary Problem.Human Factors";
+"Function.Maintenance.Instructor" -> "Aircraft Operator.Personal";
+"Function.Maintenance.Instructor" -> "Function.Flight Crew.First Officer";
+"Function.Maintenance.Instructor" -> "Anomaly.Airspace Violation.All Types";
+"Primary Problem.Human Factors" -> "Human Factors.Troubleshooting";
+"Primary Problem.Human Factors" -> "Anomaly.Airspace Violation.All Types";
+"Aircraft Operator.Personal" -> "Primary Problem.Human Factors";
+"Aircraft Operator.Personal" -> "Human Factors.Troubleshooting";
+"Aircraft Operator.Personal" -> "Function.Flight Crew.First Officer";
+"Human Factors.Troubleshooting" -> "Function.Flight Crew.First Officer";
+"Function.Flight Crew.First Officer" -> "Human Factors.Troubleshooting";
+"Function.Flight Crew.First Officer" -> "Function.Maintenance.Instructor";
+"Function.Flight Crew.First Officer" -> "Anomaly.Airspace Violation.All Types";
+"Anomaly.Airspace Violation.All Types" -> "Human Factors.Troubleshooting";
+}

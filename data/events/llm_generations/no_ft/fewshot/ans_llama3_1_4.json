@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb; Cruise; Descent; Final Approach",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types; ATC Issue.All Types",
+    "Result": "General.Evacuated; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Environment - Non Weather Related",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Distraction; Human-Machine Interface",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial climb, the captain noticed a decrease in engine power. After troubleshooting, it was determined that the issue was caused by a faulty fuel pump. The crew overcame the equipment problem by diverting to a nearby airport and making an emergency landing."
+}

@@ -1,0 +1,18 @@
+strict digraph {
+"Anomaly.Deviation - Altitude.Overshoot";
+"Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Ground Event/Encounter.Fuel Issue";
+"Function.Air Traffic Control.Enroute";
+"Weather Elements / Visibility.Thunderstorm";
+"Anomaly.Deviation - Altitude.Overshoot" -> "Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Deviation - Altitude.Overshoot" -> "Function.Air Traffic Control.Enroute";
+"Anomaly.Deviation - Altitude.Overshoot" -> "Weather Elements / Visibility.Thunderstorm";
+"Anomaly.Deviation - Altitude.Overshoot" -> "Anomaly.Ground Event/Encounter.Fuel Issue";
+"Qualification.Air Traffic Control.Fully Certified" -> "Anomaly.Ground Event/Encounter.Fuel Issue";
+"Qualification.Air Traffic Control.Fully Certified" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Anomaly.Ground Event/Encounter.Fuel Issue" -> "Function.Air Traffic Control.Enroute";
+"Anomaly.Ground Event/Encounter.Fuel Issue" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Function.Air Traffic Control.Enroute" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Weather Elements / Visibility.Thunderstorm" -> "Qualification.Air Traffic Control.Fully Certified";
+"Weather Elements / Visibility.Thunderstorm" -> "Anomaly.Ground Event/Encounter.Fuel Issue";
+}

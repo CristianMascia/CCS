@@ -1,0 +1,7 @@
+strict digraph {
+"Mission.Personal";
+"Route In Use.Direct";
+"Light.Night";
+"Mission.Personal" -> "Route In Use.Direct";
+"Light.Night" -> "Route In Use.Direct";
+}

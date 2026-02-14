@@ -1,0 +1,10 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Aircraft Operator.Air Carrier" -> "Result.Aircraft.Aircraft Damaged";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Result.Aircraft.Aircraft Damaged";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Result.Aircraft.Aircraft Damaged" -> "Primary Problem.Aircraft";
+	"Flight Phase.Final Approach" -> "Result.Aircraft.Aircraft Damaged";
+	"Flight Phase.Final Approach" -> "Primary Problem.Aircraft";
+}

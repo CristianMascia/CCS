@@ -1,0 +1,18 @@
+strict digraph {
+"Function.Air Traffic Control.Enroute";
+"Anomaly.Ground Excursion.Taxiway";
+"Result.Air Traffic Control.Provided Assistance";
+"Function.Maintenance.Instructor";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Function.Air Traffic Control.Enroute" -> "Anomaly.Ground Excursion.Taxiway";
+"Function.Air Traffic Control.Enroute" -> "Result.Air Traffic Control.Provided Assistance";
+"Function.Air Traffic Control.Enroute" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Anomaly.Ground Excursion.Taxiway" -> "Result.Air Traffic Control.Provided Assistance";
+"Anomaly.Ground Excursion.Taxiway" -> "Function.Air Traffic Control.Enroute";
+"Anomaly.Ground Excursion.Taxiway" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Result.Air Traffic Control.Provided Assistance" -> "Function.Air Traffic Control.Enroute";
+"Result.Air Traffic Control.Provided Assistance" -> "Function.Maintenance.Instructor";
+"Result.Air Traffic Control.Provided Assistance" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Function.Maintenance.Instructor" -> "Anomaly.Ground Excursion.Taxiway";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR" -> "Function.Air Traffic Control.Enroute";
+}

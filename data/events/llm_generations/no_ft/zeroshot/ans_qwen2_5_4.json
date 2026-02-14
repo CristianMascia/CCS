@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Climb; Cruise; Descent; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class D",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "General.None Reported / Taken; Flight Crew.Inflight Shutdown; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Fatigue; Distraction; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "During the cargo flight, the captain noticed signs of fatigue among the crew due to the long journey. As they approached the cruise phase, the weather became turbulent, causing the aircraft to experience severe turbulence. The first officer attempted to adjust the flight path to avoid the turbulence but faced difficulty due to the pilot's fatigue. During the descent, the aircraft crossed into restricted airspace inadvertently, triggering a series of alerts. The captain, recognizing the critical situation, initiated an inflight shutdown procedure and managed to regain control of the aircraft. The flight was eventually completed safely, but the incident highlighted the importance of rest and proper crew management under adverse conditions."
+}

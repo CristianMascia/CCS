@@ -1,0 +1,17 @@
+strict digraph {
+"Contributing Factors / Situations.Environment - Non Weather Related";
+"Weather Elements / Visibility.Rain";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Qualification.Maintenance.Airframe";
+"Contributing Factors / Situations.Environment - Non Weather Related" -> "Weather Elements / Visibility.Rain";
+"Contributing Factors / Situations.Environment - Non Weather Related" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Contributing Factors / Situations.Environment - Non Weather Related" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Weather Elements / Visibility.Rain" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Weather Elements / Visibility.Rain" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Weather Elements / Visibility.Rain" -> "Qualification.Maintenance.Airframe";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR" -> "Qualification.Maintenance.Airframe";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Qualification.Maintenance.Airframe";
+"Qualification.Maintenance.Airframe" -> "Weather Elements / Visibility.Rain";
+}

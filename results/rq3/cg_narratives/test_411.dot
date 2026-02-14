@@ -1,0 +1,23 @@
+strict digraph "" {
+	"Flight Plan.IFR" -> "Mission.Training";
+	"Flight Plan.IFR" -> "Flight Phase.Cruise";
+	"Flight Plan.IFR" -> "Result.Flight Crew.Diverted";
+	"Flight Plan.IFR" -> "Primary Problem.Aircraft";
+	"Flight Plan.IFR" -> "Contributing Factors / Situations.Human Factors";
+	"Flight Plan.IFR" -> "Problem.Malfunctioning";
+	"Mission.Training" -> "Flight Phase.Cruise";
+	"Mission.Training" -> "Result.Flight Crew.Diverted";
+	"Mission.Training" -> "Primary Problem.Aircraft";
+	"Mission.Training" -> "Contributing Factors / Situations.Human Factors";
+	"Mission.Training" -> "Problem.Malfunctioning";
+	"Flight Phase.Cruise" -> "Result.Flight Crew.Diverted";
+	"Flight Phase.Cruise" -> "Primary Problem.Aircraft";
+	"Flight Phase.Cruise" -> "Contributing Factors / Situations.Human Factors";
+	"Flight Phase.Cruise" -> "Problem.Malfunctioning";
+	"Result.Flight Crew.Diverted" -> "Primary Problem.Aircraft";
+	"Result.Flight Crew.Diverted" -> "Contributing Factors / Situations.Human Factors";
+	"Result.Flight Crew.Diverted" -> "Problem.Malfunctioning";
+	"Primary Problem.Aircraft" -> "Contributing Factors / Situations.Human Factors";
+	"Primary Problem.Aircraft" -> "Problem.Malfunctioning";
+	"Contributing Factors / Situations.Human Factors" -> "Problem.Malfunctioning";
+}

@@ -1,0 +1,19 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; General.Flight Cancelled / Delayed",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Fatigue; Situational Awareness; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial climb phase of Flight X, we encountered heavy rain and thunderstorms, which affected our visibility and stability. The aircraft experienced multiple engine vibrations and the autopilot system malfunctioned. The first officer noticed the altitude crossing restriction not met and initiated a go-around procedure. The captain decided to delay the flight to ensure safety, as the weather conditions were deteriorating further. We communicated the situation to ATC and requested a new clearance to divert to an alternate airport. The delay was necessary to ensure the safety of the cargo and crew. The primary cause of the incident was the adverse weather conditions, which led to distractions and fatigue among the crew, affecting their decision-making and execution of procedures."
+}

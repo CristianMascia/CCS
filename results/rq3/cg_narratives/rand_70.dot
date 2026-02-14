@@ -1,0 +1,13 @@
+strict digraph {
+"Flight Phase.Taxi";
+"Result.Air Traffic Control.Issued New Clearance";
+"Anomaly.Airspace Violation.All Types";
+"Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Flight Phase.Taxi" -> "Result.Air Traffic Control.Issued New Clearance";
+"Flight Phase.Taxi" -> "Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Result.Air Traffic Control.Issued New Clearance" -> "Anomaly.Airspace Violation.All Types";
+"Result.Air Traffic Control.Issued New Clearance" -> "Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Anomaly.Airspace Violation.All Types" -> "Anomaly.Inflight Event/Encounter.Weather / Turbulence";
+"Anomaly.Inflight Event/Encounter.Weather / Turbulence" -> "Flight Phase.Taxi";
+"Anomaly.Inflight Event/Encounter.Weather / Turbulence" -> "Result.Air Traffic Control.Issued New Clearance";
+}

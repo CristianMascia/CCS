@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Improperly Operated",
+    "Anomaly": "Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types; Deviation / Discrepancy - Procedural.Clearance",
+    "Result": "General.Maintenance Action; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Distraction; Situational Awareness",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During the initial climb, the aircraft encountered heavy rain and thunderstorms, which distracted the pilot. The pilot focused on maintaining altitude and speed, but inadvertently crossed a restricted altitude boundary. The pilot also struggled to maintain the correct airspeed due to the changing weather conditions. The pilot realized the mistake and executed a go-around to reassess the situation. After the go-around, maintenance was called to inspect the aircraft for any potential issues that might have contributed to the distraction and improper operation. The flight was eventually cleared to continue its cargo delivery mission."
+}

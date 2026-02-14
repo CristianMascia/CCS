@@ -1,0 +1,13 @@
+strict digraph {
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Airspace.Class A";
+"Route In Use.Visual Approach";
+"Function.Flight Crew.Instructor";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Airspace.Class A";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Route In Use.Visual Approach";
+"Airspace.Class A" -> "Route In Use.Visual Approach";
+"Airspace.Class A" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Function.Flight Crew.Instructor" -> "Airspace.Class A";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor" -> "Airspace.Class A";
+}

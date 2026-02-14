@@ -1,0 +1,8 @@
+strict digraph {
+"Anomaly.ATC Issue.All Types";
+"Qualification.Air Traffic Control.Fully Certified";
+"Problem.Failed";
+"Anomaly.ATC Issue.All Types" -> "Qualification.Air Traffic Control.Fully Certified";
+"Qualification.Air Traffic Control.Fully Certified" -> "Problem.Failed";
+"Problem.Failed" -> "Anomaly.ATC Issue.All Types";
+}

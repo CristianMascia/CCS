@@ -1,0 +1,5 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Weather Elements / Visibility.Rain";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Human Factors";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Human Factors";
+}

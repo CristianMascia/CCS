@@ -1,0 +1,19 @@
+strict digraph {
+"Anomaly.Ground Event/Encounter.Ground Strike - Aircraft";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Flight Phase.Cruise";
+"Function.Ground Personnel.Ramp";
+"Cabin Activity.Safety Related Duties";
+"Anomaly.ATC Issue.All Types";
+"Anomaly.Ground Event/Encounter.Ground Strike - Aircraft" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Ground Event/Encounter.Ground Strike - Aircraft" -> "Cabin Activity.Safety Related Duties";
+"Anomaly.Ground Event/Encounter.Ground Strike - Aircraft" -> "Flight Phase.Cruise";
+"Anomaly.Ground Event/Encounter.Ground Strike - Aircraft" -> "Anomaly.ATC Issue.All Types";
+"Flight Phase.Cruise" -> "Anomaly.Ground Event/Encounter.Ground Strike - Aircraft";
+"Flight Phase.Cruise" -> "Function.Ground Personnel.Ramp";
+"Flight Phase.Cruise" -> "Cabin Activity.Safety Related Duties";
+"Flight Phase.Cruise" -> "Anomaly.ATC Issue.All Types";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Ground Event/Encounter.Ground Strike - Aircraft";
+"Function.Ground Personnel.Ramp" -> "Cabin Activity.Safety Related Duties";
+"Cabin Activity.Safety Related Duties" -> "Flight Phase.Cruise";
+}

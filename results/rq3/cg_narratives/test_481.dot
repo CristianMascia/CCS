@@ -1,0 +1,22 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Final Approach";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Landing";
+	"Aircraft Operator.Air Carrier" -> "Route In Use.Visual Approach";
+	"Aircraft Operator.Air Carrier" -> "Problem.Malfunctioning";
+	"Mission.Passenger" -> "Flight Phase.Final Approach";
+	"Mission.Passenger" -> "Flight Phase.Landing";
+	"Mission.Passenger" -> "Route In Use.Visual Approach";
+	"Mission.Passenger" -> "Problem.Malfunctioning";
+	"Flight Phase.Final Approach" -> "Flight Phase.Landing";
+	"Flight Phase.Final Approach" -> "Route In Use.Visual Approach";
+	"Flight Phase.Final Approach" -> "Problem.Malfunctioning";
+	"Flight Phase.Landing" -> "Route In Use.Visual Approach";
+	"Flight Phase.Landing" -> "Problem.Malfunctioning";
+	"Route In Use.Visual Approach" -> "Problem.Malfunctioning";
+	"Problem.Malfunctioning" -> "Result.General.None Reported / Taken";
+	"Flight Plan.IFR" -> "Flight Phase.Final Approach";
+	"Flight Plan.IFR" -> "Flight Phase.Landing";
+	"Flight Plan.IFR" -> "Route In Use.Visual Approach";
+	"Flight Plan.IFR" -> "Problem.Malfunctioning";
+}

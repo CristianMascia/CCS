@@ -1,0 +1,23 @@
+```json
+{
+  "Flight Conditions": "VMC",
+  "Weather Elements / Visibility": "Icing; Rain",
+  "Light": "Night",
+  "Aircraft Operator": "Commercial Operator (UAS)",
+  "Flight Plan": "VFR",
+  "Mission": "Cargo / Freight / Delivery",
+  "Flight Phase": "Takeoff / Launch; Initial Climb; Cruise; Descent; Final Approach; Landing",
+  "Route In Use": "Direct",
+  "Airspace": "Class E",
+  "Problem": "Malfunctioning",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance",
+  "Result": "General.Flight Cancelled / Delayed; General.Maintenance Action",
+  "Contributing Factors / Situations": "Aircraft; Human Factors",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Confusion; Distraction",
+  "Function": "Flight Crew.Captain; Flight Crew.First Officer; Air Traffic Control.Approach",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Air Traffic Control.Fully Certified",
+  "Narrative": "During a nighttime cargo flight from JFK to LAX, the aircraft encountered icing and rain conditions. The crew attempted to take off from Runway 22L but experienced a sudden loss of engine power, leading to a go-around. During the go-around, the aircraft experienced unexpected speed and heading deviations, which resulted in the crew being unable to regain control. The aircraft veered off the runway and skidded to a stop on the grassy area adjacent to the runway. The crew reported confusion and distraction due to the unexpected conditions. The aircraft sustained significant damage, and a maintenance inspection revealed a malfunctioning engine control unit, which led to the cancellation of the flight and initiation of maintenance actions."
+}
+```

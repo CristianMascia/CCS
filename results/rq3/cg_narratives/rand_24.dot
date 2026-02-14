@@ -1,0 +1,11 @@
+strict digraph {
+"Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Light.Daylight";
+"Result.Air Traffic Control.Issued New Clearance";
+"Result.Flight Crew.Took Evasive Action";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR" -> "Light.Daylight";
+"Light.Daylight" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Light.Daylight" -> "Result.Air Traffic Control.Issued New Clearance";
+"Result.Air Traffic Control.Issued New Clearance" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Result.Flight Crew.Took Evasive Action" -> "Result.Air Traffic Control.Issued New Clearance";
+}

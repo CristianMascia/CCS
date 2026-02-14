@@ -1,0 +1,12 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Human Factors.Situational Awareness";
+	"Light.Daylight" -> "Human Factors.Situational Awareness";
+	"Light.Daylight" -> "Primary Problem.Aircraft";
+	"Primary Problem.Aircraft" -> "Human Factors.Situational Awareness";
+	"Primary Problem.Aircraft" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Human Factors.Situational Awareness";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Mission.Passenger" -> "Human Factors.Situational Awareness";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+}

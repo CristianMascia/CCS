@@ -1,0 +1,12 @@
+strict digraph "" {
+	"Route In Use.Vectors" -> "Airspace.Class C";
+	"Route In Use.Vectors" -> "Contributing Factors / Situations.Human Factors";
+	"Route In Use.Vectors" -> "Human Factors.Time Pressure";
+	"Route In Use.Vectors" -> "Primary Problem.Human Factors";
+	"Airspace.Class C" -> "Contributing Factors / Situations.Human Factors";
+	"Airspace.Class C" -> "Human Factors.Time Pressure";
+	"Airspace.Class C" -> "Primary Problem.Human Factors";
+	"Contributing Factors / Situations.Human Factors" -> "Human Factors.Time Pressure";
+	"Contributing Factors / Situations.Human Factors" -> "Primary Problem.Human Factors";
+	"Human Factors.Time Pressure" -> "Primary Problem.Human Factors";
+}

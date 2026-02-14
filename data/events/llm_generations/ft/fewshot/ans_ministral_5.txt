@@ -1,0 +1,27 @@
+Here is a structured output in JSON format for an aircraft incident report based on the provided dataset columns:
+
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Personal",
+    "Flight Plan": "VFR",
+    "Mission": "Photo Shoot / Video",
+    "Flight Phase": "Takeoff / Launch",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance",
+    "Result": "General.Evacuated; Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Weather; Human Factors; Aircraft",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Fatigue",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Private",
+    "Narrative": "During takeoff in VMC conditions, the aircraft encountered severe icing and turbulence, leading to a loss of control. The pilot attempted to recover but was distracted by cabin activity. The aircraft entered an unrecoverable spin and crashed. The pilot landed in an emergency condition, with the aircraft sustaining significant damage."
+}
+```
+
+This report follows the structure and guidelines provided, offering a plausible and realistic scenario.

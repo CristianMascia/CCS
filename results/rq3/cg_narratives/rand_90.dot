@@ -1,0 +1,10 @@
+strict digraph {
+"Qualification.Flight Crew.Flight Instructor";
+"Result.General.Flight Cancelled / Delayed";
+"Qualification.Flight Attendant.Current";
+"Anomaly.Aircraft Equipment.Critical";
+"Qualification.Flight Crew.Flight Instructor" -> "Result.General.Flight Cancelled / Delayed";
+"Qualification.Flight Crew.Flight Instructor" -> "Qualification.Flight Attendant.Current";
+"Result.General.Flight Cancelled / Delayed" -> "Anomaly.Aircraft Equipment.Critical";
+"Qualification.Flight Attendant.Current" -> "Anomaly.Aircraft Equipment.Critical";
+}

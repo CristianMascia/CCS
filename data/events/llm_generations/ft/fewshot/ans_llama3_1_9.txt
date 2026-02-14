@@ -1,0 +1,27 @@
+Here is a JSON structure for a single aircraft incident based on the provided dataset columns:
+
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Icing; Rain",
+  "Light": "Dusk",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Climb; Cruise",
+  "Route In Use": "Direct",
+  "Airspace": "Class C",
+  "Problem": "Malfunctioning",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+  "Result": "General.Flight Cancelled / Delayed; Flight Crew.Overcame Equipment Problem",
+  "Contributing Factors / Situations": "Aircraft; Human Factors",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Communication Breakdown",
+  "Function": "Flight Crew.Pilot Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "During the initial climb, the pilot-in-command noticed a malfunction in the aircraft's navigation system. The pilot decided to divert to a nearby airfield and cancel the flight. The aircraft landed safely, and the passengers were evacuated without incident."
+}
+```
+
+Note that the provided narrative is fictional and serves as an example of how the JSON structure could be populated with realistic and contextually appropriate values based on the rules above.

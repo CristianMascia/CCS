@@ -1,0 +1,10 @@
+strict digraph "" {
+	"Light.Daylight" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Final Approach";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Plan.VFR" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Plan.VFR" -> "Flight Phase.Final Approach";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Flight Phase.Final Approach";
+}

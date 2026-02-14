@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Dusk",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "",
+    "Anomaly": "Aircraft Equipment.Critical; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction; Troubleshooting; Workload",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "The aircraft was scheduled to depart from ZZZ airport in the late evening hours with a dusk lighting condition. The weather conditions were characterized by thunderstorms and turbulence, which added to the complexity of the flight. The aircraft was operating under an IFR flight plan in Class E airspace. During the takeoff, the captain and first officer noticed an unusual increase in the ITT (Interstage Turbine Temperature) on the right engine, which reached the temperature limit much faster than expected. The captain took over the throttles from the first officer and decided to abort the takeoff due to insufficient power and the rising terrain ahead. The abort was executed in a safe manner, and the aircraft was able to come to a stop safely without using reverse thrust. The crew reported that the weather conditions and the lack of communication between the crew members contributed to the incident. The aircraft was subsequently inspected, and maintenance actions were taken to address the equipment problem."
+}
+```

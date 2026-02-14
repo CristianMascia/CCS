@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Airspace Violation.All Types; ATC Issue.All Types; Deviation - Altitude.Overshoot; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Weather / Turbulence; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "Flight Crew.Became Reoriented; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Aircraft; Airspace Structure; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Confusion; Situational Awareness; Workload",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "The crew was experiencing communication breakdown due to the harsh weather conditions, which led to confusion and a lack of situational awareness. The pilots were also under heavy workload, which contributed to the deviation from the planned route and the subsequent airspace violation."
+}

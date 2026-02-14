@@ -1,0 +1,23 @@
+```json
+{
+  "Flight Conditions": "VMC",
+  "Weather Elements / Visibility": "Turbulence; Windshear",
+  "Light": "Daylight",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Initial Climb; Cruise",
+  "Route In Use": "Visual Approach",
+  "Airspace": "Class B",
+  "Problem": "Failed",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Inflight Event/Encounter.Weather / Turbulence",
+  "Result": "Flight Crew.Diverted; Flight Crew.Landed in Emergency Condition",
+  "Contributing Factors / Situations": "Aircraft; Weather",
+  "Primary Problem": "Weather",
+  "Human Factors": "Situational Awareness",
+  "Function": "Flight Crew.Pilot Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "During the initial climb phase, the aircraft encountered severe turbulence and windshear, causing the autopilot to disengage. The pilot flying, despite the sudden loss of control, was able to regain stability after executing a series of evasive maneuvers. The aircraft was forced to divert to the nearest suitable airport, where it landed safely in an emergency condition. The incident highlighted the importance of continuous situational awareness and the need for heightened vigilance during adverse weather conditions."
+}
+```

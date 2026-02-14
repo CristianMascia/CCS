@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Rain; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Maintenance Action; Flight Crew.Regained Aircraft Control; Flight Crew.Took Evasive Action",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Instrument",
+    "Narrative": "The crew was approaching runway 27 at an airport under IFR conditions in the night. Rain and turbulence were present. The captain was flying the aircraft when they encountered a severe downdraft, causing the aircraft to lose altitude rapidly. The speed increased beyond the safe limit, and the crew was unable to regain control. The captain executed a go-around, but due to the loss of altitude and speed, they had to take evasive action to avoid a collision with the ground. The aircraft landed safely, but it was written up for maintenance due to the incident. The incident was attributed to the unintentional encounter with downdraft associated with thunderstorms in the area. The crew should have been more cautious and better prepared for the severe weather conditions."
+}

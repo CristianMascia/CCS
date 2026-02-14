@@ -1,0 +1,27 @@
+strict digraph "" {
+	"Light.Daylight" -> "Flight Phase.Descent";
+	"Light.Daylight" -> "Flight Phase.Landing";
+	"Flight Phase.Descent" -> "Flight Phase.Landing";
+	"Flight Phase.Descent" -> "Problem.Malfunctioning";
+	"Flight Phase.Descent" -> "Airspace.Class E";
+	"Flight Phase.Landing" -> "Problem.Malfunctioning";
+	"Flight Phase.Landing" -> "Airspace.Class E";
+	"Flight Phase.Landing" -> "Result.General.None Reported / Taken";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Descent";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Landing";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Cruise";
+	"Aircraft Operator.Air Carrier" -> "Problem.Malfunctioning";
+	"Flight Phase.Cruise" -> "Flight Phase.Descent";
+	"Flight Phase.Cruise" -> "Flight Phase.Landing";
+	"Flight Phase.Cruise" -> "Problem.Malfunctioning";
+	"Flight Plan.IFR" -> "Flight Phase.Descent";
+	"Flight Plan.IFR" -> "Flight Phase.Landing";
+	"Flight Plan.IFR" -> "Flight Phase.Cruise";
+	"Flight Plan.IFR" -> "Problem.Malfunctioning";
+	"Flight Plan.IFR" -> "Mission.Passenger";
+	"Mission.Passenger" -> "Flight Phase.Descent";
+	"Mission.Passenger" -> "Flight Phase.Landing";
+	"Mission.Passenger" -> "Flight Phase.Cruise";
+	"Mission.Passenger" -> "Problem.Malfunctioning";
+	"Airspace.Class E" -> "Problem.Malfunctioning";
+}

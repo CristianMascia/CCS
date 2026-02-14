@@ -1,0 +1,10 @@
+strict digraph {
+"Anomaly.Deviation - Track/Heading.All Types";
+"Result.General.Maintenance Action";
+"Function.Air Traffic Control.Instructor";
+"Anomaly.Deviation - Speed.All Types";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Result.General.Maintenance Action";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Function.Air Traffic Control.Instructor";
+"Function.Air Traffic Control.Instructor" -> "Anomaly.Deviation - Speed.All Types";
+"Anomaly.Deviation - Speed.All Types" -> "Anomaly.Deviation - Track/Heading.All Types";
+}

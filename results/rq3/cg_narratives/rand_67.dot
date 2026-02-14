@@ -1,0 +1,25 @@
+strict digraph {
+"Human Factors.Time Pressure";
+"Result.General.Evacuated";
+"Anomaly.Deviation - Speed.All Types";
+"Qualification.Maintenance.Airframe";
+"Weather Elements / Visibility.Icing";
+"Flight Conditions.Mixed";
+"Human Factors.Time Pressure" -> "Result.General.Evacuated";
+"Human Factors.Time Pressure" -> "Weather Elements / Visibility.Icing";
+"Human Factors.Time Pressure" -> "Flight Conditions.Mixed";
+"Human Factors.Time Pressure" -> "Anomaly.Deviation - Speed.All Types";
+"Result.General.Evacuated" -> "Anomaly.Deviation - Speed.All Types";
+"Result.General.Evacuated" -> "Qualification.Maintenance.Airframe";
+"Result.General.Evacuated" -> "Flight Conditions.Mixed";
+"Result.General.Evacuated" -> "Human Factors.Time Pressure";
+"Anomaly.Deviation - Speed.All Types" -> "Flight Conditions.Mixed";
+"Anomaly.Deviation - Speed.All Types" -> "Result.General.Evacuated";
+"Qualification.Maintenance.Airframe" -> "Flight Conditions.Mixed";
+"Qualification.Maintenance.Airframe" -> "Anomaly.Deviation - Speed.All Types";
+"Weather Elements / Visibility.Icing" -> "Qualification.Maintenance.Airframe";
+"Weather Elements / Visibility.Icing" -> "Human Factors.Time Pressure";
+"Weather Elements / Visibility.Icing" -> "Anomaly.Deviation - Speed.All Types";
+"Flight Conditions.Mixed" -> "Weather Elements / Visibility.Icing";
+"Flight Conditions.Mixed" -> "Human Factors.Time Pressure";
+}

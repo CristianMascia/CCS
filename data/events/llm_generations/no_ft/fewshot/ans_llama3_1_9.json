@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Climb; Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Overcame Equipment Problem",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Confusion; Distraction; Situational Awareness",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the flight, the aircraft experienced a critical failure of the #2 engine. The crew diverted the flight and landed safely. An investigation revealed that the failure was caused by a manufacturing defect in the engine's compressor blade. The crew's timely response to the emergency and their ability to navigate the aircraft safely were key factors in preventing a more serious incident."
+}

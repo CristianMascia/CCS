@@ -1,0 +1,15 @@
+strict digraph {
+"Primary Problem.Weather";
+"Qualification.Maintenance.Powerplant";
+"Contributing Factors / Situations.Software and Automation";
+"Function.Flight Attendant.Flight Attendant (On Duty)";
+"Result.Aircraft.Equipment Problem Dissipated";
+"Primary Problem.Weather" -> "Qualification.Maintenance.Powerplant";
+"Primary Problem.Weather" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+"Primary Problem.Weather" -> "Contributing Factors / Situations.Software and Automation";
+"Qualification.Maintenance.Powerplant" -> "Contributing Factors / Situations.Software and Automation";
+"Qualification.Maintenance.Powerplant" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Primary Problem.Weather";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Primary Problem.Weather";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Function.Flight Attendant.Flight Attendant (On Duty)";
+}

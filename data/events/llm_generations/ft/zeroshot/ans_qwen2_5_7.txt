@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain;Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch;Initial Climb;Cruise;Descent;Final Approach;Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical;Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.None Reported / Taken;Flight Crew.Regained Aircraft Control;Flight Crew.Landed in Emergency Condition",
+    "Contributing Factors / Situations": "Weather;Human Factors;Procedure",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction;Fatigue;Time Pressure",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During the VFR cargo flight, the aircraft encountered heavy rain and thunderstorms. The pilot, who was fatigued and distracted by the challenging weather conditions, experienced a critical equipment failure during takeoff. Despite the initial loss of control, the pilot managed to regain aircraft stability and safely land the aircraft. The crew did not need to execute a go-around or divert, but they did report a minor equipment issue post-landing."
+}
+```
+
+This JSON structure provides a detailed and realistic scenario for an aircraft incident, incorporating various aspects such as flight conditions, anomalies, contributing factors, and the narrative of the incident.

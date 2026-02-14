@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Taxi; Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance; Ground Event/Encounter.Aircraft",
+    "Result": "General.Maintenance Action; Flight Crew.Inflight Shutdown",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine",
+    "Narrative": "During taxi in, the aircraft experienced a sudden loss of power in one engine. The crew followed standard procedures and declared an emergency. However, the aircraft's systems failed to respond, and the crew was forced to divert to a nearby airport. Upon landing, the aircraft sustained significant damage, and the crew was shaken but uninjured."
+}

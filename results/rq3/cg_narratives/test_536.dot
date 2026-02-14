@@ -1,0 +1,8 @@
+strict digraph "" {
+	"Light.Daylight" -> "Flight Plan.VFR";
+	"Light.Daylight" -> "Flight Phase.Initial Approach";
+	"Light.Daylight" -> "Contributing Factors / Situations.Environment - Non Weather Related";
+	"Flight Plan.VFR" -> "Flight Phase.Initial Approach";
+	"Flight Plan.VFR" -> "Contributing Factors / Situations.Environment - Non Weather Related";
+	"Flight Phase.Initial Approach" -> "Contributing Factors / Situations.Environment - Non Weather Related";
+}

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class C",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Diverted; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "After takeoff, we experienced a critical malfunction of the aircraft's electrical system. We were flying in VMC conditions with daylight visibility. We were on an IFR flight plan, and the aircraft was experiencing icing and rain. We were in the initial climb phase and had just cleared the Class C airspace. The malfunctioning problem was due to a critical issue with the aircraft's electrical system. The cabin activity was normal, and we had no anomalies during the flight. We diverted to a nearby airport and cancelled the flight. The contributing factors were the aircraft and human factors. The primary problem was the aircraft itself. We were unable to troubleshoot the issue, and the aircraft was unable to continue flying. We had to divert to a nearby airport and cancel the flight. The human factors involved were communication breakdown and troubleshooting. We were unable to communicate effectively with air traffic control, and we were unable to troubleshoot the issue with the aircraft's electrical system. We had to take evasive action and divert to a nearby airport."
+}

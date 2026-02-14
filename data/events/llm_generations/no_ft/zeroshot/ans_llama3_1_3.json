@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Illness / Injury",
+    "Result": "General.Maintenance Action; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Private",
+    "Narrative": "At approximately 22:00 hours, the crew of the commercial UAS aircraft reported a malfunctioning of the autopilot system while cruising at 35,000 feet. The pilot flying, who was not adequately rested due to a prior flight, failed to notice the issue until it was too late. The aircraft began to experience a loss of altitude, and the crew was forced to execute a go-around/missed approach. Fortunately, the aircraft was able to recover and land safely. The incident highlights the importance of adequate rest and communication among crew members."
+}

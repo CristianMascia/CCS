@@ -1,0 +1,17 @@
+strict digraph "" {
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Mission.Personal";
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Flight Phase.Takeoff / Launch";
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Contributing Factors / Situations.Human Factors";
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Human Factors.Situational Awareness";
+	"Aircraft Operator.Recreational / Hobbyist (UAS)" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Mission.Personal" -> "Flight Phase.Takeoff / Launch";
+	"Mission.Personal" -> "Contributing Factors / Situations.Human Factors";
+	"Mission.Personal" -> "Human Factors.Situational Awareness";
+	"Mission.Personal" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Flight Phase.Takeoff / Launch" -> "Contributing Factors / Situations.Human Factors";
+	"Flight Phase.Takeoff / Launch" -> "Human Factors.Situational Awareness";
+	"Flight Phase.Takeoff / Launch" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Contributing Factors / Situations.Human Factors" -> "Human Factors.Situational Awareness";
+	"Contributing Factors / Situations.Human Factors" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Human Factors.Situational Awareness" -> "Anomaly.Inflight Event/Encounter.Object";
+}

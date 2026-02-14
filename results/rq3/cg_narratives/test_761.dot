@@ -1,0 +1,5 @@
+strict digraph "" {
+	"Mission.Cargo / Freight / Delivery" -> "Flight Phase.Parked";
+	"Mission.Cargo / Freight / Delivery" -> "Contributing Factors / Situations.Company Policy";
+	"Flight Phase.Parked" -> "Contributing Factors / Situations.Company Policy";
+}

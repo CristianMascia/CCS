@@ -1,0 +1,11 @@
+strict digraph {
+"Result.Aircraft.Aircraft Damaged";
+"Problem.Malfunctioning";
+"Anomaly.Ground Excursion.Runway";
+"Anomaly.Airspace Violation.All Types";
+"Result.Aircraft.Aircraft Damaged" -> "Problem.Malfunctioning";
+"Result.Aircraft.Aircraft Damaged" -> "Anomaly.Ground Excursion.Runway";
+"Problem.Malfunctioning" -> "Anomaly.Airspace Violation.All Types";
+"Problem.Malfunctioning" -> "Anomaly.Ground Excursion.Runway";
+"Anomaly.Ground Excursion.Runway" -> "Problem.Malfunctioning";
+}

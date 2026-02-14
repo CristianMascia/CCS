@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Illness / Injury; Deviation / Discrepancy - Procedural.Clearance",
+    "Result": "Flight Crew.Became Reoriented; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Situational Awareness; Workload",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Instrument",
+    "Narrative": "The aircraft experienced a loss of power during the initial climb phase due to a faulty engine. The captain became reoriented and executed a go-around. The flight crew worked together to troubleshoot the issue and eventually landed safely. The primary contributing factor was a lack of situational awareness on the part of the captain, which led to a communication breakdown with the first officer."
+}

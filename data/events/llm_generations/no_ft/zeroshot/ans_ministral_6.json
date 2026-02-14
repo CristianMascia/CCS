@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Inflight Event/Encounter.Weather / Turbulence; Deviation - Speed.All Types",
+    "Result": "Aircraft.Aircraft Damaged; Flight Crew.Took Evasive Action",
+    "Contributing Factors / Situations": "Weather; Human Factors; Aircraft",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Commercial",
+    "Narrative": "During the nighttime flight in IMC conditions, the aircraft encountered severe turbulence and thunderstorms. The pilots, despite their fatigue, attempted to navigate the aircraft through the severe weather. However, due to distractions caused by the sudden changes in weather conditions, the captain lost situational awareness and failed to maintain speed and altitude. The aircraft experienced a significant drop in altitude and speed, resulting in a hard landing. Despite the captain's attempts to recover, the aircraft sustained significant damage, and the flight crew was able to take evasive actions to prevent further damage. The aircraft was damaged, and the flight was diverted to the nearest airport for emergency landing."
+}

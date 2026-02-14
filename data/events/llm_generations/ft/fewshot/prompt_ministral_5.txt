@@ -1,0 +1,162 @@
+Generate structured output in JSON format to generate an aircraft accident report based on the dataset columns described.
+
+Flight Conditions: weather and environmental conditions at the time of the accident or reported event.
+Possible Values: ["VMC", "IMC", "Mixed", "Marginal"]
+
+Weather Elements / Visibility: One or more weather phenomena separated by an ";".
+Possible Values: ["Icing", "Rain", "Thunderstorm", "Turbulence", "Windshear"]
+
+Light: Lighting conditions.
+Possible Values: ["Daylight", "Dusk", "Night"]
+
+Aircraft Operator: Responsible entity for the aircraft.
+Possible Values: ["Air Carrier", "Air Taxi", "Commercial Operator (UAS)", "Corporate", "Fractional", "FBO", "Personal", "Recreational / Hobbyist (UAS)"]
+
+Flight Plan: Operational plan detailing route, altitude, and navigation mode.
+Possible Values: ["VFR", "IFR"]
+
+Mission: The purpose or type of flight operation.
+Possible Values: ["Cargo / Freight / Delivery", "Passenger", "Photo Shoot / Video", "Ferry / Re-Positioning", "Personal", "Training"]
+
+Flight Phase: One or more operational phases of the flight in chronological order, separated by a ";".
+Possible Values: ["Taxi", "Parked", "Takeoff / Launch", "Initial Climb", "Climb", "Cruise", "Descent", "Initial Approach", "Final Approach", "Landing"]
+
+Route In Use: The type of route being flown.
+Possible Values: ["Direct", "Vectors", "Visual Approach"]
+
+Airspace: Type of airspace.
+Possible Values: ["Class A", "Class B", "Class C", "Class D", "Class E", "Class G"]
+
+Problem: The nature of the problem or abnormal condition.
+Possible Values: ["Failed", "Improperly Operated", "Malfunctioning"]
+
+Cabin Activity: Activity occurring in the cabin at the time of the event.
+Possible Values: ["Safety Related Duties"]
+
+Anomaly: The anomaly or deviation from normal operations. Choose one or more values, separated by a ";".
+Possible Values: ["Aircraft Equipment.Critical", "Aircraft Equipment.Less Severe", "Airspace Violation.All Types", "ATC Issue.All Types", "Flight Deck/Cabin/Aircraft Event.Illness / Injury", "Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor", "Deviation - Altitude.Crossing Restriction Not Met", "Deviation - Altitude.Overshoot", "Deviation - Speed.All Types", "Deviation - Track/Heading.All Types", "Deviation / Discrepancy - Procedural.Clearance", "Deviation / Discrepancy - Procedural.FAR", "Deviation / Discrepancy - Procedural.Hazardous Material Violation", "Deviation / Discrepancy - Procedural.Maintenance", "Deviation / Discrepancy - Procedural.MEL / CDL", "Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS)", "Ground Excursion.Runway", "Ground Excursion.Taxiway", "Ground Incursion.Runway", "Ground Incursion.Taxiway", "Ground Event/Encounter.Aircraft", "Ground Event/Encounter.Fuel Issue", "Ground Event/Encounter.Ground Equipment Issue", "Ground Event/Encounter.Ground Strike - Aircraft", "Ground Event/Encounter.Object", "Ground Event/Encounter.Weather / Turbulence", "Inflight Event/Encounter.Aircraft", "Inflight Event/Encounter.Fuel Issue", "Inflight Event/Encounter.Object", "Inflight Event/Encounter.Unstabilized Approach", "Inflight Event/Encounter.Weather / Turbulence"]
+
+Result: Describes the outcomes or actions resulting from the event. Choose one or more values, separated by a ";".
+Possible Values: ["General.Evacuated", "General.Flight Cancelled / Delayed", "General.Maintenance Action", "General.None Reported / Taken", "Flight Crew.Became Reoriented", "Flight Crew.Diverted", "Flight Crew.Executed Go Around / Missed Approach", "Flight Crew.Inflight Shutdown", "Flight Crew.Landed in Emergency Condition", "Flight Crew.Overcame Equipment Problem", "Flight Crew.Regained Aircraft Control", "Flight Crew.Rejected Takeoff", "Flight Crew.Took Evasive Action", "Air Traffic Control.Issued New Clearance", "Air Traffic Control.Provided Assistance", "Aircraft.Aircraft Damaged", "Aircraft.Equipment Problem Dissipated"]
+
+Contributing Factors / Situations: Factors or situations that contributed to the incident, separated by ";" if more than one.
+Possible Values: ["Aircraft", "Airport", "Airspace Structure", "Company Policy", "Equipment / Tooling", "Environment - Non Weather Related", "Human Factors", "Software and Automation", "Weather"]
+
+Primary Problem: The main problem or predominant factor that caused the incident.
+Possible Values: ["Aircraft", "Airport", "ATC Equipment / Nav Facility / Buildings", "Human Factors", "Procedure", "Software and Automation", "Weather", "Ambiguous"]
+
+Human Factors: Specific human factors involved. Choose one or more, separated by a ";".
+Possible Values: ["Communication Breakdown", "Confusion", "Distraction", "Fatigue", "Human-Machine Interface", "Physiological - Other", "Situational Awareness", "Time Pressure", "Troubleshooting", "Workload"]
+
+Function: Role/function of the person involved or reporting.
+Possible Values: ["Flight Crew.Captain", "Flight Crew.First Officer", "Flight Crew.Instructor", "Flight Crew.Pilot Flying", "Flight Crew.Pilot Not Flying", "Flight Crew.Person Manipulating Controls (UAS)", "Flight Crew.Single Pilot", "Air Traffic Control.Approach", "Air Traffic Control.Enroute", "Air Traffic Control.Instructor", "Maintenance.Instructor", "Maintenance.Technician", "Flight Attendant.Flight Attendant (On Duty)", "Ground Personnel.Ramp"]
+
+Qualification: Qualification of the person involved or reporting.
+Possible Values: ["Flight Crew.Student", "Flight Crew.Private", "Flight Crew.Commercial", "Flight Crew.Air Transport Pilot (ATP)", "Flight Crew.Remote Pilot (UAS)", "Flight Crew.Flight Instructor", "Flight Crew.Multiengine", "Flight Crew.Instrument", "Air Traffic Control.Fully Certified", "Maintenance.Airframe", "Maintenance.Powerplant", "Flight Attendant.Current"]
+
+Narrative: A description of a plane crash from the point of view of a human operator.
+Guidelines:
+    Realism and plausibility:
+        Description should be based on plausible scenarios with precise technical details.
+        Required details:
+            Sequence of events: what happened before, during, and after.
+        Root causes (e.g., human error, weather, mechanical failure). Actions taken by crew and systems. Final impact: state of aircraft, effect on passengers/crew. Tone: Objective and professional, like a technical report. Structure and length: 150-300 words, well organized and clear.
+
+---
+
+Consider the following examples:
+
+Example 1 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "",
+  "Problem": "Malfunctioning",
+  "Primary Problem": "Human Factors",
+  "Mission": "",
+  "Flight Plan": "",
+  "Airspace": "",
+  "Contributing Factors / Situations": "Aircraft; Human Factors",
+  "Light": "",
+  "Flight Phase": "",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Human Factors": "",
+  "Flight Conditions": "",
+  "Function": "Maintenance.Technician",
+  "Result": "General.Maintenance Action",
+  "Qualification": "Maintenance.Airframe; Maintenance.Powerplant",
+  "Cabin Activity": "",
+  "Aircraft Operator": "",
+  "Narrative": "Engine bolt located after jamb of #1 engine twist grip and subsequent trouble shooting with magnet in inaccessible area adjacent to engine idle cutoff inner bellcrank. Bolt appears to be un-installed with anti-seize present and no safety wire installed in head of 12-point engine bolt. Last engine maintenance in area Day 1 per documented maintenance records. Installation if engine verified. No other FOD found. Use of borescope; visually thru open panels; or magnet after disassembly/reassembly of engine components with performed."
+}
+
+Example 2 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "",
+  "Problem": "Malfunctioning",
+  "Primary Problem": "Aircraft",
+  "Mission": "Passenger",
+  "Flight Plan": "IFR",
+  "Airspace": "Class B",
+  "Contributing Factors / Situations": "Aircraft; Weather",
+  "Light": "",
+  "Flight Phase": "Initial Climb; Climb",
+  "Anomaly": "Aircraft Equipment.Critical; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Human Factors": "Troubleshooting",
+  "Flight Conditions": "",
+  "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+  "Result": "General.Flight Cancelled / Delayed; Flight Crew.Inflight Shutdown; Flight Crew.Landed in Emergency Condition",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Cabin Activity": "",
+  "Aircraft Operator": "Air Carrier",
+  "Narrative": "On initial climb out; received an ECAM message that stated the ENG 2 EGT Limits had been exceeded. This ECAM requires shutting down the ENG. We confirmed terrain clearance and entered holding at ZZZ [VOR]. FA's; PAX; Dispatch and ATC were notified.  Coordinated for vectors to RWY XXR. ECAM and ENG shutdown was accomplished during descent. Uneventful landing.    Cause: Old ENG with a TOGA takeoff on a hot day in ZZZ.  Solution: Send older aircraft to cooler climates."
+}
+
+Example 3 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "",
+  "Problem": "",
+  "Primary Problem": "Human Factors",
+  "Mission": "Ferry / Re-Positioning",
+  "Flight Plan": "",
+  "Airspace": "",
+  "Contributing Factors / Situations": "Human Factors; Weather",
+  "Light": "",
+  "Flight Phase": "Taxi",
+  "Anomaly": "Deviation / Discrepancy - Procedural.Clearance; Ground Excursion.Taxiway; Ground Incursion.Taxiway; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Human Factors": "Fatigue; Workload",
+  "Flight Conditions": "",
+  "Function": "Flight Crew.First Officer; Flight Crew.Pilot Not Flying",
+  "Result": "General.None Reported / Taken",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+  "Cabin Activity": "",
+  "Aircraft Operator": "Fractional",
+  "Narrative": "I was the Pilot Flying on Aircraft X from ZZZ1-ZZZ2 on Day 0. Halfway through the flight we received word that the ZZZ2 was shut down due to snow and snow removal. The weather had deteriorated badly. It was fine for our forecasted time of arrival and it didn't require an alternate. I didn't think to add an alternate either. After speaking with Dispatch; we decided that if the ZZZ2 airport was not open; we would divert to ZZZ. The weather was marginally okay; and it's a typical diversion airport for ZZZ2 as the passengers can drive over in an hour or so. The flight deck did get busy during the descent. We were estimating an arrival at ZZZ2 at XA:10Z; and the airport was supposed to reopen at XA:00; and I honestly expected it to reopen. We received a message from Center that the closure time had been extended to XA:30Z. At this point we elected to proceed to ZZZ. I had already checked the weather; the approaches; the NOTAMs and didn't see anything I didn't like. I also had the Captain phone the FBO in ZZZ to ask about ground conditions since there wasn't an ATC Tower on the field. The report was braking was medium and there was light snow. I elected to fly the RNAV (RNP AR) Y Approach. I landed uneventfully and it was a smooth touchdown and rollout. I maximized my use of the thrust reversers and didn't really utilize the brakes until I was below 60 kts. I'd say. I chose to continue smoothly decelerating and I planned to exit the runway at the end; at Taxiway XX. I handed the controls off to the Captain at a safe taxi speed and he exited the runway by very slowly making a left turn on XX; and then another slow left turn on XY. As I was in the middle of my after landing flows; I began to feel the airplane slide. I looked up and he was trying to turn left but the airplane was heading straight ahead towards the edge of the taxiway. Beyond the taxiway was a small curb; a fence and a small hill. I knew he was using the brakes fully; and he maximized his use of reverse thrust. I was convinced we were going to run off the taxiway; and by the time we had stopped I wasn't sure if we had or not. I was sort of in a state of shock at the time; and I think he barely just let off the brakes as the nose wheel steering tiller was all the way to the left; and the airplane began slowly turning on the taxiway. We centered the aircraft on XY very slowly. Airport Operations was on frequency and I told them to come down and check our skid marks in the snow to see if we had gone off the taxiway. They arrived and said we'd missed it by a half an inch. As we continued to taxi to the FBO; airport operations told us that XX was NOTAMed closed. I didn't recall seeing any NOTAM; and I told him that. He said he'd look into it. We parked and shut down without any further incident. Upon review of my outbound paperwork; indeed the XX closure was on my flight release paperwork. But I didn't have any paperwork for ZZZ for the flight in question. I was connected to my aircraft WIFI and I was using the Jeppesen App to look at the weather; which was updating fine. The NOTAMs never showed up; and thus I assumed there weren't any. Also complicating this was my fatigue level. It was a very early morning. I have had several minimum rest overnights in the last week and they really add up. I had already called in fatigued earlier in the week for a similar situation. But I felt rested enough to do this trip; and admittedly I felt a little pressure because I didn't want to call fatigue twice in one week. But the short overnights; early mornings and hectic days really take a toll on the crew members; including myself. I just wanted to get that plane from A to B to C so that I could get off it and get home the next day. The operations and scheduling were very taxing on me this week. I should clarify; that I was not in a state of fatigue this morning; but I was certainly not my best. I don't think either of us were. I encourage our weeks duty and rest to be reviewed. I have attached screenshots of my Jeppesen App where I was reviewing the weather and the NOTAMs for this flight. My suggestion is to alter our scheduling so that we do not have chronic minimum rest (or close to it) overnights with very early shows. I can adapt to time changes and body clock shifts; but these 10-11 hour rest periods with very early show times do not allow me the time to do this. The other suggestion I have is for the FAA and the NOTAM system. They are notoriously complicated; and very difficult to understand. More than half of them are absolutely useless and it's just more garbage to try to sort through. I need important NOTAMs to be published and displayed."
+}
+
+
+---
+
+Expected JSON structure (populate fields with realistic and contextually appropriate values based on all the rules above for a single aircraft incident):
+{
+    "Flight Conditions": "",
+    "Weather Elements / Visibility": "",
+    "Light": "",
+    "Aircraft Operator": "",
+    "Flight Plan": "",
+    "Mission": "",
+    "Flight Phase": "",
+    "Route In Use": "",
+    "Airspace": "",
+    "Problem": "",
+    "Cabin Activity": "",
+    "Anomaly": "",
+    "Result": "",
+    "Contributing Factors / Situations": "",
+    "Primary Problem": "",
+    "Human Factors": "",
+    "Function": "",
+    "Qualification": "",
+    "Narrative": ""
+}

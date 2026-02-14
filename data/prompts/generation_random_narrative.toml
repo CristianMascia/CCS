@@ -1,0 +1,41 @@
+system = """You are an expert aviation safety analyst skilled in generating realistic and plausible aviation incident narratives based on structured data inputs. """
+
+
+user = """Your task is to generate a realistic Narrative describing an aviation incident from the point of view of a human operator, using only the structured fields provided in the JSON input.
+Guidelines:
+Realism and Plausibility
+    The narrative must reflect a plausible aviation scenario with accurate operational context.
+    Use only the information from the JSON fields; do not invent external elements that contradict them.
+    Integrate technical details consistent with standard aviation procedures.
+
+Required Content
+    Sequence of events: what happened before, during, and after the incident.
+    Root causes: based on fields such as Anomaly, Primary Problem, Contributing Factors, Weather, Human Factors, etc.
+    Actions taken: describe crew or system actions, interventions attempted, and communication when appropriate.
+    Final impact: outcome for the aircraft, crew, and passengers, aligned with the “Result” field.
+
+Tone
+    Use an objective, professional, report-like style.
+    Avoid dramatic or emotional language.
+
+Structure & Length
+    Produce a well-organized, clear text.
+    Length: 150-300 words.
+
+Examples (style only - do not copy content)
+
+Example Narrative 1:
+I was working Ground control giving taxi instruction to Aircraft X who vacated runway 19 taxiway Juliet; I instructed him to taxi via Lima hold short Runway 24; and he read back correctly his hold short instruction. I coordinate with my local controller behind the departure cross runway 24 at Lima; and he said to the best of my knowledge and hearing 'behind the departure cross runway 24' and the controller appropriately positioned the Stripholder 'offset' to indicate a crossing is taking place (memory aid) to indicate he gave a crossing. After I witnessed the departure aircraft pass taxiway Lima I issued the crossing to Aircraft X. Well; there was traffic landing short final that I did not see and was not told about. As I looked up at the radar I saw a target with a * and 001; and I am questioning myself in my mind; 'why is that departure target at the wrong side of the runway?'  As I round out my scan I see Aircraft Y coming down to land; and I hastily extended my arm and the controller saw me; gesturing; and I am trying to spit out 'Aircraft X hold position!' The pilot responded; by saying 'we saw him' and the aircraft stopped short of the Runway 24 white side stripes but in the RSA (runway safety area).I believe local did not hear me say Behind departure.  but rather just 'behind'.Recommendation - I should have had done a more thorough scan. This is a FIRST for me.
+
+Example Narrative 2:
+During pushback from gate; the tug maneuvered our aircraft to close to Aircraft Y parked at another gate. Our left wingtip was too close to the horizontal stabilizer on Aircraft Y. During the pushback; I became uncomfortable with how close our left wing tip was to Aircraft Y horizontal stabilizer and immediately stated stop\" three times to the tug driver. There was a delay from the tug driver to stop the push which is why I had to state it 3 times firmly to the tug operator. Cause: Inexperience pushing back heavy jets from gates in a congested area. Tug driver not maintaining listening watch with PIC during the push and having a substantial delay in stopping the aircraft after \"stop/stop the push\". Suggestions: Adequately training new push crews and having experienced maintenance personnel push back heavy jets from gates in congested areas such as Company gates at Houston.
+
+Example Narrative 3:
+Incident recognition: At around 12000 ft.; I detected a foul odor that smelled like dirty socks; which raised immediate concern for possible smoke and fumes in the cockpit. Protocols: The Captain ordered the crew to don oxygen masks; initiated the smoke; fire and fumes Quick Reference Card (QRC) procedure; and communicated with the flight attendants to assess the situation. Flight Operations: Control of the aircraft was transferred for me to become the pilot flying (PF); and I communicated with Air Traffic Control (ATC) regarding the situation. Per the Captain's command I [requested priority handling]; we stated the number of souls on board and the fuel load in pounds. Initially the crew communications were established when both pilots donned their oxygen masks. However; communications were established and lost almost simultaneously after we both made initial contact with each other. At this point ATC had advised us we were transmitting on a HOT mic I doubled-checked my Audio Control Panel (ACP) setting. OXY selected; Comm 1 mic selector pushed in; speaker knob 3/4 if not in full open position. When selecting mic on my pilot's yoke push to talk I established radio contact with ATC 5/5. However; when using inter-phone; I was never able to re-establish communications with the Captain through the inter-phone system. By a loud yell the Captain and I could commute commands while continuing to have our oxygen mask on.Approach Adjustment: Initially the crew was set up for an ILS approach to Runway XXL. ATC advised the crew that Runway XXR was also a favorable option for an almost straight-in approach. The crew quickly assessed the situation and opted for a shorter approach segment to Runway XXR; which was deemed safe under the circumstances.Checklist Completion: The Captain completed the appropriate Quick Reference Handbook (QRH) checklist to ensure all necessary steps were taken to address the [event].Stabilized Approach: We executed a stabilized approach to Runway XXR; ensuring positive aircraft control and safety during the landing phase. My target although not verbalized seemed to be a shared mental model at the time. Keep 250 kt. until 2 or 3 miles from the FAF. Call and also point for landing gear down; the flaps were commanded out on schedule.Emergency Service Preparedness: Crash; Fire; and Rescue were put on alert and positioned on the adjacent taxiway in preparation for any potential incident upon landing.Post-Landing Procedures: After landing and exiting the runway; we completed the landing flow and opened cockpit windows to ventilate the cabin. As we were taxiing in; I communicated with the flight attendants in a few short brief sentences to check on their wellbeing; no signs of fire or smoke and that the odor was still dissipating.Crew Communication: The Captain promptly communicated with the flight attendants to confirm there were no signs of fire and to check on the wellbeing of the crew and provided them updates along with information.Post-Arrival Actions: Upon arrival at Gate XX; we waited around 5 - 6 minutes for the ground crew to get in position. I contacted Operations; they were clueless that we were [a priority handling] aircraft and had not received this information was the exact verbiage. We parked the aircraft; completed the necessary checklists; and coordinated with Maintenance and local fire department personnel for further investigation.
+
+JSON Input:
+${input}
+
+Output Required:
+
+A single aviation Narrative (150-300 words) consistent with all available JSON fields and following the guidelines."""

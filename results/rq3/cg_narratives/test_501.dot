@@ -1,0 +1,12 @@
+strict digraph "" {
+	"Light.Daylight" -> "Primary Problem.Aircraft";
+	"Light.Daylight" -> "Contributing Factors / Situations.Weather";
+	"Primary Problem.Aircraft" -> "Contributing Factors / Situations.Weather";
+	"Primary Problem.Aircraft" -> "Contributing Factors / Situations.Environment - Non Weather Related";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Contributing Factors / Situations.Weather";
+	"Aircraft Operator.Air Carrier" -> "Contributing Factors / Situations.Environment - Non Weather Related";
+	"Contributing Factors / Situations.Environment - Non Weather Related" -> "Contributing Factors / Situations.Weather";
+	"Flight Phase.Cruise" -> "Primary Problem.Aircraft";
+	"Flight Phase.Cruise" -> "Contributing Factors / Situations.Weather";
+}

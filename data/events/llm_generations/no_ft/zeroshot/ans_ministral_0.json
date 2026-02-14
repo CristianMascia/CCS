@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical",
+    "Result": "General.Evacuated",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Situational Awareness; Fatigue",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The flight crew initiated the approach under Instrument Meteorological Conditions (IMC) with icing and turbulence as weather elements. During the initial approach, the aircraft encountered severe turbulence, which caused the autopilot to disengage. The captain, a highly experienced Air Transport Pilot (ATP), had to manually take control but was disoriented due to fatigue. The aircraft overshot the landing threshold, and the captain initiated an emergency landing, evacuating the aircraft safely."
+}

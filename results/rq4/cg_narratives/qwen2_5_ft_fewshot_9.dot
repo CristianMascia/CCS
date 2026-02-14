@@ -1,0 +1,22 @@
+strict digraph "" {
+	"Weather Elements / Visibility.Thunderstorm" -> "Weather Elements / Visibility.Rain";
+	"Weather Elements / Visibility.Thunderstorm" -> "Result.Flight Crew.Took Evasive Action";
+	"Weather Elements / Visibility.Thunderstorm" -> "Primary Problem.Weather";
+	"Weather Elements / Visibility.Thunderstorm" -> "Contributing Factors / Situations.Human Factors";
+	"Weather Elements / Visibility.Rain" -> "Result.Flight Crew.Took Evasive Action";
+	"Weather Elements / Visibility.Rain" -> "Primary Problem.Weather";
+	"Weather Elements / Visibility.Rain" -> "Flight Phase.Final Approach";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Weather";
+	"Result.Flight Crew.Took Evasive Action" -> "Contributing Factors / Situations.Human Factors";
+	"Primary Problem.Weather" -> "Contributing Factors / Situations.Human Factors";
+	"Primary Problem.Weather" -> "Flight Phase.Final Approach";
+	"Primary Problem.Weather" -> "Aircraft Operator.Air Carrier";
+	"Primary Problem.Weather" -> "Mission.Passenger";
+	"Primary Problem.Weather" -> "Result.General.None Reported / Taken";
+	"Primary Problem.Weather" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Light.Daylight" -> "Result.Flight Crew.Took Evasive Action";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Result.General.None Reported / Taken";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Contributing Factors / Situations.Human Factors";
+}

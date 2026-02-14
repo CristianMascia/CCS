@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Climb; Cruise; Descent; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class D",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Deviation - Track/Heading.All Types",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Inflight Shutdown; Flight Crew.Rejected Takeoff",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Fatigue; Distraction; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "During a night cargo flight in marginal VMC conditions, the aircraft encountered heavy rain and thunderstorms. The captain noticed a malfunction in the autopilot system and decided to manually control the aircraft. Due to deteriorating visibility and turbulence, the first officer suggested diverting to an alternate airport. However, the captain, fatigued from long hours, was distracted by trying to maintain altitude and speed. This led to a series of minor deviations from the planned course and speed. Despite the crew's efforts to correct these issues, the aircraft experienced a significant deviation in heading, which the air traffic controller noted as unusual. The crew attempted to reject the takeoff but had to land at the original airport due to worsening weather conditions. Post-landing inspection revealed the malfunction in the autopilot system, which was later determined to be due to water ingress from the storm."
+}

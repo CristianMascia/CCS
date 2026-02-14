@@ -1,0 +1,16 @@
+strict digraph {
+"Anomaly.Aircraft Equipment.Less Severe";
+"Anomaly.Inflight Event/Encounter.Fuel Issue";
+"Function.Flight Attendant.Flight Attendant (On Duty)";
+"Aircraft Operator.Air Carrier";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Anomaly.Inflight Event/Encounter.Fuel Issue";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Inflight Event/Encounter.Fuel Issue" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Anomaly.Inflight Event/Encounter.Fuel Issue";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Aircraft Operator.Air Carrier";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Aircraft Operator.Air Carrier" -> "Anomaly.Inflight Event/Encounter.Fuel Issue";
+"Aircraft Operator.Air Carrier" -> "Anomaly.Aircraft Equipment.Less Severe";
+}

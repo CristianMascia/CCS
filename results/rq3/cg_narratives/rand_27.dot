@@ -1,0 +1,15 @@
+strict digraph {
+"Result.Aircraft.Equipment Problem Dissipated";
+"Anomaly.Deviation - Speed.All Types";
+"Function.Air Traffic Control.Approach";
+"Flight Plan.VFR";
+"Flight Conditions.Marginal";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Anomaly.Deviation - Speed.All Types";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Flight Plan.VFR";
+"Function.Air Traffic Control.Approach" -> "Anomaly.Deviation - Speed.All Types";
+"Function.Air Traffic Control.Approach" -> "Result.Aircraft.Equipment Problem Dissipated";
+"Function.Air Traffic Control.Approach" -> "Flight Plan.VFR";
+"Flight Plan.VFR" -> "Function.Air Traffic Control.Approach";
+"Flight Conditions.Marginal" -> "Result.Aircraft.Equipment Problem Dissipated";
+"Flight Conditions.Marginal" -> "Flight Plan.VFR";
+}

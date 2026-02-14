@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "",
+    "Cabin Activity": "",
+    "Anomaly": "Aircraft Equipment.Less Severe; Deviation - Speed.All Types",
+    "Result": "General.None Reported / Taken; Flight Crew.Regained Aircraft Control",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Situational Awareness; Time Pressure",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During the climb phase; the aircraft encountered moderate turbulence and heavy rain. The pilot adjusted the power settings to maintain stability; but the aircraft experienced a slight loss of speed due to the turbulence. At the cruise altitude of 7,000 feet; the pilot noticed that the airspeed indicator was showing a slight decrease in speed. The pilot confirmed that the power settings were correct and there were no equipment malfunctions. The pilot decided to continue the flight at the current altitude and speed; and monitored the airspeed closely. As the weather conditions improved; the aircraft regained its optimal speed and the pilot was able to maintain control over the aircraft throughout the remainder of the flight."
+}
+```
+
+This example describes a scenario where an aircraft operator is flying a cargo mission under VFR conditions. The flight encounters adverse weather conditions during the climb and cruise phases, leading to turbulence and a slight loss of airspeed. The pilot takes appropriate measures to maintain control and ensures the safety of the flight.

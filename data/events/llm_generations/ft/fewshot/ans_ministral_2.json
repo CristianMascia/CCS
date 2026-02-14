@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+    "Result": "Flight Crew.Diverted; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness",
+    "Function": "Flight Crew.First Officer; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During an IFR flight from ZZZ airport to YYY airport, the aircraft encountered unexpected turbulence during the initial approach phase. The flight crew was unable to maintain the appropriate speed profile, resulting in a crossing restriction not met. The aircraft radioed the ATC for assistance, and the air traffic controller issued a new clearance to divert to a nearby airport. The aircraft experienced a sudden loss of engine power, and a smoke/fire caution was displayed. The crew initiated emergency procedures, and the aircraft landed safely on the nearest available runway. After landing, the crew discovered a hydraulic leak that required maintenance action on the aircraft."
+}

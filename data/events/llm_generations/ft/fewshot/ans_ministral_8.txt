@@ -1,0 +1,21 @@
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Thunderstorm",
+  "Light": "Night",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Initial Climb",
+  "Route In Use": "Vectors",
+  "Airspace": "Class E",
+  "Problem": "Malfunctioning",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types; ATC Issue.All Types; Deviation - Speed.All Types; Deviation - Track/Heading.All Types",
+  "Result": "Flight Crew.Diverted; Air Traffic Control.Issued New Clearance",
+  "Contributing Factors / Situations": "Aircraft; Airspace Structure; Human Factors; Software and Automation",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Situational Awareness; Communication Breakdown",
+  "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "During the initial climb phase after takeoff, the aircraft encountered an unexpected loss of engine power. The autopilot disengaged, and the flight crew experienced difficulty in maintaining control of the aircraft. The loss of engine power was attributed to a malfunctioning engine control unit (ECU), which caused the engine to stall. The crew immediately initiated an emergency procedure to stabilize the aircraft and declared an emergency. The crew requested and received vectors from Air Traffic Control (ATC) to divert to an alternate airport. The ATC controller provided assistance by issuing a new clearance and guiding the aircraft to a safe landing. The aircraft landed on an alternate runway without any further incidents. The engine control unit (ECU) malfunction was identified as the primary problem contributing to the incident."
+}

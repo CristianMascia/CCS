@@ -1,0 +1,6 @@
+strict digraph {
+"Cabin Activity.Safety Related Duties";
+"Anomaly.Deviation - Track/Heading.All Types";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Deviation - Track/Heading.All Types";
+"Anomaly.Deviation - Track/Heading.All Types" -> "Cabin Activity.Safety Related Duties";
+}

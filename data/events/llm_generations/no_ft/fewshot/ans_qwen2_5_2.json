@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Less Severe; Deviation - Speed.All Types",
+    "Result": "General.None Reported / Taken; Flight Crew.Inflight Shutdown",
+    "Contributing Factors / Situations": "Human Factors; Equipment / Tooling",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During a VFR cargo flight from XXX to YYY, we encountered heavy rain and thunderstorms along the route. The captain was flying while the first officer was monitoring the instruments. Upon reaching the final approach phase, the aircraft started experiencing engine roughness and vibrations. The first officer noticed the engine RPM dropping and informed the captain. The captain initiated the emergency checklist, but the engine did not stabilize. The captain decided to perform a go-around, but the aircraft was already too low for a safe maneuver. We executed a forced landing on the runway, which resulted in minor damage to the aircraft. Both the captain and first officer remained calm and focused throughout the incident, ensuring the safety of the cargo and the crew. Post-incident analysis revealed that the engine had malfunctioned due to water ingestion, likely exacerbated by the pilot's distraction and time pressure."
+}

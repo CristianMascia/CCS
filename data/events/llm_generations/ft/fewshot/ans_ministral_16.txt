@@ -1,0 +1,23 @@
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Thunderstorm; Icing",
+  "Light": "Dusk",
+  "Aircraft Operator": "Air Taxi",
+  "Flight Plan": "VFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Final Approach; Landing",
+  "Route In Use": "Visual Approach",
+  "Airspace": "Class G",
+  "Problem": "Deviation / Discrepancy - Procedural.Maintenance",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Clearance; Deviation - Altitude.Crossing Restriction Not Met",
+  "Result": "Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Landed in Emergency Condition; General.Maintenance Action",
+  "Contributing Factors / Situations": "Aircraft; Airspace Structure; Human Factors",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Situational Awareness; Communication Breakdown",
+  "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+  "Qualification": "Flight Crew.Commercial; Flight Crew.Instrument",
+  "Narrative": "During the final approach phase of a passenger flight in VMC conditions, the pilot noticed a sudden deviation from the intended route. Despite the thunderstorm and icing conditions, the pilot attempted to correct the deviation but encountered a maintenance issue with the aircraft's avionics system. The critical avionics system malfunction caused the pilot to deviate from the clearance issued by ATC. The pilot executed a go-around, landed in an emergency condition, and requested priority maintenance action. The ATC provided assistance, and the aircraft was damaged during the go-around. The maintenance issue was later attributed to a faulty component in the avionics system."
+}
+```

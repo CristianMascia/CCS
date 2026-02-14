@@ -1,0 +1,16 @@
+strict digraph {
+"Anomaly.Deviation / Discrepancy - Procedural.Maintenance";
+"Result.Air Traffic Control.Provided Assistance";
+"Anomaly.Ground Event/Encounter.Fuel Issue";
+"Function.Flight Crew.Instructor";
+"Anomaly.Deviation - Altitude.Overshoot";
+"Anomaly.Deviation / Discrepancy - Procedural.Maintenance" -> "Result.Air Traffic Control.Provided Assistance";
+"Result.Air Traffic Control.Provided Assistance" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Result.Air Traffic Control.Provided Assistance" -> "Anomaly.Ground Event/Encounter.Fuel Issue";
+"Anomaly.Ground Event/Encounter.Fuel Issue" -> "Result.Air Traffic Control.Provided Assistance";
+"Anomaly.Ground Event/Encounter.Fuel Issue" -> "Anomaly.Deviation / Discrepancy - Procedural.Maintenance";
+"Anomaly.Ground Event/Encounter.Fuel Issue" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Function.Flight Crew.Instructor" -> "Anomaly.Deviation / Discrepancy - Procedural.Maintenance";
+"Function.Flight Crew.Instructor" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Function.Flight Crew.Instructor" -> "Anomaly.Ground Event/Encounter.Fuel Issue";
+}

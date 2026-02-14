@@ -1,0 +1,5 @@
+S10 and S3 and S7 => A2; S3 and S9 => A3; S1 and S3 => A9; S12 and A2 and A3 and A9 => R0
+S11 and S14 and S4 => A0; S15 and S6 => A5; S10 and S19 and S8 => A8; S0 and S1 and S17 and A0 and A5 and A8 => R1
+S2 and S6 and S8 and S9 => A1; S3 and S9 => A3; S15 and S6 => A5; S10 and S19 and S8 => A8; S1 and S3 => A9; S17 and A1 and A3 and A5 and A8 and A9 => R2
+S2 and S6 and S8 and S9 => A1; S12 and S17 and S8 => A4; S15 and S6 => A5; S12 and S14 and S3 => A6; S0 and S14 and S15 => A7; S1 and S3 => A9; S11 and S4 and A1 and A4 and A5 and A6 and A7 and A9 => R3
+S11 and S14 and S4 => A0; S2 and S6 and S8 and S9 => A1; S12 and S17 and S8 => A4; S0 and S14 and S15 => A7; S10 and S19 and S8 => A8; S13 and S3 and S7 and A0 and A1 and A4 and A7 and A8 => R4

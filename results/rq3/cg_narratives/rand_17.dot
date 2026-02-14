@@ -1,0 +1,30 @@
+strict digraph {
+"Result.General.Maintenance Action";
+"Anomaly.Inflight Event/Encounter.Unstabilized Approach";
+"Anomaly.Aircraft Equipment.Less Severe";
+"Light.Daylight";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Function.Ground Personnel.Ramp";
+"Aircraft Operator.FBO";
+"Result.General.Maintenance Action" -> "Anomaly.Inflight Event/Encounter.Unstabilized Approach";
+"Result.General.Maintenance Action" -> "Light.Daylight";
+"Result.General.Maintenance Action" -> "Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Result.General.Maintenance Action" -> "Aircraft Operator.FBO";
+"Anomaly.Inflight Event/Encounter.Unstabilized Approach" -> "Light.Daylight";
+"Anomaly.Inflight Event/Encounter.Unstabilized Approach" -> "Function.Ground Personnel.Ramp";
+"Anomaly.Inflight Event/Encounter.Unstabilized Approach" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Result.General.Maintenance Action";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Function.Ground Personnel.Ramp";
+"Light.Daylight" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Result.General.Maintenance Action";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Anomaly.Inflight Event/Encounter.Unstabilized Approach";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Light.Daylight";
+"Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation" -> "Function.Ground Personnel.Ramp";
+"Function.Ground Personnel.Ramp" -> "Result.General.Maintenance Action";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+"Aircraft Operator.FBO" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Aircraft Operator.FBO" -> "Light.Daylight";
+"Aircraft Operator.FBO" -> "Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation";
+}

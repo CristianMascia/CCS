@@ -1,0 +1,11 @@
+strict digraph {
+"Anomaly.Ground Incursion.Runway";
+"Contributing Factors / Situations.Aircraft";
+"Cabin Activity.Safety Related Duties";
+"Flight Phase.Taxi";
+"Anomaly.Ground Incursion.Runway" -> "Contributing Factors / Situations.Aircraft";
+"Anomaly.Ground Incursion.Runway" -> "Cabin Activity.Safety Related Duties";
+"Contributing Factors / Situations.Aircraft" -> "Cabin Activity.Safety Related Duties";
+"Cabin Activity.Safety Related Duties" -> "Contributing Factors / Situations.Aircraft";
+"Flight Phase.Taxi" -> "Cabin Activity.Safety Related Duties";
+}

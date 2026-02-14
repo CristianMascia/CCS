@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Turbulence; Windshear",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Deviation - Altitude.Overshoot; Deviation - Speed.All Types",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Aircraft; Airspace Structure; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue; Communication Breakdown",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "On a clear night, the aircraft encountered strong turbulence and windshear during the final approach. The captain, feeling fatigued and experiencing communication breakdown, failed to properly adjust the aircraft's altitude. The aircraft overshot the runway, leading to a hard landing and subsequent damage to the aircraft. The crew managed to execute a go-around but landed in an emergency condition, resulting in the flight being cancelled."
+}

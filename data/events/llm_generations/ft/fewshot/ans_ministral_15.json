@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Descent; Landing",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "",
+    "Anomaly": "Deviation - Speed.All Types; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Situational Awareness; Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Instrument",
+    "Narrative": "Approaching runway YYY at night in marginal visibility conditions, the captain and first officer were attempting to land on a visual approach. The aircraft's speed was not adequately reduced for the final approach, resulting in a high-speed approach. The captain realized the error and attempted to execute a go-around. However, the aircraft was too close to the ground for a successful go-around maneuver. The captain managed to issue a new clearance to the air traffic controller for a missed approach. The aircraft safely climbed back to a safe altitude and arrived at the alternative airport for landing."
+}

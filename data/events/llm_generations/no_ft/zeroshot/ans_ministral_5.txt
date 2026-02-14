@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing;Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch;Initial Climb;Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class A",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical;Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+    "Result": "Flight Crew.Landed in Emergency Condition;General.Evacuated",
+    "Contributing Factors / Situations": "Aircraft;ATC Equipment / Nav Facility / Buildings;Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue;Communication Breakdown",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The aircraft departed during nighttime under instrument meteorological conditions (IMC), with icing and turbulence reported. During the initial climb, the captain noticed a sudden increase in cabin temperature and smoke entering the cockpit. The captain and first officer attempted to troubleshoot the issue but found that the aircraft's fire detection system had malfunctioned. The captain initiated an emergency landing procedure and successfully landed the aircraft at the nearest airport. The cabin crew reported that they had been addressing a minor fire in the cabin, which had been missed by the pilots. The aircraft sustained minor damage, and all passengers were evacuated safely."
+}
+```

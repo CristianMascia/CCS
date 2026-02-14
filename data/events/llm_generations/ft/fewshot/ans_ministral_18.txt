@@ -1,0 +1,23 @@
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Icing; Rain; Thunderstorm",
+  "Light": "Night",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Taxi; Final Approach",
+  "Route In Use": "Visual Approach",
+  "Airspace": "Class E",
+  "Problem": "Failed",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Result": "General.Flight Cancelled / Delayed; General.Maintenance Action; Flight Crew.Inflight Shutdown; Flight Crew.Landed in Emergency Condition; Air Traffic Control.Provided Assistance",
+  "Contributing Factors / Situations": "Aircraft; Airspace Structure; Weather",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Communication Breakdown; Situational Awareness",
+  "Function": "Flight Crew.Captain",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Narrative": "During taxi, the crew noticed an unusual vibration in the aircraft. The captain decided to execute a go-around due to the concern over potential equipment failure. The crew reported a loud sound and a vibration in the aircraft, indicating a malfunction. The crew attempted to follow the procedures but decided to land immediately due to the increasing severity of the situation. The crew reported the incident to air traffic control, who provided assistance. The aircraft landed safely but was overweight by approximately 10% due to the need to dump fuel. Upon landing, the crew reported that the malfunction seemed to be related to the aircraft's engine, and maintenance control was requested to investigate further. The incident resulted in no injuries to the passengers or crew."
+}
+```

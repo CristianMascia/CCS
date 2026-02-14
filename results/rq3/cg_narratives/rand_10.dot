@@ -1,0 +1,13 @@
+strict digraph {
+"Function.Ground Personnel.Ramp";
+"Anomaly.Aircraft Equipment.Less Severe";
+"Anomaly.Deviation - Speed.All Types";
+"Light.Daylight";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Deviation - Speed.All Types";
+"Function.Ground Personnel.Ramp" -> "Light.Daylight";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Function.Ground Personnel.Ramp";
+"Anomaly.Deviation - Speed.All Types" -> "Function.Ground Personnel.Ramp";
+"Anomaly.Deviation - Speed.All Types" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Light.Daylight" -> "Anomaly.Deviation - Speed.All Types";
+}

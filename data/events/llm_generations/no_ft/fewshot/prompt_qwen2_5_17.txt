@@ -1,0 +1,162 @@
+Generate structured output in JSON format to generate an aircraft accident report based on the dataset columns described.
+
+Flight Conditions: weather and environmental conditions at the time of the accident or reported event.
+Possible Values: ["VMC", "IMC", "Mixed", "Marginal"]
+
+Weather Elements / Visibility: One or more weather phenomena separated by an ";".
+Possible Values: ["Icing", "Rain", "Thunderstorm", "Turbulence", "Windshear"]
+
+Light: Lighting conditions.
+Possible Values: ["Daylight", "Dusk", "Night"]
+
+Aircraft Operator: Responsible entity for the aircraft.
+Possible Values: ["Air Carrier", "Air Taxi", "Commercial Operator (UAS)", "Corporate", "Fractional", "FBO", "Personal", "Recreational / Hobbyist (UAS)"]
+
+Flight Plan: Operational plan detailing route, altitude, and navigation mode.
+Possible Values: ["VFR", "IFR"]
+
+Mission: The purpose or type of flight operation.
+Possible Values: ["Cargo / Freight / Delivery", "Passenger", "Photo Shoot / Video", "Ferry / Re-Positioning", "Personal", "Training"]
+
+Flight Phase: One or more operational phases of the flight in chronological order, separated by a ";".
+Possible Values: ["Taxi", "Parked", "Takeoff / Launch", "Initial Climb", "Climb", "Cruise", "Descent", "Initial Approach", "Final Approach", "Landing"]
+
+Route In Use: The type of route being flown.
+Possible Values: ["Direct", "Vectors", "Visual Approach"]
+
+Airspace: Type of airspace.
+Possible Values: ["Class A", "Class B", "Class C", "Class D", "Class E", "Class G"]
+
+Problem: The nature of the problem or abnormal condition.
+Possible Values: ["Failed", "Improperly Operated", "Malfunctioning"]
+
+Cabin Activity: Activity occurring in the cabin at the time of the event.
+Possible Values: ["Safety Related Duties"]
+
+Anomaly: The anomaly or deviation from normal operations. Choose one or more values, separated by a ";".
+Possible Values: ["Aircraft Equipment.Critical", "Aircraft Equipment.Less Severe", "Airspace Violation.All Types", "ATC Issue.All Types", "Flight Deck/Cabin/Aircraft Event.Illness / Injury", "Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor", "Deviation - Altitude.Crossing Restriction Not Met", "Deviation - Altitude.Overshoot", "Deviation - Speed.All Types", "Deviation - Track/Heading.All Types", "Deviation / Discrepancy - Procedural.Clearance", "Deviation / Discrepancy - Procedural.FAR", "Deviation / Discrepancy - Procedural.Hazardous Material Violation", "Deviation / Discrepancy - Procedural.Maintenance", "Deviation / Discrepancy - Procedural.MEL / CDL", "Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS)", "Ground Excursion.Runway", "Ground Excursion.Taxiway", "Ground Incursion.Runway", "Ground Incursion.Taxiway", "Ground Event/Encounter.Aircraft", "Ground Event/Encounter.Fuel Issue", "Ground Event/Encounter.Ground Equipment Issue", "Ground Event/Encounter.Ground Strike - Aircraft", "Ground Event/Encounter.Object", "Ground Event/Encounter.Weather / Turbulence", "Inflight Event/Encounter.Aircraft", "Inflight Event/Encounter.Fuel Issue", "Inflight Event/Encounter.Object", "Inflight Event/Encounter.Unstabilized Approach", "Inflight Event/Encounter.Weather / Turbulence"]
+
+Result: Describes the outcomes or actions resulting from the event. Choose one or more values, separated by a ";".
+Possible Values: ["General.Evacuated", "General.Flight Cancelled / Delayed", "General.Maintenance Action", "General.None Reported / Taken", "Flight Crew.Became Reoriented", "Flight Crew.Diverted", "Flight Crew.Executed Go Around / Missed Approach", "Flight Crew.Inflight Shutdown", "Flight Crew.Landed in Emergency Condition", "Flight Crew.Overcame Equipment Problem", "Flight Crew.Regained Aircraft Control", "Flight Crew.Rejected Takeoff", "Flight Crew.Took Evasive Action", "Air Traffic Control.Issued New Clearance", "Air Traffic Control.Provided Assistance", "Aircraft.Aircraft Damaged", "Aircraft.Equipment Problem Dissipated"]
+
+Contributing Factors / Situations: Factors or situations that contributed to the incident, separated by ";" if more than one.
+Possible Values: ["Aircraft", "Airport", "Airspace Structure", "Company Policy", "Equipment / Tooling", "Environment - Non Weather Related", "Human Factors", "Software and Automation", "Weather"]
+
+Primary Problem: The main problem or predominant factor that caused the incident.
+Possible Values: ["Aircraft", "Airport", "ATC Equipment / Nav Facility / Buildings", "Human Factors", "Procedure", "Software and Automation", "Weather", "Ambiguous"]
+
+Human Factors: Specific human factors involved. Choose one or more, separated by a ";".
+Possible Values: ["Communication Breakdown", "Confusion", "Distraction", "Fatigue", "Human-Machine Interface", "Physiological - Other", "Situational Awareness", "Time Pressure", "Troubleshooting", "Workload"]
+
+Function: Role/function of the person involved or reporting.
+Possible Values: ["Flight Crew.Captain", "Flight Crew.First Officer", "Flight Crew.Instructor", "Flight Crew.Pilot Flying", "Flight Crew.Pilot Not Flying", "Flight Crew.Person Manipulating Controls (UAS)", "Flight Crew.Single Pilot", "Air Traffic Control.Approach", "Air Traffic Control.Enroute", "Air Traffic Control.Instructor", "Maintenance.Instructor", "Maintenance.Technician", "Flight Attendant.Flight Attendant (On Duty)", "Ground Personnel.Ramp"]
+
+Qualification: Qualification of the person involved or reporting.
+Possible Values: ["Flight Crew.Student", "Flight Crew.Private", "Flight Crew.Commercial", "Flight Crew.Air Transport Pilot (ATP)", "Flight Crew.Remote Pilot (UAS)", "Flight Crew.Flight Instructor", "Flight Crew.Multiengine", "Flight Crew.Instrument", "Air Traffic Control.Fully Certified", "Maintenance.Airframe", "Maintenance.Powerplant", "Flight Attendant.Current"]
+
+Narrative: A description of a plane crash from the point of view of a human operator.
+Guidelines:
+    Realism and plausibility:
+        Description should be based on plausible scenarios with precise technical details.
+        Required details:
+            Sequence of events: what happened before, during, and after.
+        Root causes (e.g., human error, weather, mechanical failure). Actions taken by crew and systems. Final impact: state of aircraft, effect on passengers/crew. Tone: Objective and professional, like a technical report. Structure and length: 150-300 words, well organized and clear.
+
+---
+
+Consider the following examples:
+
+Example 1 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "",
+  "Problem": "Malfunctioning",
+  "Primary Problem": "Aircraft",
+  "Mission": "Personal",
+  "Flight Plan": "VFR",
+  "Airspace": "Class E",
+  "Contributing Factors / Situations": "Aircraft",
+  "Light": "",
+  "Flight Phase": "Cruise",
+  "Anomaly": "Aircraft Equipment.Critical; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Human Factors": "",
+  "Flight Conditions": "",
+  "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+  "Result": "Flight Crew.Diverted; Flight Crew.Landed in Emergency Condition; Air Traffic Control.Issued New Clearance; Air Traffic Control.Provided Assistance",
+  "Qualification": "Flight Crew.Private",
+  "Cabin Activity": "",
+  "Aircraft Operator": "Personal",
+  "Narrative": "After finishing all necessary preflight and run up checklist on the ground with no abnormalities; I took off from ZZZ. My leaning procedure for the climb and cruise checklist was at 3000ft I leaned to the green arc; and for every 500 ft I turned the mixture one notch to the left (1/6 rotation). When I reached my final cruise altitude of 4;500; I had only turned the knob 1/2 a rotation from my initial lean at 3000ft. I heard the engine drop in power; though I had not adjusted the power. I glanced at my tachometer and noted that my RPM had dropped from 2400 to below 2000 rpm; and stayed there longer than 5 seconds. No engine vibration was noted; and I verified that the mags were on both and fuel shutoff was in. I tried to apply full mixture to see if I had leaned the engine too much and activated the auxilary fuel pump. After not being able to get my power back I informed ZZZ Approach that I wanted to divert into ZZZ1 since it was in my glide distance at the time. I safely landed and was able to taxi to the ramp. ZZZ and ZZZ1 ATC handled the situation promptly and effectively."
+}
+
+Example 2 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "",
+  "Problem": "",
+  "Primary Problem": "Human Factors",
+  "Mission": "Photo Shoot / Video",
+  "Flight Plan": "",
+  "Airspace": "Class D",
+  "Contributing Factors / Situations": "Human Factors",
+  "Light": "Daylight",
+  "Flight Phase": "",
+  "Anomaly": "Airspace Violation.All Types; ATC Issue.All Types; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.FAR; Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS)",
+  "Human Factors": "Situational Awareness",
+  "Flight Conditions": "VMC",
+  "Function": "Flight Crew.Person Manipulating Controls (UAS)",
+  "Result": "",
+  "Qualification": "Flight Crew.Student; Flight Crew.Remote Pilot (UAS)",
+  "Cabin Activity": "",
+  "Aircraft Operator": "Commercial Operator (UAS)",
+  "Narrative": "I was at the park in City X. I was intending to use my drone to film a youth football game from about 50 feet AGL. I arrived and preflighted my drone; then the game started so I took off and began filming at 50 feet AGL. About 5 minutes into filming; I realized that I had forgotten to get LAANC authorization. The zone I was in was ZZZ class D airspace with automatic LAANC authorization up to 400 feet. I quickly opened my AutoPylot app and got authorization for my location; time; and altitude; then continued my mission with no problems. In the future; I will prevent this incident from happening again by ALWAYS checking the AutoPylot app before I fly to confirm which airspace I am in; and always getting LAANC approval before I fly if it is needed. I will also add this airspace check and LAANC approval to my preflight checklist every time I fly. I believe the factors contributing to this were human error; as I was rushed to get my drone up in time to film the game and forgot about LAANC initially. Luckily I caught my mistake; but in the future I will be much more careful not to make this mistake again."
+}
+
+Example 3 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "Vectors",
+  "Problem": "",
+  "Primary Problem": "Human Factors",
+  "Mission": "",
+  "Flight Plan": "IFR",
+  "Airspace": "Class E",
+  "Contributing Factors / Situations": "Airspace Structure; Human Factors; Weather",
+  "Light": "",
+  "Flight Phase": "Descent",
+  "Anomaly": "Airspace Violation.All Types; ATC Issue.All Types; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance",
+  "Human Factors": "Situational Awareness; Time Pressure; Workload",
+  "Flight Conditions": "VMC",
+  "Function": "Flight Crew.Instructor; Air Traffic Control.Enroute; Air Traffic Control.Instructor; Maintenance.Instructor",
+  "Result": "Flight Crew.Became Reoriented; Air Traffic Control.Issued New Clearance",
+  "Qualification": "Air Traffic Control.Fully Certified",
+  "Cabin Activity": "",
+  "Aircraft Operator": "",
+  "Narrative": "I was monitoring a Controller. Aircraft X was west of ZZZ1 and direct ZZZZZ expecting RNAV XXL at ZZZ. Controller assigned 2;300 ft. and heading 160 with precipitation in the area. Shortly after; Controller stated that Aircraft X was below the 2;900 ft. MVA surrounding ZZZ1. He assigned Aircraft X a climb to 2;900 ft. Controller seemed to believe that Aircraft X had deviated around weather after being assigned the 160 heading. I did not hear Controller approve such deviations; but it's possible he did so. Suggestion: The obvious solution is don't bust the MVA. However; I have noticed that some controllers immediately descend all aircraft to the lowest available altitude; usually 2;300 ft. Aircraft X had 40 or so miles to fly and would have been perfectly fine at 3;000 ft. or 4;000 ft. Perhaps encourage facility controllers to not be in such a rush to descend aircraft all the way. Explain to people that it's perfectly possible to conduct a stabilized approach without dumping to below 3;000 ft. 50 miles from the runway."
+}
+
+
+---
+
+Expected JSON structure (populate fields with realistic and contextually appropriate values based on all the rules above for a single aircraft incident):
+{
+    "Flight Conditions": "",
+    "Weather Elements / Visibility": "",
+    "Light": "",
+    "Aircraft Operator": "",
+    "Flight Plan": "",
+    "Mission": "",
+    "Flight Phase": "",
+    "Route In Use": "",
+    "Airspace": "",
+    "Problem": "",
+    "Cabin Activity": "",
+    "Anomaly": "",
+    "Result": "",
+    "Contributing Factors / Situations": "",
+    "Primary Problem": "",
+    "Human Factors": "",
+    "Function": "",
+    "Qualification": "",
+    "Narrative": ""
+}

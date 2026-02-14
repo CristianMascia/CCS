@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb",
+    "Route In Use": "Vectors",
+    "Airspace": "Class B; Class E",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Became Reoriented; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Procedure",
+    "Human Factors": "Distraction; Fatigue; Situational Awareness; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the climb phase, we encountered heavy rain and thunderstorms. The turbulence was severe, causing the aircraft to deviate from its planned heading and speed. The captain, who was flying, felt the aircraft equipment warning and realized that the engine was experiencing critical issues. Due to the deteriorating weather conditions and the need to address the engine problem, we requested an immediate descent and vectoring to the nearest airport. ATC provided assistance and issued a new clearance to land at the closest airport. The flight crew became reoriented and landed safely, but the flight was ultimately cancelled due to the weather and the need for maintenance checks upon arrival."
+}
+```
+
+This JSON structure represents a realistic scenario where an aircraft encounters severe weather conditions during climb, leading to improper operation and procedural deviations. The narrative describes the sequence of events, the anomalies encountered, and the actions taken by the flight crew and air traffic control to ensure safety.

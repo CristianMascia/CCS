@@ -1,0 +1,11 @@
+strict digraph {
+"Cabin Activity.Safety Related Duties";
+"Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Flight Plan.IFR";
+"Anomaly.Ground Excursion.Runway";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Cabin Activity.Safety Related Duties" -> "Anomaly.Ground Excursion.Runway";
+"Anomaly.Ground Event/Encounter.Weather / Turbulence" -> "Flight Plan.IFR";
+"Flight Plan.IFR" -> "Anomaly.Ground Excursion.Runway";
+"Flight Plan.IFR" -> "Cabin Activity.Safety Related Duties";
+}

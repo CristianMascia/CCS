@@ -1,0 +1,22 @@
+strict digraph {
+"Qualification.Flight Attendant.Current";
+"Anomaly.ATC Issue.All Types";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Human Factors.Physiological - Other";
+"Contributing Factors / Situations.Software and Automation";
+"Function.Air Traffic Control.Approach";
+"Qualification.Flight Attendant.Current" -> "Anomaly.ATC Issue.All Types";
+"Qualification.Flight Attendant.Current" -> "Contributing Factors / Situations.Software and Automation";
+"Qualification.Flight Attendant.Current" -> "Function.Air Traffic Control.Approach";
+"Anomaly.ATC Issue.All Types" -> "Human Factors.Physiological - Other";
+"Anomaly.ATC Issue.All Types" -> "Function.Air Traffic Control.Approach";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR" -> "Contributing Factors / Situations.Software and Automation";
+"Human Factors.Physiological - Other" -> "Contributing Factors / Situations.Software and Automation";
+"Human Factors.Physiological - Other" -> "Anomaly.ATC Issue.All Types";
+"Human Factors.Physiological - Other" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Contributing Factors / Situations.Software and Automation" -> "Qualification.Flight Attendant.Current";
+"Contributing Factors / Situations.Software and Automation" -> "Function.Air Traffic Control.Approach";
+"Function.Air Traffic Control.Approach" -> "Contributing Factors / Situations.Software and Automation";
+"Function.Air Traffic Control.Approach" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+}

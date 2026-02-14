@@ -1,0 +1,26 @@
+strict digraph "" {
+	"Light.Daylight" -> "Flight Phase.Takeoff / Launch";
+	"Light.Daylight" -> "Human Factors.Confusion";
+	"Flight Phase.Takeoff / Launch" -> "Human Factors.Confusion";
+	"Flight Phase.Takeoff / Launch" -> "Problem.Malfunctioning";
+	"Flight Phase.Takeoff / Launch" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Human Factors.Confusion" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Aircraft Operator.Personal" -> "Flight Phase.Takeoff / Launch";
+	"Aircraft Operator.Personal" -> "Human Factors.Confusion";
+	"Aircraft Operator.Personal" -> "Mission.Training";
+	"Aircraft Operator.Personal" -> "Route In Use.Visual Approach";
+	"Aircraft Operator.Personal" -> "Problem.Malfunctioning";
+	"Aircraft Operator.Personal" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Mission.Training" -> "Flight Phase.Takeoff / Launch";
+	"Mission.Training" -> "Human Factors.Confusion";
+	"Mission.Training" -> "Problem.Malfunctioning";
+	"Mission.Training" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Route In Use.Visual Approach" -> "Human Factors.Confusion";
+	"Route In Use.Visual Approach" -> "Problem.Malfunctioning";
+	"Problem.Malfunctioning" -> "Human Factors.Confusion";
+	"Problem.Malfunctioning" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Flight Plan.VFR" -> "Flight Phase.Takeoff / Launch";
+	"Flight Plan.VFR" -> "Human Factors.Confusion";
+	"Flight Plan.VFR" -> "Problem.Malfunctioning";
+	"Flight Plan.VFR" -> "Anomaly.Inflight Event/Encounter.Object";
+}

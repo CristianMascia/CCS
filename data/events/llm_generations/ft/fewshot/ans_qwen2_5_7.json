@@ -1,0 +1,19 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Taxi",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Anomaly": "Aircraft Equipment.Less Severe; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.None Reported / Taken; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Situational Awareness; Time Pressure",
+    "Function": "Flight Crew.First Officer; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Instrument",
+    "Narrative": "During the cruise phase of the flight; the weather conditions included heavy rain and thunderstorms. The aircraft was flying under Visual Flight Rules (VFR) and the flight plan was direct to the destination. As the aircraft approached the destination; the First Officer (Pilot Monitoring) noticed the aircraft crossing a restricted altitude zone. The pilot immediately executed a go-around maneuver to avoid violating the altitude restriction. The crew communicated effectively and safely executed the go-around to ensure the safety of the cargo and the aircraft."
+}

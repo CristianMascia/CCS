@@ -1,0 +1,7 @@
+strict digraph {
+"Function.Maintenance.Instructor";
+"Airspace.Class A";
+"Result.Aircraft.Equipment Problem Dissipated";
+"Function.Maintenance.Instructor" -> "Airspace.Class A";
+"Function.Maintenance.Instructor" -> "Result.Aircraft.Equipment Problem Dissipated";
+}

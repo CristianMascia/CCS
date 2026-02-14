@@ -1,0 +1,11 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Problem.Malfunctioning";
+	"Aircraft Operator.Air Carrier" -> "Contributing Factors / Situations.Equipment / Tooling";
+	"Problem.Malfunctioning" -> "Contributing Factors / Situations.Equipment / Tooling";
+	"Contributing Factors / Situations.Equipment / Tooling" -> "Result.General.None Reported / Taken";
+	"Mission.Passenger" -> "Problem.Malfunctioning";
+	"Mission.Passenger" -> "Contributing Factors / Situations.Equipment / Tooling";
+	"Mission.Passenger" -> "Flight Phase.Taxi";
+	"Flight Phase.Taxi" -> "Problem.Malfunctioning";
+	"Flight Phase.Taxi" -> "Contributing Factors / Situations.Equipment / Tooling";
+}

@@ -1,0 +1,11 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Took Evasive Action";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Human Factors";
+	"Mission.Passenger" -> "Result.Flight Crew.Took Evasive Action";
+	"Mission.Passenger" -> "Primary Problem.Human Factors";
+	"Result.Flight Crew.Took Evasive Action" -> "Primary Problem.Human Factors";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Took Evasive Action";
+	"Flight Phase.Final Approach" -> "Primary Problem.Human Factors";
+	"Result.Flight Crew.Executed Go Around / Missed Approach" -> "Primary Problem.Human Factors";
+}

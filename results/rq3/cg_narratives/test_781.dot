@@ -1,0 +1,10 @@
+strict digraph "" {
+	"Light.Night" -> "Flight Phase.Landing";
+	"Light.Night" -> "Contributing Factors / Situations.Airport";
+	"Light.Night" -> "Primary Problem.Airport";
+	"Flight Phase.Landing" -> "Contributing Factors / Situations.Airport";
+	"Flight Phase.Landing" -> "Primary Problem.Airport";
+	"Contributing Factors / Situations.Airport" -> "Primary Problem.Airport";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Landing";
+	"Aircraft Operator.Air Carrier" -> "Contributing Factors / Situations.Airport";
+}

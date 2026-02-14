@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Taxi",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Cruise; Descent",
+    "Route In Use": "Vectors",
+    "Airspace": "Class G",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "",
+    "Anomaly": "Aircraft Equipment.Less Severe; Deviation - Speed.All Types; Deviation - Track/Heading.All Types",
+    "Result": "General.None Reported / Taken; Flight Crew.Rejected Takeoff",
+    "Contributing Factors / Situations": "Human Factors; Procedure",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Distraction; Fatigue; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "The aircraft was conducting a VFR cargo flight from ZZZ to XXX. The captain was experienced with over 5000 hours of total flight time, including 1000 hours on type. The flight plan included a direct route from ZZZ to XXX via a series of VORs. During the cruise phase, the pilot encountered heavy rain and thunderstorms, reducing visibility. The captain decided to continue the flight despite the weather conditions. As the aircraft approached the destination, the captain noticed a significant deviation from the planned heading due to turbulence. Simultaneously, the autopilot began to oscillate, indicating a malfunction in the flight control system. The captain attempted to correct the heading and speed, but the autopilot's instability continued. Due to the increasing workload and distraction from troubleshooting the autopilot, the captain became fatigued and lost situational awareness. The captain decided to reject the takeoff and return to ZZZ for further maintenance checks. The flight was ultimately delayed, but no damage occurred to the aircraft or injury to the crew."
+}
+```
+
+This example follows the provided structure and includes realistic and contextually appropriate values based on the given rules.

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "Mixed",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Taxi; Takeoff / Launch",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "General.Flight Cancelled / Delayed; General.Maintenance Action; Flight Crew.Landed in Emergency Condition; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Situational Awareness",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Flight Instructor; Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "While on initial descent above the clouds on an IFR flight from ZZZ to ZZZ1; there was a low voltage indication and a battery discharge. After troubleshooting; it was evident that the alternator had failed and was unable to produce electrical power. I requested a return to ZZZ; and because of the IMC below and discharging battery; I determined that ATC priority was necessary and [requested priority handling]. I landed at ZZZ without incident."
+}

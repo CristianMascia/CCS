@@ -1,0 +1,23 @@
+```json
+{
+  "Flight Conditions": "VMC",
+  "Weather Elements / Visibility": "Turbulence; Windshear",
+  "Light": "Daylight",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Takeoff / Launch; Initial Climb; Climb",
+  "Route In Use": "Direct",
+  "Airspace": "Class B",
+  "Problem": "Improperly Operated",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft",
+  "Result": "General.Maintenance Action; Flight Crew.Diverted; Flight Crew.Overcame Equipment Problem",
+  "Contributing Factors / Situations": "Aircraft; Human Factors; Weather",
+  "Primary Problem": "Aircraft",
+  "Human Factors": "Communication Breakdown; Fatigue",
+  "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine",
+  "Narrative": "The aircraft departed from ZZZ airport during the initial climb phase at approximately 10,000 ft. The crew encountered unexpected turbulence and windshear, which caused the aircraft to deviate from the assigned heading and altitude. The crew attempted to communicate with ATC but due to communication breakdowns and fatigue from the demanding conditions, they struggled to receive clearances. The aircraft began to experience engine issues, indicated by high fuel consumption and reduced performance. The captain, as the pilot not flying, attempted to troubleshoot but the situation escalated. The crew decided to divert to the nearest airport, ZZZ, to ensure a safe landing. During the descent and landing phase, the crew successfully overcame the equipment problem by following the company's emergency procedures. ATC provided assistance in guiding the aircraft to a safe landing. After landing, maintenance personnel were dispatched to investigate the cause of the engine issues and fuel consumption. The apparent root cause was a malfunctioning fuel pump due to improper maintenance during the previous inspection."
+}
+```

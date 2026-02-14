@@ -1,0 +1,20 @@
+strict digraph {
+"Anomaly.Airspace Violation.All Types";
+"Light.Dusk";
+"Anomaly.Ground Excursion.Runway";
+"Anomaly.Deviation - Altitude.Overshoot";
+"Flight Conditions.VMC";
+"Function.Ground Personnel.Ramp";
+"Anomaly.Airspace Violation.All Types" -> "Light.Dusk";
+"Anomaly.Airspace Violation.All Types" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Anomaly.Airspace Violation.All Types" -> "Function.Ground Personnel.Ramp";
+"Light.Dusk" -> "Anomaly.Deviation - Altitude.Overshoot";
+"Light.Dusk" -> "Function.Ground Personnel.Ramp";
+"Anomaly.Ground Excursion.Runway" -> "Anomaly.Airspace Violation.All Types";
+"Anomaly.Ground Excursion.Runway" -> "Light.Dusk";
+"Anomaly.Ground Excursion.Runway" -> "Flight Conditions.VMC";
+"Anomaly.Deviation - Altitude.Overshoot" -> "Anomaly.Ground Excursion.Runway";
+"Anomaly.Deviation - Altitude.Overshoot" -> "Function.Ground Personnel.Ramp";
+"Flight Conditions.VMC" -> "Function.Ground Personnel.Ramp";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Ground Excursion.Runway";
+}

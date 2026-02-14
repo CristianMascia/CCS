@@ -1,0 +1,4 @@
+strict digraph "" {
+	"Mission.Personal" -> "Anomaly.Inflight Event/Encounter.Object";
+	"Anomaly.Inflight Event/Encounter.Object" -> "Result.General.None Reported / Taken";
+}

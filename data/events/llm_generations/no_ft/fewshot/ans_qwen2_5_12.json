@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Direct",
+    "Airspace": "Class D",
+    "Problem": "Malfunctioning",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Diverted; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Human Factors; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Distraction; Time Pressure",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the final approach to runway 30 at ZZZ airport, the aircraft encountered heavy rain and thunderstorms. The captain noticed the engine parameters fluctuating and decided to divert to ZZZ1 due to concerns about the aircraft's stability and speed. The crew communicated with ATC for assistance but faced delays in communication due to the weather conditions. The diversion was successful, and the aircraft landed safely without further incidents. The primary concern was the aircraft's critical equipment malfunction, which led to the decision to divert and cancel the flight."
+}

@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Improperly Operated",
+    "Anomaly": "Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "General.None Reported / Taken; Flight Crew.Rejected Takeoff",
+    "Contributing Factors / Situations": "Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Distraction; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Instrument",
+    "Narrative": "During initial climb and cruise phase of a VFR cargo flight, the captain was distracted by a package delivery issue in the cargo hold. This distraction led to overlooking the crossing restriction not met and exceeding speed limits. The captain realized the issues when the aircraft was already past the restricted area and over the speed limit. To avoid potential hazards, the captain decided to reject the takeoff and return to the airport. The incident highlighted the importance of maintaining situational awareness and avoiding distractions during critical phases of flight."
+}

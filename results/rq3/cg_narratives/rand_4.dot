@@ -1,0 +1,11 @@
+strict digraph {
+"Anomaly.Airspace Violation.All Types";
+"Qualification.Flight Attendant.Current";
+"Flight Phase.Descent";
+"Qualification.Maintenance.Airframe";
+"Anomaly.Airspace Violation.All Types" -> "Qualification.Flight Attendant.Current";
+"Anomaly.Airspace Violation.All Types" -> "Flight Phase.Descent";
+"Qualification.Flight Attendant.Current" -> "Qualification.Maintenance.Airframe";
+"Flight Phase.Descent" -> "Anomaly.Airspace Violation.All Types";
+"Qualification.Maintenance.Airframe" -> "Flight Phase.Descent";
+}

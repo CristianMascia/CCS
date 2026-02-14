@@ -1,0 +1,162 @@
+Generate structured output in JSON format to generate an aircraft accident report based on the dataset columns described.
+
+Flight Conditions: weather and environmental conditions at the time of the accident or reported event.
+Possible Values: ["VMC", "IMC", "Mixed", "Marginal"]
+
+Weather Elements / Visibility: One or more weather phenomena separated by an ";".
+Possible Values: ["Icing", "Rain", "Thunderstorm", "Turbulence", "Windshear"]
+
+Light: Lighting conditions.
+Possible Values: ["Daylight", "Dusk", "Night"]
+
+Aircraft Operator: Responsible entity for the aircraft.
+Possible Values: ["Air Carrier", "Air Taxi", "Commercial Operator (UAS)", "Corporate", "Fractional", "FBO", "Personal", "Recreational / Hobbyist (UAS)"]
+
+Flight Plan: Operational plan detailing route, altitude, and navigation mode.
+Possible Values: ["VFR", "IFR"]
+
+Mission: The purpose or type of flight operation.
+Possible Values: ["Cargo / Freight / Delivery", "Passenger", "Photo Shoot / Video", "Ferry / Re-Positioning", "Personal", "Training"]
+
+Flight Phase: One or more operational phases of the flight in chronological order, separated by a ";".
+Possible Values: ["Taxi", "Parked", "Takeoff / Launch", "Initial Climb", "Climb", "Cruise", "Descent", "Initial Approach", "Final Approach", "Landing"]
+
+Route In Use: The type of route being flown.
+Possible Values: ["Direct", "Vectors", "Visual Approach"]
+
+Airspace: Type of airspace.
+Possible Values: ["Class A", "Class B", "Class C", "Class D", "Class E", "Class G"]
+
+Problem: The nature of the problem or abnormal condition.
+Possible Values: ["Failed", "Improperly Operated", "Malfunctioning"]
+
+Cabin Activity: Activity occurring in the cabin at the time of the event.
+Possible Values: ["Safety Related Duties"]
+
+Anomaly: The anomaly or deviation from normal operations. Choose one or more values, separated by a ";".
+Possible Values: ["Aircraft Equipment.Critical", "Aircraft Equipment.Less Severe", "Airspace Violation.All Types", "ATC Issue.All Types", "Flight Deck/Cabin/Aircraft Event.Illness / Injury", "Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor", "Deviation - Altitude.Crossing Restriction Not Met", "Deviation - Altitude.Overshoot", "Deviation - Speed.All Types", "Deviation - Track/Heading.All Types", "Deviation / Discrepancy - Procedural.Clearance", "Deviation / Discrepancy - Procedural.FAR", "Deviation / Discrepancy - Procedural.Hazardous Material Violation", "Deviation / Discrepancy - Procedural.Maintenance", "Deviation / Discrepancy - Procedural.MEL / CDL", "Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS)", "Ground Excursion.Runway", "Ground Excursion.Taxiway", "Ground Incursion.Runway", "Ground Incursion.Taxiway", "Ground Event/Encounter.Aircraft", "Ground Event/Encounter.Fuel Issue", "Ground Event/Encounter.Ground Equipment Issue", "Ground Event/Encounter.Ground Strike - Aircraft", "Ground Event/Encounter.Object", "Ground Event/Encounter.Weather / Turbulence", "Inflight Event/Encounter.Aircraft", "Inflight Event/Encounter.Fuel Issue", "Inflight Event/Encounter.Object", "Inflight Event/Encounter.Unstabilized Approach", "Inflight Event/Encounter.Weather / Turbulence"]
+
+Result: Describes the outcomes or actions resulting from the event. Choose one or more values, separated by a ";".
+Possible Values: ["General.Evacuated", "General.Flight Cancelled / Delayed", "General.Maintenance Action", "General.None Reported / Taken", "Flight Crew.Became Reoriented", "Flight Crew.Diverted", "Flight Crew.Executed Go Around / Missed Approach", "Flight Crew.Inflight Shutdown", "Flight Crew.Landed in Emergency Condition", "Flight Crew.Overcame Equipment Problem", "Flight Crew.Regained Aircraft Control", "Flight Crew.Rejected Takeoff", "Flight Crew.Took Evasive Action", "Air Traffic Control.Issued New Clearance", "Air Traffic Control.Provided Assistance", "Aircraft.Aircraft Damaged", "Aircraft.Equipment Problem Dissipated"]
+
+Contributing Factors / Situations: Factors or situations that contributed to the incident, separated by ";" if more than one.
+Possible Values: ["Aircraft", "Airport", "Airspace Structure", "Company Policy", "Equipment / Tooling", "Environment - Non Weather Related", "Human Factors", "Software and Automation", "Weather"]
+
+Primary Problem: The main problem or predominant factor that caused the incident.
+Possible Values: ["Aircraft", "Airport", "ATC Equipment / Nav Facility / Buildings", "Human Factors", "Procedure", "Software and Automation", "Weather", "Ambiguous"]
+
+Human Factors: Specific human factors involved. Choose one or more, separated by a ";".
+Possible Values: ["Communication Breakdown", "Confusion", "Distraction", "Fatigue", "Human-Machine Interface", "Physiological - Other", "Situational Awareness", "Time Pressure", "Troubleshooting", "Workload"]
+
+Function: Role/function of the person involved or reporting.
+Possible Values: ["Flight Crew.Captain", "Flight Crew.First Officer", "Flight Crew.Instructor", "Flight Crew.Pilot Flying", "Flight Crew.Pilot Not Flying", "Flight Crew.Person Manipulating Controls (UAS)", "Flight Crew.Single Pilot", "Air Traffic Control.Approach", "Air Traffic Control.Enroute", "Air Traffic Control.Instructor", "Maintenance.Instructor", "Maintenance.Technician", "Flight Attendant.Flight Attendant (On Duty)", "Ground Personnel.Ramp"]
+
+Qualification: Qualification of the person involved or reporting.
+Possible Values: ["Flight Crew.Student", "Flight Crew.Private", "Flight Crew.Commercial", "Flight Crew.Air Transport Pilot (ATP)", "Flight Crew.Remote Pilot (UAS)", "Flight Crew.Flight Instructor", "Flight Crew.Multiengine", "Flight Crew.Instrument", "Air Traffic Control.Fully Certified", "Maintenance.Airframe", "Maintenance.Powerplant", "Flight Attendant.Current"]
+
+Narrative: A description of a plane crash from the point of view of a human operator.
+Guidelines:
+    Realism and plausibility:
+        Description should be based on plausible scenarios with precise technical details.
+        Required details:
+            Sequence of events: what happened before, during, and after.
+        Root causes (e.g., human error, weather, mechanical failure). Actions taken by crew and systems. Final impact: state of aircraft, effect on passengers/crew. Tone: Objective and professional, like a technical report. Structure and length: 150-300 words, well organized and clear.
+
+---
+
+Consider the following examples:
+
+Example 1 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "",
+  "Problem": "Malfunctioning",
+  "Primary Problem": "Aircraft",
+  "Mission": "Passenger",
+  "Flight Plan": "IFR",
+  "Airspace": "Class B",
+  "Contributing Factors / Situations": "Aircraft; Human Factors",
+  "Light": "Daylight",
+  "Flight Phase": "Initial Climb; Climb",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft; Ground Event/Encounter.Fuel Issue; Inflight Event/Encounter.Aircraft; Inflight Event/Encounter.Fuel Issue",
+  "Human Factors": "Communication Breakdown; Troubleshooting",
+  "Flight Conditions": "VMC",
+  "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+  "Result": "General.Flight Cancelled / Delayed; General.Maintenance Action; Flight Crew.Diverted; Air Traffic Control.Provided Assistance",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Cabin Activity": "",
+  "Aircraft Operator": "Air Carrier",
+  "Narrative": "After take off Runway XXL : During Climb at approximately 6;000 ft. we received the ECAM ELEC: DC ESS BUS SHED. As I was Pilot Monitoring; I asked FO (First Officer) to take the radios and continue our departure while I worked the QRC for immediate action or ECAM exceptions. We leveled at 8;000 ft. and discussed the ECAM and I proceeded to accomplish ECAM actions. We then asked ATC for vectors to work on a Maintenance issue. ATC complied and we proceeded with the [company procedure]. After the ECAM was complete I did the ECAM QRH follow up and ECAM Supplemental Manual. As there was no [solution] to the DC ESSENTIAL BUS FAULT; we then [requested priority handling] due ELEC. FO continued to fly and talk with ATC and I tried to contact Dispatch. I could not Find/Use the Crew phone app and later Dispatch provided VHF frequency for voice comm. As we were limited to NO ICING CONDITIONS; I requested Divert to ZZZ which would allow us to burn down fuel to allow normal landing/Not overweight.After we completed the ECAM procedure and follow up; we discussed our options to continue based on the electrical fault and restriction of: AVOID ICING CONDITIONS. I spent several minutes looking in the QRH for the Dispatch Frequencies and the AIRINC Sector Map with ZZZ1 Freq to contact Dispatch through Phone patch. We both discussed continuing to ZZZ2 or ZZZ and elected ZZZ as the more reasonable option for diversion. We wasted time trying to communicate to Dispatch and get Maintenance on line with a phone patch that failed. As I was trying to SOLVE and reset the DC ESS SHED BUS Fault it became apparent that there was no fix while airborne. Subsequent Diversion to ZZZ.The Event was NOT to be avoided and there was no FAULT before take off. Both myself and FO worked as we are trained to do. We employed the [company procedure]. We both communicated well and talked over our options. The issues we had were in establishing Voice communications with Dispatch and Maintenance Control in ZZZ2. In the end we were successful in contact through VHF to Dispatch. The phone patch to Maintenance failed; so I requested Diversion to ZZZ for Maintenance as we knew we could not avoid icing conditions at destination. I suggest adding the ZZZ AIRINC Map with the appropriate Sector Frequencies along with Dispatch VHF Frequencies to the QRH."
+}
+
+Example 2 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "Vectors",
+  "Problem": "Malfunctioning",
+  "Primary Problem": "Aircraft",
+  "Mission": "Personal",
+  "Flight Plan": "",
+  "Airspace": "Class E",
+  "Contributing Factors / Situations": "Aircraft",
+  "Light": "Daylight",
+  "Flight Phase": "Initial Climb; Climb",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.Maintenance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Human Factors": "",
+  "Flight Conditions": "VMC",
+  "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+  "Result": "General.Maintenance Action",
+  "Qualification": "Flight Crew.Commercial; Flight Crew.Flight Instructor; Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Cabin Activity": "",
+  "Aircraft Operator": "Personal",
+  "Narrative": "Minutes after departing ZZZ the RH engine failed.No abnormal indications or sounds preceded or accompanied the failure.  The loss of power was swift and silent.  I feathered the RH propeller; secured the engine and returned for a safe landing at ZZZ.  After landing; a strong fuel order was present under the RH cowl and fuel spray was observed on the upper cowl surface.  Activating the boost pump created a spray of fuel within the cowling on the top of the engine case.A mechanic removed the cowling and discovered the B-nut on the fuel input line to the fuel manifold (spider) was loose.  The pump was activated and the juncture with the loose B-nut was confirmed as the source of the leak.  The fitting exhibited no signs of damage.  The B-nut was tightened; fuel pump activated to pressurize the fuel system; and no leaks were observed at this location.  The aircraft had undergone an extensive annual inspection 13 flight hours prior to the engine failure.  During the annual; the TCM fuel injection setup procedure was performed and fuel flows and mixtures were adjusted by the mechanic based on the test results; as recorded in the engine logbook.  The TCM setup procedure prescribes the removal of the fuel line at the leak location to install a 'tee' fitting for the temporary installation of an inline pressure gauge for use during the procedure.  No additional maintenance was performed on the RH engine by any parties in the 13 flight hours between the annual inspection and RH engine failure.  The aircraft was stored in a security camera monitored hangar when not in use by the owner; and no other parties accessed the aircraft.The apparent root cause of the inflight fuel leak and engine failure was improper torquing of the B-nut at the juncture of the fuel line and the fuel manifold elbow following the performance of the TCM fuel injection system setup procedure."
+}
+
+Example 3 
+{
+  "Weather Elements / Visibility": "",
+  "Route In Use": "",
+  "Problem": "Malfunctioning",
+  "Primary Problem": "Ambiguous",
+  "Mission": "Passenger",
+  "Flight Plan": "IFR",
+  "Airspace": "Class A",
+  "Contributing Factors / Situations": "Aircraft; Environment - Non Weather Related; Software and Automation; Weather",
+  "Light": "",
+  "Flight Phase": "Cruise",
+  "Anomaly": "Aircraft Equipment.Less Severe; Airspace Violation.All Types; ATC Issue.All Types; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Deviation / Discrepancy - Procedural.Clearance; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Human Factors": "Human-Machine Interface; Troubleshooting",
+  "Flight Conditions": "",
+  "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+  "Result": "Flight Crew.Became Reoriented; Air Traffic Control.Provided Assistance",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+  "Cabin Activity": "",
+  "Aircraft Operator": "Air Carrier",
+  "Narrative": "At cruise with autopilot on; 35000 ft. approximately 100NM SE of DLN VOR; we observed the aircraft start a right turn; rolling into a nearly 30 degree bank away from the courseline. We immediately stopped the turn with Heading and returned to the course. We then received and ECAM NAV FM/GP POS DISAGREE. While troubleshooting I overheard another flight on frequency discussing the same issue with ATC. We navigated back to course; informed ATC who confirmed we were on the correct course; and the ECAM disappeared before we could run the procedure; with no further issues. I have read about this happening in overseas locations but had not heard of it domestically. Both the aircraft and ATC that we overheard seemed to be aware of the issue in the area; but we did not see anything about it in our paperwork/NOTAMs."
+}
+
+
+---
+
+Expected JSON structure (populate fields with realistic and contextually appropriate values based on all the rules above for a single aircraft incident):
+{
+    "Flight Conditions": "",
+    "Weather Elements / Visibility": "",
+    "Light": "",
+    "Aircraft Operator": "",
+    "Flight Plan": "",
+    "Mission": "",
+    "Flight Phase": "",
+    "Route In Use": "",
+    "Airspace": "",
+    "Problem": "",
+    "Cabin Activity": "",
+    "Anomaly": "",
+    "Result": "",
+    "Contributing Factors / Situations": "",
+    "Primary Problem": "",
+    "Human Factors": "",
+    "Function": "",
+    "Qualification": "",
+    "Narrative": ""
+}

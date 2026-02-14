@@ -1,0 +1,191 @@
+{
+    "Flight Conditions": [
+        "VMC",
+        "IMC",
+        "Mixed",
+        "Marginal"
+    ],
+    "Weather Elements / Visibility": [
+        "Icing",
+        "Rain",
+        "Thunderstorm",
+        "Turbulence",
+        "Windshear"
+    ],
+    "Light": [
+        "Daylight",
+        "Dusk",
+        "Night"
+    ],
+    "Aircraft Operator": [
+        "Air Carrier",
+        "Air Taxi",
+        "Commercial Operator (UAS)",
+        "Corporate",
+        "Fractional",
+        "FBO",
+        "Personal",
+        "Recreational / Hobbyist (UAS)"
+    ],
+    "Flight Plan": [
+        "VFR",
+        "IFR"
+    ],
+    "Mission": [
+        "Cargo / Freight / Delivery",
+        "Passenger",
+        "Photo Shoot / Video",
+        "Ferry / Re-Positioning",
+        "Personal",
+        "Training"
+    ],
+    "Flight Phase": [
+        "Taxi",
+        "Parked",
+        "Takeoff / Launch",
+        "Initial Climb",
+        "Climb",
+        "Cruise",
+        "Descent",
+        "Initial Approach",
+        "Final Approach",
+        "Landing"
+    ],
+    "Route In Use": [
+        "Direct",
+        "Vectors",
+        "Visual Approach"
+    ],
+    "Airspace": [
+        "Class A",
+        "Class B",
+        "Class C",
+        "Class D",
+        "Class E",
+        "Class G"
+    ],
+    "Problem": [
+        "Failed",
+        "Improperly Operated",
+        "Malfunctioning"
+    ],
+    "Cabin Activity": [
+        "Safety Related Duties"
+    ],
+    "Anomaly": [
+        "Aircraft Equipment.Critical",
+        "Aircraft Equipment.Less Severe",
+        "Airspace Violation.All Types",
+        "ATC Issue.All Types",
+        "Flight Deck/Cabin/Aircraft Event.Illness / Injury",
+        "Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+        "Deviation - Altitude.Crossing Restriction Not Met",
+        "Deviation - Altitude.Overshoot",
+        "Deviation - Speed.All Types",
+        "Deviation - Track/Heading.All Types",
+        "Deviation / Discrepancy - Procedural.Clearance",
+        "Deviation / Discrepancy - Procedural.FAR",
+        "Deviation / Discrepancy - Procedural.Hazardous Material Violation",
+        "Deviation / Discrepancy - Procedural.Maintenance",
+        "Deviation / Discrepancy - Procedural.MEL / CDL",
+        "Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS)",
+        "Ground Excursion.Runway",
+        "Ground Excursion.Taxiway",
+        "Ground Incursion.Runway",
+        "Ground Incursion.Taxiway",
+        "Ground Event/Encounter.Aircraft",
+        "Ground Event/Encounter.Fuel Issue",
+        "Ground Event/Encounter.Ground Equipment Issue",
+        "Ground Event/Encounter.Ground Strike - Aircraft",
+        "Ground Event/Encounter.Object",
+        "Ground Event/Encounter.Weather / Turbulence",
+        "Inflight Event/Encounter.Aircraft",
+        "Inflight Event/Encounter.Fuel Issue",
+        "Inflight Event/Encounter.Object",
+        "Inflight Event/Encounter.Unstabilized Approach",
+        "Inflight Event/Encounter.Weather / Turbulence"
+    ],
+    "Result": [
+        "General.Evacuated",
+        "General.Flight Cancelled / Delayed",
+        "General.Maintenance Action",
+        "General.None Reported / Taken",
+        "Flight Crew.Became Reoriented",
+        "Flight Crew.Diverted",
+        "Flight Crew.Executed Go Around / Missed Approach",
+        "Flight Crew.Inflight Shutdown",
+        "Flight Crew.Landed in Emergency Condition",
+        "Flight Crew.Overcame Equipment Problem",
+        "Flight Crew.Regained Aircraft Control",
+        "Flight Crew.Rejected Takeoff",
+        "Flight Crew.Took Evasive Action",
+        "Air Traffic Control.Issued New Clearance",
+        "Air Traffic Control.Provided Assistance",
+        "Aircraft.Aircraft Damaged",
+        "Aircraft.Equipment Problem Dissipated"
+    ],
+    "Contributing Factors / Situations": [
+        "Aircraft",
+        "Airport",
+        "Airspace Structure",
+        "Company Policy",
+        "Equipment / Tooling",
+        "Environment - Non Weather Related",
+        "Human Factors",
+        "Software and Automation",
+        "Weather"
+    ],
+    "Primary Problem": [
+        "Aircraft",
+        "Airport",
+        "ATC Equipment / Nav Facility / Buildings",
+        "Human Factors",
+        "Procedure",
+        "Software and Automation",
+        "Weather",
+        "Ambiguous"
+    ],
+    "Human Factors": [
+        "Communication Breakdown",
+        "Confusion",
+        "Distraction",
+        "Fatigue",
+        "Human-Machine Interface",
+        "Physiological - Other",
+        "Situational Awareness",
+        "Time Pressure",
+        "Troubleshooting",
+        "Workload"
+    ],
+    "Function": [
+        "Flight Crew.Captain",
+        "Flight Crew.First Officer",
+        "Flight Crew.Instructor",
+        "Flight Crew.Pilot Flying",
+        "Flight Crew.Pilot Not Flying",
+        "Flight Crew.Person Manipulating Controls (UAS)",
+        "Flight Crew.Single Pilot",
+        "Air Traffic Control.Approach",
+        "Air Traffic Control.Enroute",
+        "Air Traffic Control.Instructor",
+        "Maintenance.Instructor",
+        "Maintenance.Technician",
+        "Flight Attendant.Flight Attendant (On Duty)",
+        "Ground Personnel.Ramp"
+    ],
+    "Qualification": [
+        "Flight Crew.Student",
+        "Flight Crew.Private",
+        "Flight Crew.Commercial",
+        "Flight Crew.Air Transport Pilot (ATP)",
+        "Flight Crew.Remote Pilot (UAS)",
+        "Flight Crew.Flight Instructor",
+        "Flight Crew.Multiengine",
+        "Flight Crew.Instrument",
+        "Air Traffic Control.Fully Certified",
+        "Maintenance.Airframe",
+        "Maintenance.Powerplant",
+        "Flight Attendant.Current"
+    ],
+    "Narrative": ""
+}

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Icing",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Climb",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed; Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Inflight Event/Encounter.Aircraft",
+    "Result": "Flight Crew.Became Reoriented; Flight Crew.Diverted; Flight Crew.Regained Aircraft Control; Air Traffic Control.Issued New Clearance",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "At approximately 02:30 AM, the aircraft was preparing for takeoff from ZZZ. The weather conditions were poor, with icing reported. The crew was aware of the icing conditions but did not receive any notice from ground control about the weather. During the takeoff, the left engine began to malfunction, causing the aircraft to drift off the runway. The crew attempted to communicate with air traffic control but encountered communication difficulties due to fatigue and high workload. The aircraft veered off the runway, and the crew had to take evasive action to regain control. The aircraft was successfully diverted to ZZZ1, where it landed safely. The incident was caused by the malfunctions in the aircraft equipment, exacerbated by the poor weather conditions and communication breakdowns."
+}

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Turbulence; Windshear",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Landing",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Landed in Emergency Condition; Aircraft.Equipment Problem Dissipated",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Time Pressure; Workload",
+    "Function": "Flight Crew.First Officer; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Instrument",
+    "Narrative": "The flight crew was conducting a nighttime visual approach into an airport in Class E airspace. During the descent, the aircraft encountered significant turbulence and windshear. The First Officer who was pilot flying noticed a sudden drop in speed and felt the aircraft begin to lose control. He immediately initiated a go-around maneuver. However, due to the low energy state, the aircraft had difficulty regaining altitude. The smoke and fumes in the cockpit caused the crew to abort the landing and execute an emergency landing. The aircraft landed safely, but the equipment problem caused a delay in the flight schedule. The low energy state and smoke/fumes were the primary contributing factors to the incident."
+}

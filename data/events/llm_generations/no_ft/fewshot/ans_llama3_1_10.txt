@@ -1,0 +1,23 @@
+Here's a sample JSON structure for an aircraft incident report:
+
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+    "Result": "Flight Crew.Overcame Equipment Problem; Flight Crew.Diverted",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Troubleshooting",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Not Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "In cruise at FL350 the first indication I noticed of an abnormal was the aircraft rolling and yawing slightly left.  Then I noticed that Engine 1's N1 was rolling back significantly from what was commanded.  My first call was Engine Failure\"; but this was not actually the case.  The ECAM then displayed the message Eng1 Stall.  With a priority toward flying the aircraft first we requested a lower altitude and started to access the situation.  During this time the Engine recovered and the ECAM message cleared.  With the ECAM message gone and the engine functioning normally again we looked to the QRH for further guidance.  The main takeaway we found was that if the engine function returned to normal we could continue normal ops.  At this point our thinking was to just keep monitoring and continue to ZZZ.  We also turned on Engine Anti-Ice for extra bleed loading per the QRH guidance.During descent we experienced another re-occurrence of the number 1 engine's N1 rolling back.  This time no ECAM message was presented.  Now with the knowledge of the QRH procedure we planned to start that procedure.  Again; moments later the engine function returned to normal.  So again we

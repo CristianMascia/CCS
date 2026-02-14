@@ -1,0 +1,13 @@
+strict digraph {
+"Qualification.Flight Crew.Remote Pilot (UAS)";
+"Flight Phase.Final Approach";
+"Function.Maintenance.Instructor";
+"Aircraft Operator.Air Carrier";
+"Anomaly.Ground Excursion.Taxiway";
+"Qualification.Flight Crew.Remote Pilot (UAS)" -> "Flight Phase.Final Approach";
+"Qualification.Flight Crew.Remote Pilot (UAS)" -> "Function.Maintenance.Instructor";
+"Qualification.Flight Crew.Remote Pilot (UAS)" -> "Anomaly.Ground Excursion.Taxiway";
+"Flight Phase.Final Approach" -> "Function.Maintenance.Instructor";
+"Aircraft Operator.Air Carrier" -> "Flight Phase.Final Approach";
+"Anomaly.Ground Excursion.Taxiway" -> "Aircraft Operator.Air Carrier";
+}

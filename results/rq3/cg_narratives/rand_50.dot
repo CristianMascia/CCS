@@ -1,0 +1,16 @@
+strict digraph {
+"Result.Aircraft.Equipment Problem Dissipated";
+"Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Anomaly.Ground Excursion.Runway";
+"Function.Ground Personnel.Ramp";
+"Flight Phase.Climb";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Anomaly.Ground Excursion.Runway" -> "Result.Aircraft.Equipment Problem Dissipated";
+"Anomaly.Ground Excursion.Runway" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Anomaly.Ground Excursion.Runway" -> "Flight Phase.Climb";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Deviation - Altitude.Crossing Restriction Not Met";
+"Function.Ground Personnel.Ramp" -> "Result.Aircraft.Equipment Problem Dissipated";
+"Function.Ground Personnel.Ramp" -> "Anomaly.Ground Excursion.Runway";
+"Flight Phase.Climb" -> "Function.Ground Personnel.Ramp";
+"Flight Phase.Climb" -> "Anomaly.Ground Excursion.Runway";
+}

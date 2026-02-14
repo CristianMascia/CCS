@@ -1,0 +1,27 @@
+Here's an example of a structured output in JSON format for a single aircraft incident:
+
+```json
+{
+  "Flight Conditions": "VMC",
+  "Weather Elements / Visibility": "Icing; Rain",
+  "Light": "Daylight",
+  "Aircraft Operator": "Personal",
+  "Flight Plan": "VFR",
+  "Mission": "Training",
+  "Flight Phase": "Initial Climb; Cruise",
+  "Route In Use": "Direct",
+  "Airspace": "Class E",
+  "Problem": "Improperly Operated",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Deviation / Discrepancy - Procedural.FAR; Ground Event/Encounter.Aircraft; Inflight Event/Encounter.Aircraft",
+  "Result": "General.Evacuated; Aircraft.Aircraft Damaged",
+  "Contributing Factors / Situations": "Aircraft; Human Factors",
+  "Primary Problem": "Human Factors",
+  "Human Factors": "Communication Breakdown; Distraction; Human-Machine Interface; Situational Awareness",
+  "Function": "Flight Crew.Instructor; Flight Crew.Pilot Not Flying",
+  "Qualification": "Flight Crew.Commercial; Flight Crew.Flight Instructor",
+  "Narrative": "The aircraft experienced a critical malfunction during the initial climb phase, resulting in a deviation from the flight plan. The crew's improper operation of the aircraft led to a loss of situational awareness, contributing to the incident."
+}
+```
+
+This JSON structure populates fields with realistic and contextually appropriate values based on the rules provided. It includes the flight conditions, weather elements, and lighting conditions, as well as the aircraft operator, flight plan, mission, and flight phase. The narrative provides a detailed description of the incident, including the contributing factors and the crew's actions.

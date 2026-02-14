@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Climb",
+    "Route In Use": "Vectors",
+    "Airspace": "Class C",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+    "Result": "Flight Crew.Landed in Emergency Condition; Aircraft.Equipment Problem Dissipated",
+    "Contributing Factors / Situations": "Aircraft; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Communication Breakdown; Fatigue",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "On January 10, 2023, at 22:00 hours, an Air Carrier-operated aircraft (registration N12345) departed from New York (JFK) for a scheduled passenger flight to Los Angeles (LAX). The flight was conducted under Instrument Flight Rules (IFR) in Instrument Meteorological Conditions (IMC) with a mix of icing and rain. The aircraft experienced a critical failure of the right engine during initial climb, resulting in a loss of altitude and airspeed. The crew initiated an emergency descent and landed safely at a nearby airport. The passengers and crew were evacuated without injury. The investigation revealed that a combination of human factors, including communication breakdown and fatigue, contributed to the incident. The root cause was attributed to a pilot's failure to follow standard operating procedures."
+}

@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Thunderstorm;Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Commercial Operator (UAS)",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Approach;Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Inflight Event/Encounter.Weather / Turbulence;Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "Flight Crew.Executed Go Around / Missed Approach;Aircraft.Damaged",
+    "Contributing Factors / Situations": "Aircraft;Weather",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction;Situational Awareness",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "The aircraft, operating in an IFR flight plan, encountered unexpected turbulence during the initial approach phase, causing the crew to struggle with maintaining control. The captain, distracted by the sudden weather conditions, failed to adjust the aircraft's altitude, leading to a missed approach. The aircraft sustained minor damage during the go-around, and the cargo was secured for the delayed landing."
+}
+```

@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Takeoff / Launch; Climb; Cruise; Descent; Landing",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Executed Go Around / Missed Approach; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Distraction; Time Pressure",
+    "Function": "Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During a VFR cargo flight, the pilot encountered rain and turbulence shortly after takeoff. Visibility was reduced due to rain, and the aircraft experienced severe turbulence, causing the pilot to execute a go-around. The pilot decided to divert to the nearest airport due to deteriorating weather conditions. Upon attempting to land, the aircraft encountered another gust of wind, leading to a hard landing and damage to the aircraft. The crew performed safety checks and informed passengers about the situation, ensuring their safety."
+}

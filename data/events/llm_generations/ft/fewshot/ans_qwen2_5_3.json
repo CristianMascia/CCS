@@ -1,0 +1,20 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met; Deviation - Speed.All Types",
+    "Result": "General.Maintenance Action; Flight Crew.Executed Go Around / Missed Approach; Flight Crew.Inflight Shutdown",
+    "Contributing Factors / Situations": "Human Factors; Weather; Software and Automation",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Fatigue; Communication Breakdown; Human-Machine Interface",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the climb phase of our cargo flight from LAX to JFK, we encountered severe turbulence and intermittent icing conditions. The first officer reported fatigue due to a long flight schedule. As we approached the cruising altitude, the aircraft's altitude indication system malfunctioned, causing the autopilot to disconnect. The captain attempted to regain control, but the aircraft's speed indicator also failed, leading to an unexpected descent below the assigned altitude. We executed a go-around and landed safely at the nearest airport, where maintenance found a software glitch affecting the altitude and speed indicators."
+}

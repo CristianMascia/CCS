@@ -1,0 +1,10 @@
+strict digraph {
+"Problem.Malfunctioning";
+"Anomaly.Inflight Event/Encounter.Object";
+"Anomaly.Airspace Violation.All Types";
+"Anomaly.Ground Incursion.Taxiway";
+"Problem.Malfunctioning" -> "Anomaly.Inflight Event/Encounter.Object";
+"Anomaly.Airspace Violation.All Types" -> "Anomaly.Inflight Event/Encounter.Object";
+"Anomaly.Airspace Violation.All Types" -> "Problem.Malfunctioning";
+"Anomaly.Ground Incursion.Taxiway" -> "Anomaly.Airspace Violation.All Types";
+}

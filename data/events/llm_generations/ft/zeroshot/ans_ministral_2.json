@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Climb; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "Flight Crew.Overcame Equipment Problem; Aircraft.Aircraft Damaged",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Confusion; Situational Awareness",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The aircraft was operating under VFR conditions in Class E airspace during nighttime and encountered severe icing and turbulence during the initial climb phase. The captain experienced confusion and a lack of situational awareness, leading to the failure of the aircraft's de-icing system. The pilot attempted to regain aircraft control but was unable to stabilize the aircraft. The aircraft descended rapidly, resulting in a hard landing on the runway. The aircraft sustained significant damage, but the crew successfully overcame the equipment problem. The passengers were evacuated safely."
+}

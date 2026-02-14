@@ -1,0 +1,9 @@
+strict digraph {
+"Light.Dusk";
+"Anomaly.Ground Incursion.Taxiway";
+"Anomaly.ATC Issue.All Types";
+"Light.Dusk" -> "Anomaly.Ground Incursion.Taxiway";
+"Light.Dusk" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.Ground Incursion.Taxiway" -> "Anomaly.ATC Issue.All Types";
+"Anomaly.ATC Issue.All Types" -> "Anomaly.Ground Incursion.Taxiway";
+}

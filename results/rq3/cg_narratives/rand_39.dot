@@ -1,0 +1,18 @@
+strict digraph {
+"Anomaly.Deviation - Speed.All Types";
+"Anomaly.Aircraft Equipment.Less Severe";
+"Qualification.Air Traffic Control.Fully Certified";
+"Aircraft Operator.FBO";
+"Qualification.Flight Attendant.Current";
+"Anomaly.Deviation - Speed.All Types" -> "Anomaly.Aircraft Equipment.Less Severe";
+"Anomaly.Deviation - Speed.All Types" -> "Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Deviation - Speed.All Types" -> "Qualification.Flight Attendant.Current";
+"Anomaly.Deviation - Speed.All Types" -> "Aircraft Operator.FBO";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Anomaly.Deviation - Speed.All Types";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Aircraft Equipment.Less Severe" -> "Aircraft Operator.FBO";
+"Aircraft Operator.FBO" -> "Anomaly.Deviation - Speed.All Types";
+"Aircraft Operator.FBO" -> "Qualification.Air Traffic Control.Fully Certified";
+"Qualification.Flight Attendant.Current" -> "Qualification.Air Traffic Control.Fully Certified";
+"Qualification.Flight Attendant.Current" -> "Aircraft Operator.FBO";
+}

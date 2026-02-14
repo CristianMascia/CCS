@@ -1,0 +1,27 @@
+Here's an example of a structured aircraft accident report in JSON format:
+
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Icing;Rain",
+  "Light": "Night",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Initial Climb;Climb",
+  "Route In Use": "Vectors",
+  "Airspace": "Class C",
+  "Problem": "Malfunctioning",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical;Airspace Violation.All Types",
+  "Result": "Flight Crew.Landed in Emergency Condition",
+  "Contributing Factors / Situations": "Aircraft;Human Factors",
+  "Primary Problem": "Human Factors",
+  "Human Factors": "Communication Breakdown;Fatigue",
+  "Function": "Flight Crew.Captain",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+  "Narrative": "At 22:45 hours, the crew of Flight 123 reported experiencing difficulties with the aircraft's autopilot system. Despite attempts to rectify the issue, the aircraft began to deviate from its planned route, and the crew was forced to declare an emergency. The aircraft landed safely, but with significant damage to the wing. An investigation revealed that a combination of human error and equipment failure contributed to the incident. The crew's failure to properly configure the autopilot system, combined with a pre-existing issue with the aircraft's navigation equipment, led to the deviation from the planned route. The incident highlights the importance of proper crew resource management and equipment maintenance."
+}
+```
+
+This report includes all the required fields and provides a detailed narrative of the incident. The contributing factors and primary problem are clearly identified, and the human factors involved are specified. The report also includes the results of the incident and the qualification of the crew members involved.

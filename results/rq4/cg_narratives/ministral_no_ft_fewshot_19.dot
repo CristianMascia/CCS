@@ -1,0 +1,11 @@
+strict digraph "" {
+	"Aircraft Operator.Air Carrier" -> "Flight Plan.IFR";
+	"Aircraft Operator.Air Carrier" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Aircraft Operator.Air Carrier" -> "Result.Aircraft.Aircraft Damaged";
+	"Flight Plan.IFR" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Flight Plan.IFR" -> "Result.Aircraft.Aircraft Damaged";
+	"Flight Plan.IFR" -> "Flight Phase.Final Approach";
+	"Flight Phase.Final Approach" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Result.Flight Crew.Executed Go Around / Missed Approach";
+	"Mission.Passenger" -> "Result.Aircraft.Aircraft Damaged";
+}

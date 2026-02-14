@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Turbulence",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Problem": "Improperly Operated",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Speed.All Types",
+    "Result": "General.Flight Cancelled / Delayed; Flight Crew.Inflight Shutdown",
+    "Contributing Factors / Situations": "Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Fatigue; Time Pressure",
+    "Function": "Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial",
+    "Narrative": "During a routine cargo flight, the aircraft encountered marginal VMC conditions with rain and turbulence. The first officer was fatigued due to a long duty period and was managing multiple tasks. As the aircraft climbed through the turbulent clouds, the autopilot system started malfunctioning, causing the aircraft to deviate from its planned course. The first officer attempted to regain control but faced significant time pressure due to the rapidly changing weather conditions. Despite his best efforts, the aircraft's speed deviated significantly, leading to an automatic shutdown of the engines. The crew decided to divert to the nearest airport, which resulted in a significant delay and cancellation of the flight. The primary issue was identified as the fatigue and time pressure experienced by the first officer."
+}

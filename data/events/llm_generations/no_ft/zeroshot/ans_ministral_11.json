@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Thunderstorm; Turbulence",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class E",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Inflight Event/Encounter.Weather / Turbulence; Deviation - Speed.All Types",
+    "Result": "Aircraft.Aircraft Damaged; Flight Crew.Became Reoriented",
+    "Contributing Factors / Situations": "Aircraft; Weather; Human Factors",
+    "Primary Problem": "Weather",
+    "Human Factors": "Fatigue; Communication Breakdown",
+    "Function": "Flight Crew.Captain",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "During the night flight, the aircraft encountered severe turbulence and thunderstorms while on the initial approach to an airport in Class E airspace. The captain, suffering from fatigue and a lack of clear communication with the first officer, struggled to maintain control of the aircraft. The aircraft was buffeted by strong winds, causing it to lose altitude and drift off course. The crew tried to regain control but the aircraft continued to descend rapidly. The captain issued a Mayday call and the crew attempted to execute a go-around, but the aircraft encountered further turbulence and lost altitude. The aircraft struck the ground, resulting in significant damage to the aircraft and a successful evacuation of the passengers."
+}

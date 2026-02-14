@@ -1,0 +1,13 @@
+strict digraph {
+"Qualification.Flight Attendant.Current";
+"Problem.Improperly Operated";
+"Result.Air Traffic Control.Issued New Clearance";
+"Result.General.None Reported / Taken";
+"Weather Elements / Visibility.Icing";
+"Qualification.Flight Attendant.Current" -> "Problem.Improperly Operated";
+"Qualification.Flight Attendant.Current" -> "Result.Air Traffic Control.Issued New Clearance";
+"Problem.Improperly Operated" -> "Result.Air Traffic Control.Issued New Clearance";
+"Result.Air Traffic Control.Issued New Clearance" -> "Qualification.Flight Attendant.Current";
+"Result.General.None Reported / Taken" -> "Qualification.Flight Attendant.Current";
+"Weather Elements / Visibility.Icing" -> "Result.General.None Reported / Taken";
+}

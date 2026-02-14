@@ -1,0 +1,10 @@
+strict digraph {
+"Function.Flight Attendant.Flight Attendant (On Duty)";
+"Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Anomaly.Airspace Violation.All Types";
+"Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+"Function.Flight Attendant.Flight Attendant (On Duty)" -> "Anomaly.Airspace Violation.All Types";
+"Anomaly.Airspace Violation.All Types" -> "Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Anomaly.Airspace Violation.All Types" -> "Anomaly.Flight Deck/Cabin/Aircraft Event.Smoke / Fire / Fumes / Odor";
+}

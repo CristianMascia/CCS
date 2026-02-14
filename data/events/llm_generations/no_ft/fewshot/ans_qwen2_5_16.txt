@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Cruise",
+    "Route In Use": "Vectors",
+    "Airspace": "Class G",
+    "Problem": "Malfunctioning",
+    "Cabin Activity": "",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.None Reported / Taken; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Communication Breakdown",
+    "Function": "Flight Crew.Pilot Flying; Flight Crew.Single Pilot",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Flight Instructor",
+    "Narrative": "During cruise at FL300 in VFR conditions; we encountered heavy rain and thunderstorms. The aircraft's altimeter began showing a discrepancy; indicating a lower altitude than expected. I communicated with ATC to confirm our position and altitude. However, due to poor communication and visibility, I inadvertently crossed a restricted altitude band. After realizing the mistake, I executed a go-around to re-establish proper altitude and ensure safety."
+}
+```
+
+This JSON structure provides a detailed description of an aircraft incident, including the relevant contextual information such as flight conditions, anomalies, contributing factors, and the narrative of the event.

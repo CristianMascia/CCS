@@ -1,0 +1,12 @@
+strict digraph "" {
+	"Flight Plan.IFR" -> "Mission.Passenger";
+	"Flight Plan.IFR" -> "Flight Phase.Final Approach";
+	"Flight Plan.IFR" -> "Route In Use.Vectors";
+	"Flight Plan.IFR" -> "Primary Problem.Human Factors";
+	"Mission.Passenger" -> "Flight Phase.Final Approach";
+	"Mission.Passenger" -> "Route In Use.Vectors";
+	"Mission.Passenger" -> "Primary Problem.Human Factors";
+	"Flight Phase.Final Approach" -> "Route In Use.Vectors";
+	"Flight Phase.Final Approach" -> "Primary Problem.Human Factors";
+	"Route In Use.Vectors" -> "Primary Problem.Human Factors";
+}

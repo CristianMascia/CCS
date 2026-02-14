@@ -1,0 +1,25 @@
+```json
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise",
+    "Route In Use": "Direct",
+    "Airspace": "Class D",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical; Deviation - Altitude.Crossing Restriction Not Met",
+    "Result": "General.None Reported / Taken; Flight Crew.Executed Go Around / Missed Approach",
+    "Contributing Factors / Situations": "Weather; Human Factors; Procedure",
+    "Primary Problem": "Weather",
+    "Human Factors": "Fatigue; Time Pressure",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Commercial; Flight Crew.Air Transport Pilot (ATP)",
+    "Narrative": "The aircraft was operating under Visual Flight Rules (VFR) with a cargo mission. The flight encountered heavy rain and thunderstorms, reducing visibility and causing turbulence. The captain noticed the aircraft was approaching a restricted area and initiated a go-around to avoid crossing into the prohibited airspace. The first officer was responsible for monitoring the approach and assisted in executing the go-around. Both pilots were fatigued due to a long day of flying and the challenging weather conditions. The primary issue was the weather, which led to the procedural violation of crossing a restricted area."
+}
+```
+
+This JSON structure provides a detailed scenario of an aircraft incident, including all relevant fields and values based on the provided guidelines.

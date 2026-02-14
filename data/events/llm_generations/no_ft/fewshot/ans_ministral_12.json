@@ -1,0 +1,21 @@
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "IFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Takeoff / Launch; Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class A",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Aircraft Equipment.Critical",
+    "Result": "Flight Crew.Overcame Equipment Problem; Flight Crew.Diverted; Air Traffic Control.Issued New Clearance; Air Traffic Control.Provided Assistance",
+    "Contributing Factors / Situations": "Aircraft; Weather",
+    "Primary Problem": "Aircraft",
+    "Human Factors": "Situational Awareness; Communication Breakdown",
+    "Function": "Flight Crew.Captain; Flight Crew.First Officer",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial takeoff from ZZZ, the aircraft encountered severe icing conditions and heavy rain. The captain noticed reduced visibility and a decrease in engine power. The crew attempted to communicate with ATC but faced communication breakdowns. The captain ordered an immediate go-around due to the lack of situational awareness during the initial approach. The crew managed to regain control of the aircraft and diverted to an alternate airport. The final approach was conducted under ATC's guidance, with the crew successfully landing the aircraft safely."
+}

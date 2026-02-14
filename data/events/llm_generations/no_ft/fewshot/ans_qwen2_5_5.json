@@ -1,0 +1,18 @@
+{
+    "Flight Conditions": "VMC",
+    "Weather Elements / Visibility": "Rain; Thunderstorm",
+    "Light": "Daylight",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Cargo / Freight / Delivery",
+    "Flight Phase": "Initial Climb; Cruise; Descent",
+    "Route In Use": "Direct",
+    "Airspace": "Class G",
+    "Anomaly": "Aircraft Equipment.Less Severe; Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Ground Event/Encounter.Object",
+    "Result": "General.None Reported / Taken",
+    "Contributing Factors / Situations": "Weather; Equipment / Tooling",
+    "Primary Problem": "Aircraft",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Multiengine; Flight Crew.Instrument",
+    "Narrative": "During the initial climb phase of Flight X from ZZZ1 to ZZZ2, the pilot noticed that the aircraft's airspeed indicator was showing erratic readings. The pilot attempted to correct the issue by adjusting the throttle settings and pitch attitude. However, the aircraft began to deviate from its intended heading and altitude, causing the pilot to perform evasive maneuvers. The aircraft encountered heavy rain and thunderstorms, which likely contributed to the loss of airspeed indication. The pilot decided to land at the nearest suitable airport, ZZZ, which required a deviation from the planned route. Upon landing, the aircraft was inspected, and it was discovered that the pitot tube had become clogged with water droplets, causing the airspeed indication issues. The pilot was experienced and took appropriate actions to ensure the safety of the aircraft and passengers. The incident highlighted the importance of regular maintenance and the impact of adverse weather conditions on aircraft performance."
+}

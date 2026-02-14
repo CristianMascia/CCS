@@ -1,0 +1,16 @@
+dagma==1.1.1
+dowhy==0.14
+scikit-learn==1.6.1
+scipy==1.15.3
+toml==0.10.2
+datasets==4.4.1
+peft==0.18.0
+transformers==4.57.3
+accelerate==1.12.0
+trl==0.26.1
+openai==2.12.0
+autoawq==0.2.9
+torch_c_dlpack_ext==0.1.4
+vllm==0.12.0
+pygraphviz==1.14
+dotenv==0.9.9

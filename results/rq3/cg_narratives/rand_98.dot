@@ -1,0 +1,8 @@
+strict digraph {
+"Qualification.Air Traffic Control.Fully Certified";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Qualification.Flight Attendant.Current";
+"Qualification.Air Traffic Control.Fully Certified" -> "Anomaly.Deviation / Discrepancy - Procedural.FAR";
+"Anomaly.Deviation / Discrepancy - Procedural.FAR" -> "Qualification.Air Traffic Control.Fully Certified";
+"Qualification.Flight Attendant.Current" -> "Qualification.Air Traffic Control.Fully Certified";
+}

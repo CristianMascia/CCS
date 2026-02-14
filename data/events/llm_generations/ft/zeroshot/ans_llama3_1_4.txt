@@ -1,0 +1,27 @@
+Here's a sample JSON output for an aircraft incident:
+
+```json
+{
+  "Flight Conditions": "IMC",
+  "Weather Elements / Visibility": "Rain; Turbulence",
+  "Light": "Daylight",
+  "Aircraft Operator": "Air Carrier",
+  "Flight Plan": "IFR",
+  "Mission": "Passenger",
+  "Flight Phase": "Climb; Cruise",
+  "Route In Use": "Direct",
+  "Airspace": "Class C",
+  "Problem": "Failed",
+  "Cabin Activity": "Safety Related Duties",
+  "Anomaly": "Aircraft Equipment.Critical; Airspace Violation.All Types",
+  "Result": "General.Maintenance Action; Flight Crew.Rejected Takeoff",
+  "Contributing Factors / Situations": "Aircraft; Human Factors",
+  "Primary Problem": "Human Factors",
+  "Human Factors": "Communication Breakdown; Fatigue",
+  "Function": "Flight Crew.Captain",
+  "Qualification": "Flight Crew.Air Transport Pilot (ATP)",
+  "Narrative": "At 1400Z, the crew of a commercial airliner encountered severe turbulence while climbing to cruising altitude. The captain, who was experiencing fatigue, failed to properly configure the aircraft's flaps, resulting in a loss of control. The crew was forced to reject takeoff and divert to a nearby airport. The aircraft sustained minor damage, but all passengers and crew were uninjured. The incident was attributed to a combination of human factors, including communication breakdown and fatigue, as well as inadequate maintenance procedures."
+}
+```
+
+This JSON output includes a realistic and contextually appropriate set of values for each field, based on the rules provided. The narrative field provides a detailed description of the incident, including the sequence of events, root causes, and actions taken by the crew and systems.

@@ -1,0 +1,30 @@
+strict digraph "" {
+	"Light.Daylight" -> "Flight Phase.Descent";
+	"Light.Daylight" -> "Flight Phase.Landing";
+	"Flight Phase.Descent" -> "Flight Phase.Landing";
+	"Flight Phase.Descent" -> "Route In Use.Vectors";
+	"Flight Phase.Descent" -> "Contributing Factors / Situations.Aircraft";
+	"Flight Phase.Descent" -> "Primary Problem.Aircraft";
+	"Flight Phase.Landing" -> "Route In Use.Vectors";
+	"Flight Phase.Landing" -> "Contributing Factors / Situations.Aircraft";
+	"Flight Phase.Landing" -> "Primary Problem.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Descent";
+	"Aircraft Operator.Air Carrier" -> "Flight Phase.Landing";
+	"Aircraft Operator.Air Carrier" -> "Mission.Passenger";
+	"Aircraft Operator.Air Carrier" -> "Route In Use.Vectors";
+	"Aircraft Operator.Air Carrier" -> "Contributing Factors / Situations.Aircraft";
+	"Aircraft Operator.Air Carrier" -> "Primary Problem.Aircraft";
+	"Mission.Passenger" -> "Flight Phase.Descent";
+	"Mission.Passenger" -> "Flight Phase.Landing";
+	"Mission.Passenger" -> "Route In Use.Vectors";
+	"Mission.Passenger" -> "Contributing Factors / Situations.Aircraft";
+	"Mission.Passenger" -> "Primary Problem.Aircraft";
+	"Route In Use.Vectors" -> "Contributing Factors / Situations.Aircraft";
+	"Route In Use.Vectors" -> "Primary Problem.Aircraft";
+	"Contributing Factors / Situations.Aircraft" -> "Primary Problem.Aircraft";
+	"Flight Plan.IFR" -> "Flight Phase.Descent";
+	"Flight Plan.IFR" -> "Flight Phase.Landing";
+	"Flight Plan.IFR" -> "Mission.Passenger";
+	"Flight Plan.IFR" -> "Route In Use.Vectors";
+	"Flight Plan.IFR" -> "Primary Problem.Aircraft";
+}

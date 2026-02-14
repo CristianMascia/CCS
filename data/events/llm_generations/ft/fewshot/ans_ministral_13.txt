@@ -1,0 +1,23 @@
+```json
+{
+    "Flight Conditions": "IMC",
+    "Weather Elements / Visibility": "Icing; Rain; Thunderstorm",
+    "Light": "Night",
+    "Aircraft Operator": "Air Carrier",
+    "Flight Plan": "VFR",
+    "Mission": "Passenger",
+    "Flight Phase": "Initial Approach; Final Approach",
+    "Route In Use": "Visual Approach",
+    "Airspace": "Class B",
+    "Problem": "Failed",
+    "Cabin Activity": "Safety Related Duties",
+    "Anomaly": "Deviation - Speed.All Types; Deviation - Track/Heading.All Types; Inflight Event/Encounter.Aircraft; Inflight Event/Encounter.Weather / Turbulence",
+    "Result": "General.None Reported / Taken; Flight Crew.Became Reoriented; Flight Crew.Took Evasive Action",
+    "Contributing Factors / Situations": "Aircraft; Airspace Structure; Environment - Non Weather Related; Human Factors",
+    "Primary Problem": "Human Factors",
+    "Human Factors": "Distraction; Situational Awareness",
+    "Function": "Flight Crew.Captain; Flight Crew.Pilot Flying",
+    "Qualification": "Flight Crew.Air Transport Pilot (ATP); Flight Crew.Instrument",
+    "Narrative": "The flight crew was approaching runway 4L at DTW under IFR conditions. The weather in the area was characterized by thunderstorms, icing, and heavy rain. The flight crew was instructed to use a visual approach. During the final approach, the aircraft encountered severe turbulence and wind shear, causing a sudden increase in airspeed. Despite the crew's attempts to recover, the aircraft's speed remained unstable, leading to a missed approach. The crew was able to regain control of the aircraft but was forced to abort the landing due to the adverse weather conditions. The crew successfully diverted to an alternate airport to avoid potential icing conditions. The incident highlighted the importance of situational awareness and the impact of adverse weather conditions on aircraft control."
+}
+```

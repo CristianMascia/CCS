@@ -1,0 +1,11 @@
+strict digraph {
+"Contributing Factors / Situations.Weather";
+"Anomaly.Deviation / Discrepancy - Procedural.Clearance";
+"Anomaly.Aircraft Equipment.Critical";
+"Light.Daylight";
+"Contributing Factors / Situations.Weather" -> "Anomaly.Deviation / Discrepancy - Procedural.Clearance";
+"Contributing Factors / Situations.Weather" -> "Anomaly.Aircraft Equipment.Critical";
+"Anomaly.Aircraft Equipment.Critical" -> "Contributing Factors / Situations.Weather";
+"Light.Daylight" -> "Anomaly.Aircraft Equipment.Critical";
+"Light.Daylight" -> "Anomaly.Deviation / Discrepancy - Procedural.Clearance";
+}

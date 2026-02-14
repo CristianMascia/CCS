@@ -1,0 +1,14 @@
+strict digraph {
+"Anomaly.Deviation / Discrepancy - Procedural.Clearance";
+"Flight Plan.IFR";
+"Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Result.Aircraft.Equipment Problem Dissipated";
+"Anomaly.Deviation / Discrepancy - Procedural.Clearance" -> "Flight Plan.IFR";
+"Anomaly.Deviation / Discrepancy - Procedural.Clearance" -> "Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Flight Plan.IFR" -> "Anomaly.Deviation / Discrepancy - Procedural.Clearance";
+"Flight Plan.IFR" -> "Anomaly.Ground Event/Encounter.Weather / Turbulence";
+"Anomaly.Ground Event/Encounter.Weather / Turbulence" -> "Flight Plan.IFR";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Anomaly.Deviation / Discrepancy - Procedural.Clearance";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Flight Plan.IFR";
+"Result.Aircraft.Equipment Problem Dissipated" -> "Anomaly.Ground Event/Encounter.Weather / Turbulence";
+}
