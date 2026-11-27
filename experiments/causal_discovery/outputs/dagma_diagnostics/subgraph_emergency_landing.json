@@ -1,0 +1,310 @@
+{
+  "target": "Result.Flight Crew.Landed In Emergency Condition",
+  "n_nodes": 14,
+  "edges": [
+    {
+      "source": "Function.Captain",
+      "target": "Qualification.Flight Crew.Air Transport Pilot (ATP)",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 1.494,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Light.Daylight",
+      "target": "Aircraft Operator.Air Carrier",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -1.154,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Mission.Passenger",
+      "target": "Aircraft Operator.Air Carrier",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 1.148,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Human Factors.Situational Awareness",
+      "target": "Contributing Factors / Situations.Human Factors",
+      "source_tier": 1,
+      "target_tier": 1,
+      "weight": 1.116,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.Human Factors",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 1,
+      "target_tier": 3,
+      "weight": -1.047,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Qualification.Flight Crew.Air Transport Pilot (ATP)",
+      "target": "Mission.Passenger",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.895,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Function.Captain",
+      "target": "Qualification.Flight Crew.Instrument",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.795,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.Human Factors",
+      "target": "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": 0.759,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Qualification.Flight Crew.Air Transport Pilot (ATP)",
+      "target": "Flight Plan.IFR",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.753,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Qualification.Flight Crew.Air Transport Pilot (ATP)",
+      "target": "Aircraft Operator.Air Carrier",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.712,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Light.Daylight",
+      "target": "Mission.Passenger",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.687,
+      "boot_freq": 0.8
+    },
+    {
+      "source": "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 2,
+      "target_tier": 3,
+      "weight": -0.612,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.Aircraft",
+      "target": "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": -0.6,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Human Factors.Situational Awareness",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 1,
+      "target_tier": 1,
+      "weight": -0.554,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Function.Pilot Flying",
+      "target": "Qualification.Flight Crew.Instrument",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.525,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Mission.Passenger",
+      "target": "Flight Plan.IFR",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.518,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Mission.Passenger",
+      "target": "Flight Phase.Cruise",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.493,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Aircraft Operator.Air Carrier",
+      "target": "Human Factors.Situational Awareness",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": -0.362,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Plan.IFR",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 0,
+      "target_tier": 3,
+      "weight": -0.361,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Qualification.Flight Crew.Instrument",
+      "target": "Flight Phase.Cruise",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.357,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Light.Daylight",
+      "target": "Flight Plan.IFR",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.307,
+      "boot_freq": 0.9
+    },
+    {
+      "source": "Human Factors.Situational Awareness",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 1,
+      "target_tier": 3,
+      "weight": -0.288,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Light.Daylight",
+      "target": "Qualification.Flight Crew.Air Transport Pilot (ATP)",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.247,
+      "boot_freq": 0.55
+    },
+    {
+      "source": "Flight Plan.IFR",
+      "target": "Qualification.Flight Crew.Instrument",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.241,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Aircraft Operator.Air Carrier",
+      "target": "Flight Phase.Cruise",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.238,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Function.Captain",
+      "target": "Flight Plan.IFR",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.233,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Function.Captain",
+      "target": "Light.Daylight",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.185,
+      "boot_freq": 0.4
+    },
+    {
+      "source": "Flight Plan.IFR",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": -0.162,
+      "boot_freq": 0.85
+    },
+    {
+      "source": "Aircraft Operator.Air Carrier",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 0,
+      "target_tier": 3,
+      "weight": -0.15,
+      "boot_freq": 0.85
+    },
+    {
+      "source": "Aircraft Operator.Air Carrier",
+      "target": "Qualification.Flight Crew.Instrument",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.123,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Function.Captain",
+      "target": "Mission.Passenger",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.118,
+      "boot_freq": 0.95
+    },
+    {
+      "source": "Function.Pilot Flying",
+      "target": "Flight Phase.Cruise",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.108,
+      "boot_freq": 0.9
+    },
+    {
+      "source": "Flight Plan.IFR",
+      "target": "Flight Phase.Cruise",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.101,
+      "boot_freq": 0.9
+    },
+    {
+      "source": "Qualification.Flight Crew.Instrument",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 0,
+      "target_tier": 3,
+      "weight": -0.085,
+      "boot_freq": 0.85
+    },
+    {
+      "source": "Aircraft Operator.Air Carrier",
+      "target": "Function.Pilot Flying",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.071,
+      "boot_freq": 0.85
+    },
+    {
+      "source": "Mission.Passenger",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": -0.065,
+      "boot_freq": 0.7
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Contributing Factors / Situations.Human Factors",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": -0.047,
+      "boot_freq": 0.55
+    },
+    {
+      "source": "Light.Daylight",
+      "target": "Flight Phase.Cruise",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.035,
+      "boot_freq": 0.65
+    }
+  ]
+}

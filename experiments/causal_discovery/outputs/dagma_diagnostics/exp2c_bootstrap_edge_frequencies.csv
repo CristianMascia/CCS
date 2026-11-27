@@ -1,0 +1,1622 @@
+source,target,source_tier,target_tier,boot_count,boot_freq,in_full_dag,full_weight
+Flight Conditions.VMC,Qualification.Flight Attendant.Current,0,0,20,1.0,True,-1.0165
+Flight Conditions.VMC,Qualification.Air Traffic Control.Fully Certified,0,0,20,1.0,True,-0.9947
+Flight Conditions.VMC,Flight Phase.Parked,0,0,20,1.0,True,-0.8949
+Flight Conditions.VMC,Qualification.Maintenance.Airframe,0,0,20,1.0,True,-0.9604
+Flight Conditions.VMC,Qualification.Maintenance.Powerplant,0,0,20,1.0,True,-0.9611
+Flight Conditions.VMC,Light.Dusk,0,0,20,1.0,True,-0.9569
+Flight Conditions.VMC,Weather Elements / Visibility.Rain,0,0,20,1.0,True,-0.9748
+Flight Conditions.VMC,Weather Elements / Visibility.Icing,0,0,20,1.0,True,-0.938
+Flight Conditions.VMC,Weather Elements / Visibility.Turbulence,0,0,20,1.0,True,-1.004
+Flight Conditions.VMC,Function.Ramp,0,0,20,1.0,True,-0.8975
+Flight Conditions.VMC,Qualification.Flight Crew.Student,0,0,20,1.0,True,-0.9022
+Flight Conditions.VMC,Weather Elements / Visibility.Thunderstorm,0,0,20,1.0,True,-0.9125
+Flight Conditions.VMC,Function.Enroute,0,0,20,1.0,True,-0.877
+Flight Conditions.VMC,Function.Approach,0,0,20,1.0,True,-0.8771
+Flight Conditions.VMC,Function.Flight Attendant (On Duty),0,0,20,1.0,True,-0.8879
+Flight Conditions.VMC,Function.Local,0,0,20,1.0,True,-0.8631
+Flight Conditions.VMC,Function.Technician,0,0,20,1.0,True,-0.8262
+Flight Conditions.VMC,Contributing Factors / Situations.Weather,0,1,20,1.0,True,-0.9362
+Flight Conditions.VMC,Aircraft Operator.Fractional,0,0,20,1.0,True,-0.8183
+Flight Conditions.VMC,Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.8268
+Flight Conditions.VMC,Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.7689
+Flight Conditions.VMC,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.7644
+Flight Conditions.VMC,Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.8244
+Flight Conditions.VMC,Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.7056
+Flight Conditions.VMC,Mission.Ferry / Re-Positioning,0,0,20,1.0,True,-0.7152
+Flight Conditions.VMC,Mission.Test Flight / Demonstration,0,0,20,1.0,True,-0.7265
+Flight Conditions.VMC,Contributing Factors / Situations.Company Policy,0,1,20,1.0,True,-0.6945
+Flight Conditions.VMC,Mission.Cargo / Freight / Delivery,0,0,20,1.0,True,-0.6971
+Flight Conditions.VMC,Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.6935
+Flight Conditions.VMC,Function.Remote PIC (UAS),0,0,20,1.0,True,-0.6878
+Flight Conditions.VMC,Airspace.Class B,0,0,20,1.0,True,-0.6959
+Flight Conditions.VMC,Aircraft Operator.Corporate,0,0,20,1.0,True,-0.7156
+Flight Conditions.VMC,Contributing Factors / Situations.Equipment / Tooling,0,1,20,1.0,True,-0.6813
+Flight Conditions.VMC,Flight Phase.Initial Climb,0,0,20,1.0,True,-0.6488
+Flight Conditions.VMC,Anomaly.Inflight Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.6804
+Flight Conditions.VMC,Aircraft Operator.Government,0,0,20,1.0,True,-0.6514
+Flight Conditions.VMC,Flight Phase.Taxi,0,0,20,1.0,True,-0.5965
+Flight Conditions.VMC,Contributing Factors / Situations.Airspace Structure,0,1,20,1.0,True,-0.6057
+Flight Conditions.VMC,Flight Phase.Initial Approach,0,0,20,1.0,True,-0.7294
+Flight Conditions.VMC,Airspace.Class C,0,0,20,1.0,True,-0.6418
+Flight Conditions.VMC,Contributing Factors / Situations.Chart Or Publication,0,1,20,1.0,True,-0.6277
+Flight Conditions.VMC,Human Factors.Physiological - Other,0,1,20,1.0,True,-0.5621
+Flight Conditions.VMC,Qualification.Flight Crew.Private,0,0,20,1.0,True,-0.6366
+Flight Conditions.VMC,Route In Use.Direct,0,0,20,1.0,True,-0.5105
+Flight Conditions.VMC,Flight Phase.Descent,0,0,20,1.0,True,-0.644
+Flight Conditions.VMC,Aircraft Operator.Air Taxi,0,0,20,1.0,True,-0.6449
+Flight Conditions.VMC,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,20,1.0,True,-0.6245
+Flight Conditions.VMC,Airspace.Class A,0,0,20,1.0,True,-0.6048
+Flight Conditions.VMC,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,0,2,20,1.0,True,-0.6984
+Flight Conditions.VMC,Anomaly.Deviation - Track / Heading.All Types,0,2,20,1.0,True,-0.578
+Flight Conditions.VMC,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,20,1.0,True,-0.5376
+Flight Conditions.VMC,Flight Phase.Final Approach,0,0,20,1.0,True,-0.5133
+Flight Conditions.VMC,Route In Use.Vectors,0,0,20,1.0,True,-0.5372
+Flight Conditions.VMC,Aircraft Operator.Recreational / Hobbyist (UAS),0,0,20,1.0,True,-0.5371
+Flight Conditions.VMC,Flight Phase.Climb,0,0,20,1.0,True,-0.5387
+Flight Conditions.VMC,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,20,1.0,True,-0.4655
+Flight Conditions.VMC,Contributing Factors / Situations.Airport,0,1,20,1.0,True,-0.5959
+Flight Conditions.VMC,Result.General.Release Refused / Aircraft Not Accepted,0,3,20,1.0,True,-0.4901
+Flight Conditions.VMC,Problem.Improperly Operated,0,1,20,1.0,True,-0.4321
+Flight Conditions.VMC,Anomaly.Ground Incursion.Taxiway,0,2,20,1.0,True,-0.4769
+Flight Conditions.VMC,Anomaly.ATC Issue.All Types,0,2,20,1.0,True,-0.499
+Flight Conditions.VMC,Light.Night,0,0,20,1.0,True,-0.5763
+Flight Conditions.VMC,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,0,2,20,1.0,True,-0.4084
+Flight Conditions.VMC,Mission.Photo Shoot / Video,0,0,20,1.0,True,-0.5773
+Flight Conditions.VMC,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,20,1.0,True,-0.4928
+Flight Conditions.VMC,Aircraft Operator.Commercial Operator (UAS),0,0,20,1.0,True,-0.5089
+Flight Conditions.VMC,Airspace.Class E,0,0,20,1.0,True,-0.4919
+Flight Conditions.VMC,Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.4811
+Flight Conditions.VMC,Anomaly.Deviation - Speed.All Types,0,2,20,1.0,True,-0.4835
+Flight Conditions.VMC,Airspace.Class G,0,0,20,1.0,True,-0.5119
+Flight Conditions.VMC,Qualification.Flight Crew.Remote Pilot (UAS),0,0,20,1.0,True,-0.5069
+Flight Conditions.VMC,Result.Flight Crew.FLC Overrode Automation,0,3,20,1.0,True,-0.3591
+Flight Conditions.VMC,Human Factors.Fatigue,0,1,20,1.0,True,-0.4586
+Flight Conditions.VMC,Anomaly.Aircraft Equipment.Less Severe,0,2,20,1.0,True,-0.4335
+Flight Conditions.VMC,Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,20,1.0,True,-0.4448
+Flight Conditions.VMC,Result.Air Traffic Control.Issued New Clearance,0,3,20,1.0,True,-0.5032
+Flight Conditions.VMC,Result.Aircraft.Equipment Problem Dissipated,0,3,20,1.0,True,-0.3281
+Flight Conditions.VMC,Anomaly.Deviation - Altitude.Overshoot,0,2,20,1.0,True,-0.483
+Flight Conditions.VMC,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,20,1.0,True,-0.3595
+Flight Conditions.VMC,"Anomaly.Conflict.Ground Conflict, Critical",0,2,20,1.0,True,-0.3782
+Flight Conditions.VMC,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,20,1.0,True,-0.4236
+Flight Conditions.VMC,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.4452
+Flight Conditions.VMC,Contributing Factors / Situations.Environment - Non Weather Related,0,1,20,1.0,True,-0.4334
+Flight Conditions.VMC,Contributing Factors / Situations.Software and Automation,0,1,20,1.0,True,-0.3674
+Flight Conditions.VMC,Result.Air Traffic Control.Issued Advisory / Alert,0,3,20,1.0,True,-0.3758
+Flight Conditions.VMC,Function.Instructor,0,0,20,1.0,True,-0.3232
+Flight Conditions.VMC,Function.Pilot Not Flying,0,0,20,1.0,True,-0.3204
+Flight Conditions.VMC,Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,20,1.0,True,-0.2885
+Flight Conditions.VMC,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,0,2,20,1.0,True,-0.3437
+Flight Conditions.VMC,Anomaly.Ground Incursion.Runway,0,2,20,1.0,True,-0.3746
+Flight Conditions.VMC,Human Factors.Workload,0,1,20,1.0,True,-0.2944
+Flight Conditions.VMC,Result.Flight Crew.FLC Complied With Automation / Advisory,0,3,20,1.0,True,-0.3132
+Flight Conditions.VMC,Anomaly.Ground Event / Encounter.Object,0,2,20,1.0,True,-0.3406
+Flight Conditions.VMC,Aircraft Operator.Air Carrier,0,0,20,1.0,True,-0.3178
+Flight Conditions.VMC,Result.Flight Crew.Inflight Shutdown,0,3,20,1.0,True,-0.3079
+Flight Conditions.VMC,Function.First Officer,0,0,20,1.0,True,-0.3024
+Flight Conditions.VMC,Result.Flight Crew.Became Reoriented,0,3,20,1.0,True,-0.353
+Flight Conditions.VMC,Human Factors.Human-Machine Interface,0,1,20,1.0,True,-0.3522
+Flight Conditions.VMC,Human Factors.Time Pressure,0,1,20,1.0,True,-0.2645
+Flight Conditions.VMC,Result.Flight Crew.Executed Go Around / Missed Approach,0,3,20,1.0,True,-0.2746
+Flight Conditions.VMC,Result.General.Evacuated,0,3,20,1.0,True,-0.2816
+Flight Conditions.VMC,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,0,2,20,1.0,True,-0.2329
+Flight Conditions.VMC,Result.Flight Crew.Returned To Gate,0,3,20,1.0,True,-0.2276
+Flight Conditions.VMC,Human Factors.Distraction,0,1,20,1.0,True,-0.2255
+Flight Conditions.VMC,Result.Flight Crew.Regained Aircraft Control,0,3,20,1.0,True,-0.2059
+Flight Conditions.VMC,Result.Flight Crew.Returned To Clearance,0,3,20,1.0,True,-0.3832
+Flight Conditions.VMC,Anomaly.Inflight Event / Encounter.CFTT / CFIT,0,2,20,1.0,True,-0.3427
+Flight Conditions.VMC,Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.2467
+Flight Conditions.VMC,Result.Flight Crew.Rejected Takeoff,0,3,20,1.0,True,-0.2275
+Flight Conditions.VMC,Flight Phase.Cruise,0,0,20,1.0,True,-0.1963
+Flight Conditions.VMC,Anomaly.Inflight Event / Encounter.Unstabilized Approach,0,2,20,1.0,True,-0.2646
+Flight Conditions.VMC,Human Factors.Communication Breakdown,0,1,20,1.0,True,-0.156
+Flight Conditions.VMC,Flight Phase.Takeoff / Launch,0,0,20,1.0,True,-0.2739
+Flight Conditions.VMC,Result.Flight Crew.Exited Penetrated Airspace,0,3,20,1.0,True,-0.1822
+Flight Conditions.VMC,Airspace.Class D,0,0,20,1.0,True,-0.2614
+Flight Conditions.VMC,Flight Phase.Landing,0,0,20,1.0,True,-0.1727
+Flight Conditions.VMC,Result.Flight Crew.Took Evasive Action,0,3,20,1.0,True,-0.1648
+Flight Conditions.VMC,Aircraft Operator.FBO,0,0,20,1.0,True,-0.1966
+Flight Conditions.VMC,Human Factors.Training / Qualification,0,1,20,1.0,True,-0.1331
+Flight Conditions.VMC,Anomaly.Deviation / Discrepancy - Procedural.Clearance,0,2,20,1.0,True,-0.1495
+Flight Conditions.VMC,Qualification.Flight Crew.Instrument,0,0,20,1.0,True,0.1069
+Flight Conditions.VMC,Result.Flight Crew.Diverted,0,3,20,1.0,True,-0.099
+Light.Daylight,Aircraft Operator.Air Carrier,0,0,20,1.0,True,-1.154
+Light.Daylight,Flight Conditions.VMC,0,0,20,1.0,True,0.9009
+Light.Daylight,Flight Conditions.Marginal,0,0,20,1.0,True,-0.8973
+Light.Daylight,Flight Conditions.IMC,0,0,20,1.0,True,-0.8598
+Light.Daylight,Flight Conditions.Mixed,0,0,20,1.0,True,-0.7988
+Light.Daylight,Qualification.Maintenance.Powerplant,0,0,20,1.0,True,-0.7746
+Light.Daylight,Qualification.Maintenance.Airframe,0,0,20,1.0,True,-0.7729
+Light.Daylight,Qualification.Flight Attendant.Current,0,0,20,1.0,True,-0.7484
+Light.Daylight,Qualification.Air Traffic Control.Fully Certified,0,0,20,1.0,True,-0.7717
+Light.Daylight,Function.First Officer,0,0,20,1.0,True,-0.6523
+Light.Daylight,Function.Approach,0,0,20,1.0,True,-0.7102
+Light.Daylight,Flight Phase.Parked,0,0,20,1.0,True,-0.6599
+Light.Daylight,Mission.Cargo / Freight / Delivery,0,0,20,1.0,True,-0.681
+Light.Daylight,Function.Enroute,0,0,20,1.0,True,-0.705
+Light.Daylight,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,20,1.0,True,-0.7126
+Light.Daylight,Function.Technician,0,0,20,1.0,True,-0.6565
+Light.Daylight,Contributing Factors / Situations.Environment - Non Weather Related,0,1,20,1.0,True,-0.6361
+Light.Daylight,Airspace.Class A,0,0,20,1.0,True,-0.5234
+Light.Daylight,Flight Phase.Final Approach,0,0,20,1.0,True,-0.6179
+Light.Daylight,Function.Ramp,0,0,20,1.0,True,-0.6605
+Light.Daylight,Function.Flight Attendant (On Duty),0,0,20,1.0,True,-0.6212
+Light.Daylight,Function.Local,0,0,20,1.0,True,-0.6394
+Light.Daylight,Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.6029
+Light.Daylight,Function.Remote PIC (UAS),0,0,20,1.0,True,-0.5161
+Light.Daylight,Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.5995
+Light.Daylight,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.6075
+Light.Daylight,Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.5865
+Light.Daylight,Qualification.Flight Crew.Student,0,0,20,1.0,True,-0.549
+Light.Daylight,Flight Phase.Initial Approach,0,0,20,1.0,True,-0.4549
+Light.Daylight,Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.5458
+Light.Daylight,Weather Elements / Visibility.Thunderstorm,0,0,20,1.0,True,-0.5276
+Light.Daylight,Weather Elements / Visibility.Icing,0,0,20,1.0,True,-0.4806
+Light.Daylight,Contributing Factors / Situations.Software and Automation,0,1,20,1.0,True,-0.449
+Light.Daylight,Aircraft Operator.Air Taxi,0,0,20,1.0,True,-0.4079
+Light.Daylight,Aircraft Operator.Government,0,0,20,1.0,True,-0.4301
+Light.Daylight,Contributing Factors / Situations.Equipment / Tooling,0,1,20,1.0,True,-0.5011
+Light.Daylight,Aircraft Operator.Fractional,0,0,20,1.0,True,-0.4863
+Light.Daylight,Mission.Ferry / Re-Positioning,0,0,20,1.0,True,-0.4059
+Light.Daylight,Mission.Test Flight / Demonstration,0,0,20,1.0,True,-0.4423
+Light.Daylight,Flight Phase.Descent,0,0,20,1.0,True,-0.469
+Light.Daylight,Function.Pilot Not Flying,0,0,20,1.0,True,-0.3699
+Light.Daylight,Contributing Factors / Situations.Airport,0,1,20,1.0,True,-0.4108
+Light.Daylight,Airspace.Class B,0,0,20,1.0,True,-0.4453
+Light.Daylight,Contributing Factors / Situations.Airspace Structure,0,1,20,1.0,True,-0.4767
+Light.Daylight,Flight Phase.Taxi,0,0,20,1.0,True,-0.5073
+Light.Daylight,Weather Elements / Visibility.Rain,0,0,20,1.0,True,-0.4702
+Light.Daylight,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,0,2,20,1.0,True,-0.4706
+Light.Daylight,Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.429
+Light.Daylight,Contributing Factors / Situations.Company Policy,0,1,20,1.0,True,-0.44
+Light.Daylight,Airspace.Class C,0,0,20,1.0,True,-0.3356
+Light.Daylight,Mission.Photo Shoot / Video,0,0,20,1.0,True,-0.3253
+Light.Daylight,Qualification.Flight Crew.Remote Pilot (UAS),0,0,20,1.0,True,-0.2561
+Light.Daylight,Result.Flight Crew.Overcame Equipment Problem,0,3,20,1.0,True,-0.2659
+Light.Daylight,Flight Phase.Climb,0,0,20,1.0,True,-0.2579
+Light.Daylight,Weather Elements / Visibility.Turbulence,0,0,20,1.0,True,-0.2782
+Light.Daylight,Flight Phase.Takeoff / Launch,0,0,20,1.0,True,-0.3216
+Light.Daylight,Aircraft Operator.Recreational / Hobbyist (UAS),0,0,20,1.0,True,-0.3417
+Light.Daylight,Result.Flight Crew.FLC Complied With Automation / Advisory,0,3,20,1.0,True,-0.2568
+Light.Daylight,Aircraft Operator.Commercial Operator (UAS),0,0,20,1.0,True,-0.2279
+Light.Daylight,Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.1501
+Light.Daylight,Aircraft Operator.Corporate,0,0,20,1.0,True,-0.1358
+Light.Daylight,Airspace.Class G,0,0,20,1.0,True,-0.1939
+Light.Daylight,Anomaly.Inflight Event / Encounter.CFTT / CFIT,0,2,20,1.0,True,-0.1683
+Light.Daylight,Anomaly.Aircraft Equipment.Less Severe,0,2,20,1.0,True,-0.1938
+Light.Daylight,Human Factors.Fatigue,0,1,20,1.0,True,-0.1442
+Light.Daylight,"Anomaly.Conflict.Ground Conflict, Critical",0,2,20,1.0,True,-0.1276
+Light.Daylight,Anomaly.Deviation - Altitude.Overshoot,0,2,20,1.0,True,-0.1324
+Light.Daylight,Route In Use.Visual Approach,0,0,20,1.0,True,-0.2059
+Light.Daylight,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,20,1.0,True,-0.1931
+Light.Daylight,Contributing Factors / Situations.Chart Or Publication,0,1,20,1.0,True,-0.2512
+Light.Daylight,Flight Phase.Initial Climb,0,0,20,1.0,True,-0.2219
+Light.Daylight,Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,20,1.0,True,-0.2472
+Light.Daylight,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,20,1.0,True,-0.2047
+Light.Daylight,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,0,2,20,1.0,True,-0.1833
+Light.Daylight,Result.General.Release Refused / Aircraft Not Accepted,0,3,20,1.0,True,-0.1492
+Light.Daylight,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,20,1.0,True,-0.1202
+Light.Daylight,Route In Use.Vectors,0,0,20,1.0,True,-0.1096
+Light.Daylight,Result.Flight Crew.FLC Overrode Automation,0,3,20,1.0,True,-0.124
+Aircraft Operator.Air Carrier,Mission.Personal,0,0,20,1.0,True,-1.3029
+Aircraft Operator.Air Carrier,Qualification.Flight Crew.Flight Instructor,0,0,20,1.0,True,-1.1294
+Aircraft Operator.Air Carrier,Mission.Training,0,0,20,1.0,True,-1.1015
+Aircraft Operator.Air Carrier,Function.Single Pilot,0,0,20,1.0,True,-1.0692
+Aircraft Operator.Air Carrier,Qualification.Flight Crew.Commercial,0,0,20,1.0,True,-1.0571
+Aircraft Operator.Air Carrier,Qualification.Flight Crew.Private,0,0,20,1.0,True,-0.9816
+Aircraft Operator.Air Carrier,Mission.Ferry / Re-Positioning,0,0,20,1.0,True,-0.9961
+Aircraft Operator.Air Carrier,Airspace.Class E,0,0,20,1.0,True,-1.0103
+Aircraft Operator.Air Carrier,Flight Plan.VFR,0,0,20,1.0,True,-0.9714
+Aircraft Operator.Air Carrier,Route In Use.Direct,0,0,20,1.0,True,-0.9249
+Aircraft Operator.Air Carrier,Airspace.Class D,0,0,20,1.0,True,-0.8952
+Aircraft Operator.Air Carrier,Qualification.Air Traffic Control.Fully Certified,0,0,20,1.0,True,-0.907
+Aircraft Operator.Air Carrier,Qualification.Flight Crew.Remote Pilot (UAS),0,0,20,1.0,True,-0.8844
+Aircraft Operator.Air Carrier,Qualification.Flight Crew.Student,0,0,20,1.0,True,-0.879
+Aircraft Operator.Air Carrier,Mission.Photo Shoot / Video,0,0,20,1.0,True,-0.8754
+Aircraft Operator.Air Carrier,Function.Instructor,0,0,20,1.0,True,-0.8631
+Aircraft Operator.Air Carrier,Mission.Test Flight / Demonstration,0,0,20,1.0,True,-0.8634
+Aircraft Operator.Air Carrier,Flight Phase.Landing,0,0,20,1.0,True,-0.7676
+Aircraft Operator.Air Carrier,Route In Use.Visual Approach,0,0,20,1.0,True,-0.7468
+Aircraft Operator.Air Carrier,Airspace.Class G,0,0,20,1.0,True,-0.7249
+Aircraft Operator.Air Carrier,Qualification.Flight Attendant.Current,0,0,20,1.0,True,-0.6837
+Aircraft Operator.Air Carrier,Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.6724
+Aircraft Operator.Air Carrier,Flight Conditions.Mixed,0,0,20,1.0,True,-0.6895
+Aircraft Operator.Air Carrier,Anomaly.Inflight Event / Encounter.CFTT / CFIT,0,2,20,1.0,True,-0.6594
+Aircraft Operator.Air Carrier,Weather Elements / Visibility.Rain,0,0,20,1.0,True,-0.6959
+Aircraft Operator.Air Carrier,Weather Elements / Visibility.Icing,0,0,20,1.0,True,-0.6737
+Aircraft Operator.Air Carrier,Function.Approach,0,0,20,1.0,True,-0.6184
+Aircraft Operator.Air Carrier,Flight Phase.Initial Climb,0,0,20,1.0,True,-0.661
+Aircraft Operator.Air Carrier,Function.Remote PIC (UAS),0,0,20,1.0,True,-0.6533
+Aircraft Operator.Air Carrier,Weather Elements / Visibility.Turbulence,0,0,20,1.0,True,-0.6599
+Aircraft Operator.Air Carrier,Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.6634
+Aircraft Operator.Air Carrier,Function.Enroute,0,0,20,1.0,True,-0.6654
+Aircraft Operator.Air Carrier,Qualification.Maintenance.Powerplant,0,0,20,1.0,True,-0.5739
+Aircraft Operator.Air Carrier,Light.Dusk,0,0,20,1.0,True,-0.6522
+Aircraft Operator.Air Carrier,Flight Conditions.Marginal,0,0,20,1.0,True,-0.6293
+Aircraft Operator.Air Carrier,Qualification.Maintenance.Airframe,0,0,20,1.0,True,-0.569
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Airspace Structure,0,1,20,1.0,True,-0.6475
+Aircraft Operator.Air Carrier,Weather Elements / Visibility.Thunderstorm,0,0,20,1.0,True,-0.6349
+Aircraft Operator.Air Carrier,Function.Local,0,0,20,1.0,True,-0.6197
+Aircraft Operator.Air Carrier,Flight Conditions.IMC,0,0,20,1.0,True,-0.6732
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Chart Or Publication,0,1,20,1.0,True,-0.6161
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Weather,0,1,20,1.0,True,-0.5691
+Aircraft Operator.Air Carrier,Anomaly.Ground Excursion.Runway,0,2,20,1.0,True,-0.591
+Aircraft Operator.Air Carrier,Flight Phase.Takeoff / Launch,0,0,20,1.0,True,-0.5666
+Aircraft Operator.Air Carrier,Route In Use.Vectors,0,0,20,1.0,True,-0.6291
+Aircraft Operator.Air Carrier,Flight Phase.Initial Approach,0,0,20,1.0,True,-0.6012
+Aircraft Operator.Air Carrier,Anomaly.Deviation / Discrepancy - Procedural.Clearance,0,2,20,1.0,True,-0.4617
+Aircraft Operator.Air Carrier,Qualification.Flight Crew.Multiengine,0,0,20,1.0,True,0.4577
+Aircraft Operator.Air Carrier,Result.Flight Crew.Became Reoriented,0,3,20,1.0,True,-0.4358
+Aircraft Operator.Air Carrier,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.4245
+Aircraft Operator.Air Carrier,Flight Phase.Descent,0,0,20,1.0,True,-0.5724
+Aircraft Operator.Air Carrier,Anomaly.Deviation - Altitude.Overshoot,0,2,20,1.0,True,-0.4573
+Aircraft Operator.Air Carrier,Anomaly.Deviation - Track / Heading.All Types,0,2,20,1.0,True,-0.4943
+Aircraft Operator.Air Carrier,Airspace.Class C,0,0,20,1.0,True,-0.5769
+Aircraft Operator.Air Carrier,Result.Air Traffic Control.Issued Advisory / Alert,0,3,20,1.0,True,-0.5106
+Aircraft Operator.Air Carrier,Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.5123
+Aircraft Operator.Air Carrier,Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.5003
+Aircraft Operator.Air Carrier,Problem.Failed,0,1,20,1.0,True,-0.3913
+Aircraft Operator.Air Carrier,Mission.Cargo / Freight / Delivery,0,0,20,1.0,True,-0.506
+Aircraft Operator.Air Carrier,Anomaly.ATC Issue.All Types,0,2,20,1.0,True,-0.445
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Company Policy,0,1,20,1.0,True,-0.4845
+Aircraft Operator.Air Carrier,Flight Phase.Final Approach,0,0,20,1.0,True,-0.5013
+Aircraft Operator.Air Carrier,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,0,2,20,1.0,True,-0.491
+Aircraft Operator.Air Carrier,Problem.Improperly Operated,0,1,20,1.0,True,-0.4014
+Aircraft Operator.Air Carrier,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,0,2,20,1.0,True,-0.4585
+Aircraft Operator.Air Carrier,Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.4607
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Equipment / Tooling,0,1,20,1.0,True,-0.4326
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Airport,0,1,20,1.0,True,-0.3741
+Aircraft Operator.Air Carrier,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.4482
+Aircraft Operator.Air Carrier,Anomaly.Airspace Violation.All Types,0,2,20,1.0,True,-0.3985
+Aircraft Operator.Air Carrier,Anomaly.Inflight Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.4622
+Aircraft Operator.Air Carrier,Anomaly.Ground Incursion.Runway,0,2,20,1.0,True,-0.3874
+Aircraft Operator.Air Carrier,Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.45
+Aircraft Operator.Air Carrier,Human Factors.Training / Qualification,0,1,20,1.0,True,-0.3955
+Aircraft Operator.Air Carrier,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,20,1.0,True,-0.3836
+Aircraft Operator.Air Carrier,Anomaly.Ground Event / Encounter.Object,0,2,20,1.0,True,-0.3864
+Aircraft Operator.Air Carrier,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,20,1.0,True,-0.3743
+Aircraft Operator.Air Carrier,Flight Phase.Climb,0,0,20,1.0,True,-0.4821
+Aircraft Operator.Air Carrier,Airspace.Class A,0,0,20,1.0,True,-0.4552
+Aircraft Operator.Air Carrier,Human Factors.Human-Machine Interface,0,1,20,1.0,True,-0.2691
+Aircraft Operator.Air Carrier,Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.35
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,20,1.0,True,-0.3917
+Aircraft Operator.Air Carrier,Result.Aircraft.Aircraft Damaged,0,3,20,1.0,True,-0.3587
+Aircraft Operator.Air Carrier,Result.Air Traffic Control.Issued New Clearance,0,3,20,1.0,True,-0.4072
+Aircraft Operator.Air Carrier,Human Factors.Fatigue,0,1,20,1.0,True,-0.3424
+Aircraft Operator.Air Carrier,Airspace.Class B,0,0,20,1.0,True,-0.4014
+Aircraft Operator.Air Carrier,Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,20,1.0,True,-0.3636
+Aircraft Operator.Air Carrier,Human Factors.Distraction,0,1,20,1.0,True,-0.4002
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Environment - Non Weather Related,0,1,20,1.0,True,-0.3754
+Aircraft Operator.Air Carrier,Human Factors.Situational Awareness,0,1,20,1.0,True,-0.3617
+Aircraft Operator.Air Carrier,Function.Flight Attendant (On Duty),0,0,20,1.0,True,-0.3596
+Aircraft Operator.Air Carrier,Human Factors.Confusion,0,1,20,1.0,True,-0.3332
+Aircraft Operator.Air Carrier,Result.Flight Crew.Returned To Clearance,0,3,20,1.0,True,-0.3075
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Software and Automation,0,1,20,1.0,True,-0.2913
+Aircraft Operator.Air Carrier,Result.Flight Crew.Exited Penetrated Airspace,0,3,20,1.0,True,-0.2881
+Aircraft Operator.Air Carrier,Result.General.Evacuated,0,3,20,1.0,True,-0.3192
+Aircraft Operator.Air Carrier,Result.Flight Crew.Diverted,0,3,20,1.0,True,-0.2902
+Aircraft Operator.Air Carrier,Function.Technician,0,0,20,1.0,True,-0.2181
+Aircraft Operator.Air Carrier,Anomaly.Deviation - Speed.All Types,0,2,20,1.0,True,-0.2467
+Aircraft Operator.Air Carrier,Anomaly.Ground Incursion.Taxiway,0,2,20,1.0,True,-0.2742
+Aircraft Operator.Air Carrier,Light.Night,0,0,20,1.0,True,-0.2905
+Aircraft Operator.Air Carrier,Human Factors.Physiological - Other,0,1,20,1.0,True,-0.2527
+Aircraft Operator.Air Carrier,Anomaly.Inflight Event / Encounter.Unstabilized Approach,0,2,20,1.0,True,-0.2715
+Aircraft Operator.Air Carrier,Result.Flight Crew.Executed Go Around / Missed Approach,0,3,20,1.0,True,-0.1527
+Aircraft Operator.Air Carrier,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,20,1.0,True,-0.2395
+Aircraft Operator.Air Carrier,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,20,1.0,True,-0.1779
+Aircraft Operator.Air Carrier,Result.Flight Crew.Inflight Shutdown,0,3,20,1.0,True,-0.2157
+Aircraft Operator.Air Carrier,Result.Flight Crew.FLC Overrode Automation,0,3,20,1.0,True,-0.1719
+Aircraft Operator.Air Carrier,Flight Phase.Cruise,0,0,20,1.0,True,-0.2384
+Aircraft Operator.Air Carrier,Qualification.Flight Crew.Instrument,0,0,20,1.0,True,0.1231
+Aircraft Operator.Air Carrier,Result.General.Release Refused / Aircraft Not Accepted,0,3,20,1.0,True,-0.1481
+Aircraft Operator.Air Carrier,Result.Flight Crew.Regained Aircraft Control,0,3,20,1.0,True,-0.1503
+Aircraft Operator.Air Carrier,Result.Flight Crew.Rejected Takeoff,0,3,20,1.0,True,-0.1815
+Aircraft Operator.Air Carrier,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.2424
+Aircraft Operator.Air Carrier,Function.First Officer,0,0,20,1.0,True,-0.2484
+Aircraft Operator.Air Carrier,Result.Flight Crew.FLC Complied With Automation / Advisory,0,3,20,1.0,True,-0.1356
+Aircraft Operator.Air Carrier,Result.Aircraft.Equipment Problem Dissipated,0,3,20,1.0,True,-0.1019
+Aircraft Operator.Air Carrier,Result.Flight Crew.Landed As Precaution,0,3,20,1.0,True,-0.1432
+Aircraft Operator.Air Carrier,Function.Ramp,0,0,20,1.0,True,-0.1173
+Aircraft Operator.Personal,Function.First Officer,0,0,20,1.0,True,-0.69
+Aircraft Operator.Personal,Function.Pilot Not Flying,0,0,20,1.0,True,-0.6877
+Aircraft Operator.Personal,Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.5589
+Aircraft Operator.Personal,Qualification.Flight Crew.Remote Pilot (UAS),0,0,20,1.0,True,-0.3492
+Aircraft Operator.Personal,Flight Phase.Climb,0,0,20,1.0,True,-0.1876
+Aircraft Operator.Personal,Light.Night,0,0,20,1.0,True,-0.2393
+Aircraft Operator.Personal,Contributing Factors / Situations.Software and Automation,0,1,20,1.0,True,-0.24
+Aircraft Operator.Personal,Airspace.Class A,0,0,20,1.0,True,-0.2822
+Aircraft Operator.Personal,Mission.Cargo / Freight / Delivery,0,0,20,1.0,True,-0.131
+Aircraft Operator.Personal,Flight Phase.Taxi,0,0,20,1.0,True,-0.1024
+Flight Plan.IFR,Aircraft Operator.FBO,0,0,20,1.0,True,-1.0932
+Flight Plan.IFR,Qualification.Flight Crew.Student,0,0,20,1.0,True,-1.0783
+Flight Plan.IFR,Qualification.Flight Crew.Remote Pilot (UAS),0,0,20,1.0,True,-1.0621
+Flight Plan.IFR,Qualification.Maintenance.Airframe,0,0,20,1.0,True,-1.051
+Flight Plan.IFR,Qualification.Maintenance.Powerplant,0,0,20,1.0,True,-1.0459
+Flight Plan.IFR,Mission.Training,0,0,20,1.0,True,-1.0956
+Flight Plan.IFR,Qualification.Flight Crew.Private,0,0,20,1.0,True,-0.9943
+Flight Plan.IFR,Mission.Photo Shoot / Video,0,0,20,1.0,True,-0.9818
+Flight Plan.IFR,Aircraft Operator.Commercial Operator (UAS),0,0,20,1.0,True,-0.9853
+Flight Plan.IFR,Aircraft Operator.Recreational / Hobbyist (UAS),0,0,20,1.0,True,-0.9787
+Flight Plan.IFR,Mission.Test Flight / Demonstration,0,0,20,1.0,True,-0.9747
+Flight Plan.IFR,Aircraft Operator.Government,0,0,20,1.0,True,-0.9556
+Flight Plan.IFR,Function.Instructor,0,0,20,1.0,True,-0.9668
+Flight Plan.IFR,Airspace.Class G,0,0,20,1.0,True,-0.9429
+Flight Plan.IFR,Qualification.Flight Crew.Commercial,0,0,20,1.0,True,-0.9357
+Flight Plan.IFR,Qualification.Flight Attendant.Current,0,0,20,1.0,True,-0.9102
+Flight Plan.IFR,Flight Phase.Landing,0,0,20,1.0,True,-0.9444
+Flight Plan.IFR,Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.8856
+Flight Plan.IFR,Function.Remote PIC (UAS),0,0,20,1.0,True,-0.8721
+Flight Plan.IFR,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.8956
+Flight Plan.IFR,Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.8744
+Flight Plan.IFR,Function.Technician,0,0,20,1.0,True,-0.8838
+Flight Plan.IFR,Flight Phase.Takeoff / Launch,0,0,20,1.0,True,-0.878
+Flight Plan.IFR,Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.8578
+Flight Plan.IFR,Result.Aircraft.Aircraft Damaged,0,3,20,1.0,True,-0.8701
+Flight Plan.IFR,Anomaly.Ground Excursion.Runway,0,2,20,1.0,True,-0.8165
+Flight Plan.IFR,Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.849
+Flight Plan.IFR,Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.835
+Flight Plan.IFR,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.8608
+Flight Plan.IFR,Aircraft Operator.Fractional,0,0,20,1.0,True,-0.8253
+Flight Plan.IFR,Function.Ramp,0,0,20,1.0,True,-0.8304
+Flight Plan.IFR,Flight Conditions.Marginal,0,0,20,1.0,True,-0.8026
+Flight Plan.IFR,Mission.Ferry / Re-Positioning,0,0,20,1.0,True,-0.7983
+Flight Plan.IFR,Light.Dusk,0,0,20,1.0,True,-0.7943
+Flight Plan.IFR,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,20,1.0,True,-0.8105
+Flight Plan.IFR,Weather Elements / Visibility.Thunderstorm,0,0,20,1.0,True,-0.8008
+Flight Plan.IFR,Function.Local,0,0,20,1.0,True,-0.7622
+Flight Plan.IFR,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,0,2,20,1.0,True,-0.7719
+Flight Plan.IFR,Route In Use.Visual Approach,0,0,20,1.0,True,-0.8164
+Flight Plan.IFR,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,20,1.0,True,-0.7453
+Flight Plan.IFR,Human Factors.Training / Qualification,0,1,20,1.0,True,-0.7983
+Flight Plan.IFR,Mission.Cargo / Freight / Delivery,0,0,20,1.0,True,-0.7246
+Flight Plan.IFR,Contributing Factors / Situations.Company Policy,0,1,20,1.0,True,-0.7444
+Flight Plan.IFR,Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.748
+Flight Plan.IFR,Contributing Factors / Situations.Airport,0,1,20,1.0,True,-0.6606
+Flight Plan.IFR,Contributing Factors / Situations.Equipment / Tooling,0,1,20,1.0,True,-0.7578
+Flight Plan.IFR,Problem.Improperly Operated,0,1,20,1.0,True,-0.7474
+Flight Plan.IFR,Qualification.Flight Crew.Flight Instructor,0,0,20,1.0,True,-0.758
+Flight Plan.IFR,Aircraft Operator.Air Taxi,0,0,20,1.0,True,-0.7043
+Flight Plan.IFR,Flight Conditions.Mixed,0,0,20,1.0,True,-0.7387
+Flight Plan.IFR,Weather Elements / Visibility.Icing,0,0,20,1.0,True,-0.7312
+Flight Plan.IFR,Aircraft Operator.Corporate,0,0,20,1.0,True,-0.6863
+Flight Plan.IFR,Airspace.Class B,0,0,20,1.0,True,-0.6419
+Flight Plan.IFR,Function.Single Pilot,0,0,20,1.0,True,-0.6798
+Flight Plan.IFR,Function.Flight Attendant (On Duty),0,0,20,1.0,True,-0.6943
+Flight Plan.IFR,Weather Elements / Visibility.Turbulence,0,0,20,1.0,True,-0.654
+Flight Plan.IFR,Anomaly.Ground Event / Encounter.Object,0,2,20,1.0,True,-0.724
+Flight Plan.IFR,Weather Elements / Visibility.Rain,0,0,20,1.0,True,-0.7042
+Flight Plan.IFR,Anomaly.Airspace Violation.All Types,0,2,20,1.0,True,-0.6726
+Flight Plan.IFR,Aircraft Operator.Personal,0,0,20,1.0,True,-0.7747
+Flight Plan.IFR,Anomaly.Ground Incursion.Runway,0,2,20,1.0,True,-0.6384
+Flight Plan.IFR,Flight Phase.Parked,0,0,20,1.0,True,-0.6998
+Flight Plan.IFR,Result.Flight Crew.Exited Penetrated Airspace,0,3,20,1.0,True,-0.6772
+Flight Plan.IFR,Result.General.Release Refused / Aircraft Not Accepted,0,3,20,1.0,True,-0.6629
+Flight Plan.IFR,Result.General.Evacuated,0,3,20,1.0,True,-0.6863
+Flight Plan.IFR,Mission.Personal,0,0,20,1.0,True,-0.6469
+Flight Plan.IFR,Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,20,1.0,True,-0.6448
+Flight Plan.IFR,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,20,1.0,True,-0.6491
+Flight Plan.IFR,Airspace.Class C,0,0,20,1.0,True,-0.5891
+Flight Plan.IFR,Airspace.Class D,0,0,20,1.0,True,-0.659
+Flight Plan.IFR,Flight Phase.Climb,0,0,20,1.0,True,-0.5595
+Flight Plan.IFR,Human Factors.Fatigue,0,1,20,1.0,True,-0.5988
+Flight Plan.IFR,Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.6583
+Flight Plan.IFR,Result.Flight Crew.Inflight Shutdown,0,3,20,1.0,True,-0.5747
+Flight Plan.IFR,Anomaly.Ground Incursion.Taxiway,0,2,20,1.0,True,-0.612
+Flight Plan.IFR,Result.Flight Crew.Rejected Takeoff,0,3,20,1.0,True,-0.59
+Flight Plan.IFR,Flight Phase.Final Approach,0,0,20,1.0,True,-0.5079
+Flight Plan.IFR,"Anomaly.Conflict.Ground Conflict, Critical",0,2,20,1.0,True,-0.5941
+Flight Plan.IFR,Result.Flight Crew.Regained Aircraft Control,0,3,20,1.0,True,-0.5454
+Flight Plan.IFR,Flight Phase.Taxi,0,0,20,1.0,True,-0.5855
+Flight Plan.IFR,Anomaly.Inflight Event / Encounter.Unstabilized Approach,0,2,20,1.0,True,-0.5365
+Flight Plan.IFR,Contributing Factors / Situations.Weather,0,1,20,1.0,True,-0.5695
+Flight Plan.IFR,Human Factors.Physiological - Other,0,1,20,1.0,True,-0.5753
+Flight Plan.IFR,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,20,1.0,True,-0.519
+Flight Plan.IFR,Function.Approach,0,0,20,1.0,True,-0.4923
+Flight Plan.IFR,Anomaly.Deviation - Speed.All Types,0,2,20,1.0,True,-0.559
+Flight Plan.IFR,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,20,1.0,True,-0.5576
+Flight Plan.IFR,Contributing Factors / Situations.Software and Automation,0,1,20,1.0,True,-0.4951
+Flight Plan.IFR,Flight Phase.Initial Climb,0,0,20,1.0,True,-0.5138
+Flight Plan.IFR,Result.Flight Crew.FLC Overrode Automation,0,3,20,1.0,True,-0.5203
+Flight Plan.IFR,Result.Flight Crew.Landed As Precaution,0,3,20,1.0,True,-0.413
+Flight Plan.IFR,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,0,2,20,1.0,True,-0.5009
+Flight Plan.IFR,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,20,1.0,True,-0.5258
+Flight Plan.IFR,Light.Night,0,0,20,1.0,True,-0.5359
+Flight Plan.IFR,Contributing Factors / Situations.Environment - Non Weather Related,0,1,20,1.0,True,-0.5379
+Flight Plan.IFR,Route In Use.Direct,0,0,20,1.0,True,-0.6282
+Flight Plan.IFR,Function.Enroute,0,0,20,1.0,True,-0.4768
+Flight Plan.IFR,Flight Phase.Initial Approach,0,0,20,1.0,True,-0.5048
+Flight Plan.IFR,Result.Flight Crew.Returned To Gate,0,3,20,1.0,True,-0.5258
+Flight Plan.IFR,Result.Flight Crew.Executed Go Around / Missed Approach,0,3,20,1.0,True,-0.4617
+Flight Plan.IFR,Function.First Officer,0,0,20,1.0,True,-0.4225
+Flight Plan.IFR,Anomaly.Deviation / Discrepancy - Procedural.FAR,0,2,20,1.0,True,-0.5947
+Flight Plan.IFR,Result.Flight Crew.Diverted,0,3,20,1.0,True,-0.2986
+Flight Plan.IFR,Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,20,1.0,True,-0.4609
+Flight Plan.IFR,Result.Aircraft.Equipment Problem Dissipated,0,3,20,1.0,True,-0.5021
+Flight Plan.IFR,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.4948
+Flight Plan.IFR,Flight Phase.Descent,0,0,20,1.0,True,-0.4491
+Flight Plan.IFR,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,20,1.0,True,-0.4865
+Flight Plan.IFR,Airspace.Class A,0,0,20,1.0,True,-0.3677
+Flight Plan.IFR,Anomaly.Aircraft Equipment.Less Severe,0,2,20,1.0,True,-0.347
+Flight Plan.IFR,Result.Flight Crew.Returned To Departure Airport,0,3,20,1.0,True,-0.464
+Flight Plan.IFR,Problem.Failed,0,1,20,1.0,True,-0.4627
+Flight Plan.IFR,Anomaly.Aircraft Equipment.Critical,0,2,20,1.0,True,-0.5071
+Flight Plan.IFR,Qualification.Air Traffic Control.Fully Certified,0,0,20,1.0,True,-0.2652
+Flight Plan.IFR,Flight Conditions.IMC,0,0,20,1.0,True,-0.3881
+Flight Plan.IFR,Contributing Factors / Situations.Chart Or Publication,0,1,20,1.0,True,-0.2697
+Flight Plan.IFR,Result.Flight Crew.FLC Complied With Automation / Advisory,0,3,20,1.0,True,-0.2679
+Flight Plan.IFR,Human Factors.Human-Machine Interface,0,1,20,1.0,True,-0.3569
+Flight Plan.IFR,Function.Pilot Not Flying,0,0,20,1.0,True,-0.4087
+Flight Plan.IFR,Result.Flight Crew.Took Evasive Action,0,3,20,1.0,True,-0.4129
+Flight Plan.IFR,Anomaly.Inflight Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.2179
+Flight Plan.IFR,Qualification.Flight Crew.Instrument,0,0,20,1.0,True,0.2409
+Flight Plan.IFR,Contributing Factors / Situations.Airspace Structure,0,1,20,1.0,True,-0.2715
+Flight Plan.IFR,Result.Flight Crew.Returned To Clearance,0,3,20,1.0,True,-0.1974
+Flight Plan.IFR,Result.Flight Crew.Landed In Emergency Condition,0,3,20,1.0,True,-0.3607
+Flight Plan.IFR,Result.General.Maintenance Action,0,3,20,1.0,True,-0.2466
+Flight Plan.IFR,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,0,2,20,1.0,True,-0.2297
+Flight Plan.IFR,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,0,2,20,1.0,True,-0.1417
+Mission.Passenger,Aircraft Operator.Air Carrier,0,0,20,1.0,True,1.1482
+Mission.Passenger,Aircraft Operator.Personal,0,0,20,1.0,True,-1.1662
+Mission.Passenger,Aircraft Operator.FBO,0,0,20,1.0,True,-1.0042
+Mission.Passenger,Qualification.Flight Crew.Private,0,0,20,1.0,True,-0.8784
+Mission.Passenger,Flight Plan.VFR,0,0,20,1.0,True,-0.8545
+Mission.Passenger,Aircraft Operator.Government,0,0,20,1.0,True,-0.831
+Mission.Passenger,Aircraft Operator.Commercial Operator (UAS),0,0,20,1.0,True,-0.8179
+Mission.Passenger,Aircraft Operator.Recreational / Hobbyist (UAS),0,0,20,1.0,True,-0.8154
+Mission.Passenger,Function.Instructor,0,0,20,1.0,True,-0.7868
+Mission.Passenger,Qualification.Flight Crew.Remote Pilot (UAS),0,0,20,1.0,True,-0.7581
+Mission.Passenger,Qualification.Flight Crew.Student,0,0,20,1.0,True,-0.7518
+Mission.Passenger,Qualification.Flight Crew.Commercial,0,0,20,1.0,True,-0.7253
+Mission.Passenger,Aircraft Operator.Fractional,0,0,20,1.0,True,-0.6714
+Mission.Passenger,Aircraft Operator.Corporate,0,0,20,1.0,True,-0.7372
+Mission.Passenger,Airspace.Class E,0,0,20,1.0,True,-0.5632
+Mission.Passenger,Function.Single Pilot,0,0,20,1.0,True,-0.6607
+Mission.Passenger,Qualification.Flight Crew.Flight Instructor,0,0,20,1.0,True,-0.6397
+Mission.Passenger,Aircraft Operator.Air Taxi,0,0,20,1.0,True,-0.569
+Mission.Passenger,Route In Use.Direct,0,0,20,1.0,True,-0.6408
+Mission.Passenger,Qualification.Air Traffic Control.Fully Certified,0,0,20,1.0,True,-0.5741
+Mission.Passenger,Light.Dusk,0,0,20,1.0,True,-0.5548
+Mission.Passenger,Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.606
+Mission.Passenger,Airspace.Class G,0,0,20,1.0,True,-0.5818
+Mission.Passenger,Weather Elements / Visibility.Turbulence,0,0,20,1.0,True,-0.515
+Mission.Passenger,Flight Plan.IFR,0,0,20,1.0,True,0.5182
+Mission.Passenger,Function.Remote PIC (UAS),0,0,20,1.0,True,-0.5736
+Mission.Passenger,Qualification.Maintenance.Powerplant,0,0,20,1.0,True,-0.5108
+Mission.Passenger,Airspace.Class D,0,0,20,1.0,True,-0.5602
+Mission.Passenger,Qualification.Maintenance.Airframe,0,0,20,1.0,True,-0.5054
+Mission.Passenger,Flight Conditions.Mixed,0,0,20,1.0,True,-0.5153
+Mission.Passenger,Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.4904
+Mission.Passenger,Qualification.Flight Attendant.Current,0,0,20,1.0,True,-0.4984
+Mission.Passenger,Flight Conditions.Marginal,0,0,20,1.0,True,-0.4894
+Mission.Passenger,Flight Conditions.IMC,0,0,20,1.0,True,-0.4005
+Mission.Passenger,Route In Use.Vectors,0,0,20,1.0,True,-0.4682
+Mission.Passenger,Flight Phase.Landing,0,0,20,1.0,True,-0.4789
+Mission.Passenger,Function.Enroute,0,0,20,1.0,True,-0.5234
+Mission.Passenger,Function.Approach,0,0,20,1.0,True,-0.4419
+Mission.Passenger,Weather Elements / Visibility.Rain,0,0,20,1.0,True,-0.4571
+Mission.Passenger,Weather Elements / Visibility.Icing,0,0,20,1.0,True,-0.4613
+Mission.Passenger,Function.Local,0,0,20,1.0,True,-0.4808
+Mission.Passenger,Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.459
+Mission.Passenger,Light.Night,0,0,20,1.0,True,-0.4065
+Mission.Passenger,Anomaly.Ground Excursion.Runway,0,2,20,1.0,True,-0.4012
+Mission.Passenger,Weather Elements / Visibility.Thunderstorm,0,0,20,1.0,True,-0.4432
+Mission.Passenger,Human Factors.Training / Qualification,0,1,20,1.0,True,-0.3643
+Mission.Passenger,Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.4619
+Mission.Passenger,Route In Use.Visual Approach,0,0,20,1.0,True,-0.4631
+Mission.Passenger,Flight Phase.Cruise,0,0,20,1.0,True,-0.4928
+Mission.Passenger,Anomaly.Airspace Violation.All Types,0,2,20,1.0,True,-0.3674
+Mission.Passenger,Contributing Factors / Situations.Equipment / Tooling,0,1,20,1.0,True,-0.4557
+Mission.Passenger,Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.4202
+Mission.Passenger,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,20,1.0,True,-0.4394
+Mission.Passenger,Problem.Improperly Operated,0,1,20,1.0,True,-0.309
+Mission.Passenger,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.3839
+Mission.Passenger,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,20,1.0,True,-0.3467
+Mission.Passenger,Flight Phase.Initial Climb,0,0,20,1.0,True,-0.4016
+Mission.Passenger,Contributing Factors / Situations.Environment - Non Weather Related,0,1,20,1.0,True,-0.3149
+Mission.Passenger,Function.Technician,0,0,20,1.0,True,-0.3299
+Mission.Passenger,Flight Phase.Takeoff / Launch,0,0,20,1.0,True,-0.3468
+Mission.Passenger,Airspace.Class C,0,0,20,1.0,True,-0.3704
+Mission.Passenger,Flight Phase.Descent,0,0,20,1.0,True,-0.355
+Mission.Passenger,Contributing Factors / Situations.Airspace Structure,0,1,20,1.0,True,-0.3197
+Mission.Passenger,Contributing Factors / Situations.Software and Automation,0,1,20,1.0,True,-0.3766
+Mission.Passenger,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,0,2,20,1.0,True,-0.2995
+Mission.Passenger,Flight Phase.Final Approach,0,0,20,1.0,True,-0.288
+Mission.Passenger,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.2733
+Mission.Passenger,Anomaly.Ground Event / Encounter.Object,0,2,20,1.0,True,-0.3158
+Mission.Passenger,Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.3478
+Mission.Passenger,Flight Phase.Initial Approach,0,0,20,1.0,True,-0.2673
+Mission.Passenger,Human Factors.Fatigue,0,1,20,1.0,True,-0.2759
+Mission.Passenger,Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,20,1.0,True,-0.3035
+Mission.Passenger,Anomaly.Ground Incursion.Runway,0,2,20,1.0,True,-0.2564
+Mission.Passenger,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,20,1.0,True,-0.2327
+Mission.Passenger,Human Factors.Distraction,0,1,20,1.0,True,-0.1545
+Mission.Passenger,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,0,2,20,1.0,True,-0.2119
+Mission.Passenger,Anomaly.Aircraft Equipment.Less Severe,0,2,20,1.0,True,-0.3366
+Mission.Passenger,Result.Flight Crew.Exited Penetrated Airspace,0,3,20,1.0,True,-0.2468
+Mission.Passenger,Result.Flight Crew.Landed As Precaution,0,3,20,1.0,True,-0.2227
+Mission.Passenger,Result.General.Evacuated,0,3,20,1.0,True,-0.2276
+Mission.Passenger,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,20,1.0,True,-0.2034
+Mission.Passenger,Function.Flight Attendant (On Duty),0,0,20,1.0,True,-0.2679
+Mission.Passenger,Contributing Factors / Situations.Weather,0,1,20,1.0,True,-0.2114
+Mission.Passenger,Result.Flight Crew.Regained Aircraft Control,0,3,20,1.0,True,-0.0984
+Mission.Passenger,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,20,1.0,True,-0.2155
+Mission.Passenger,Result.Aircraft.Aircraft Damaged,0,3,20,1.0,True,-0.1335
+Mission.Passenger,Contributing Factors / Situations.Company Policy,0,1,20,1.0,True,-0.2915
+Mission.Passenger,Human Factors.Physiological - Other,0,1,20,1.0,True,-0.2155
+Mission.Passenger,Anomaly.Deviation - Altitude.Overshoot,0,2,20,1.0,True,-0.1836
+Mission.Passenger,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,20,1.0,True,-0.186
+Mission.Passenger,Anomaly.Deviation - Track / Heading.All Types,0,2,20,1.0,True,-0.1591
+Mission.Passenger,Anomaly.Deviation - Speed.All Types,0,2,20,1.0,True,-0.1366
+Mission.Passenger,Flight Phase.Climb,0,0,20,1.0,True,-0.1071
+Mission.Passenger,Result.Flight Crew.FLC Overrode Automation,0,3,20,1.0,True,-0.1543
+Mission.Passenger,Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.2064
+Mission.Passenger,Anomaly.Ground Incursion.Taxiway,0,2,20,1.0,True,-0.2322
+Mission.Passenger,Result.Flight Crew.Executed Go Around / Missed Approach,0,3,20,1.0,True,-0.0793
+Mission.Passenger,Result.Flight Crew.Rejected Takeoff,0,3,20,1.0,True,-0.1246
+Mission.Passenger,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,20,1.0,True,-0.1407
+Mission.Passenger,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.1826
+Mission.Passenger,Result.General.Release Refused / Aircraft Not Accepted,0,3,20,1.0,True,-0.1266
+Mission.Passenger,Result.Aircraft.Equipment Problem Dissipated,0,3,20,1.0,True,-0.1333
+Mission.Passenger,Contributing Factors / Situations.Airport,0,1,20,1.0,True,-0.1978
+Mission.Passenger,Airspace.Class A,0,0,20,1.0,True,-0.2216
+Mission.Passenger,Result.Flight Crew.Inflight Shutdown,0,3,20,1.0,True,-0.2058
+Mission.Passenger,Contributing Factors / Situations.Chart Or Publication,0,1,20,1.0,True,-0.1388
+Mission.Passenger,Anomaly.Inflight Event / Encounter.Unstabilized Approach,0,2,20,1.0,True,-0.1371
+Mission.Passenger,Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,20,1.0,True,-0.0743
+Mission.Passenger,Human Factors.Human-Machine Interface,0,1,20,1.0,True,-0.1323
+Mission.Passenger,Function.Ramp,0,0,20,1.0,True,-0.1473
+Mission.Passenger,Result.Air Traffic Control.Issued Advisory / Alert,0,3,20,1.0,True,-0.1157
+Mission.Passenger,"Anomaly.Conflict.Ground Conflict, Critical",0,2,20,1.0,True,-0.0306
+Mission.Personal,Aircraft Operator.Personal,0,0,20,1.0,True,1.19
+Mission.Personal,Function.Single Pilot,0,0,20,1.0,True,0.5609
+Mission.Personal,Function.Instructor,0,0,20,1.0,True,-0.5244
+Flight Phase.Cruise,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.3838
+Flight Phase.Cruise,Route In Use.Visual Approach,0,0,20,1.0,True,-0.3327
+Problem.Failed,Contributing Factors / Situations.Aircraft,1,1,20,1.0,True,1.3777
+Problem.Malfunctioning,Contributing Factors / Situations.Aircraft,1,1,20,1.0,True,1.8189
+Problem.Malfunctioning,Contributing Factors / Situations.Airport,1,1,20,1.0,True,-0.6998
+Problem.Malfunctioning,Anomaly.Aircraft Equipment.Critical,1,2,20,1.0,True,0.5783
+Problem.Malfunctioning,Contributing Factors / Situations.Chart Or Publication,1,1,20,1.0,True,-0.592
+Problem.Malfunctioning,Contributing Factors / Situations.Weather,1,1,20,1.0,True,-0.5471
+Problem.Malfunctioning,Contributing Factors / Situations.Procedure,1,1,20,1.0,True,-0.3823
+Problem.Malfunctioning,Contributing Factors / Situations.Environment - Non Weather Related,1,1,20,1.0,True,-0.1633
+Problem.Malfunctioning,Contributing Factors / Situations.Company Policy,1,1,20,1.0,True,-0.2053
+Problem.Malfunctioning,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,1,2,20,1.0,True,-0.2536
+Problem.Malfunctioning,Contributing Factors / Situations.Airspace Structure,1,1,20,1.0,True,-0.2415
+Problem.Malfunctioning,Anomaly.Inflight Event / Encounter.CFTT / CFIT,1,2,20,1.0,True,-0.1386
+Problem.Malfunctioning,Contributing Factors / Situations.Equipment / Tooling,1,1,20,1.0,True,-0.1801
+Problem.Malfunctioning,"Anomaly.Conflict.Ground Conflict, Critical",1,2,20,1.0,True,-0.1314
+Human Factors.Situational Awareness,Contributing Factors / Situations.Human Factors,1,1,20,1.0,True,1.116
+Human Factors.Situational Awareness,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,1,2,20,1.0,True,-1.1159
+Human Factors.Situational Awareness,Result.Flight Crew.Overcame Equipment Problem,1,3,20,1.0,True,-0.6318
+Human Factors.Situational Awareness,Contributing Factors / Situations.Aircraft,1,1,20,1.0,True,-0.5542
+Human Factors.Situational Awareness,Result.General.Flight Cancelled / Delayed,1,3,20,1.0,True,-0.5864
+Human Factors.Situational Awareness,Contributing Factors / Situations.Equipment / Tooling,1,1,20,1.0,True,-0.5286
+Human Factors.Situational Awareness,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,1,2,20,1.0,True,-0.4595
+Human Factors.Situational Awareness,Contributing Factors / Situations.Company Policy,1,1,20,1.0,True,-0.4982
+Human Factors.Situational Awareness,Result.General.Maintenance Action,1,3,20,1.0,True,-0.4163
+Human Factors.Situational Awareness,Result.Flight Crew.Landed In Emergency Condition,1,3,20,1.0,True,-0.2884
+Human Factors.Situational Awareness,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,1,2,20,1.0,True,-0.3354
+Human Factors.Situational Awareness,Result.Flight Crew.Landed As Precaution,1,3,20,1.0,True,-0.4156
+Human Factors.Situational Awareness,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,1,1,20,1.0,True,-0.2179
+Human Factors.Situational Awareness,Anomaly.Aircraft Equipment.Critical,1,2,20,1.0,True,-0.179
+Human Factors.Situational Awareness,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,1,2,20,1.0,True,-0.2835
+Human Factors.Situational Awareness,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,1,2,20,1.0,True,-0.2745
+Human Factors.Situational Awareness,Result.Flight Crew.Returned To Gate,1,3,20,1.0,True,-0.2426
+Human Factors.Situational Awareness,Result.General.Release Refused / Aircraft Not Accepted,1,3,20,1.0,True,-0.2269
+Human Factors.Situational Awareness,Result.Flight Crew.Inflight Shutdown,1,3,20,1.0,True,-0.1552
+Human Factors.Situational Awareness,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,1,2,20,1.0,True,-0.262
+Human Factors.Situational Awareness,Result.Flight Crew.Returned To Departure Airport,1,3,20,1.0,True,-0.1523
+Human Factors.Situational Awareness,Anomaly.Ground Incursion.Runway,1,2,20,1.0,True,-0.154
+Human Factors.Situational Awareness,Problem.Failed,1,1,20,1.0,True,-0.1596
+Human Factors.Situational Awareness,Anomaly.Inflight Event / Encounter.Fuel Issue,1,2,20,1.0,True,-0.1612
+Human Factors.Situational Awareness,Result.Flight Crew.Diverted,1,3,20,1.0,True,-0.1788
+Human Factors.Situational Awareness,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,1,2,20,1.0,True,-0.1357
+Human Factors.Situational Awareness,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,1,2,20,1.0,True,-0.1308
+Human Factors.Situational Awareness,Anomaly.Deviation - Speed.All Types,1,2,20,1.0,True,-0.106
+Human Factors.Situational Awareness,Result.Flight Crew.Rejected Takeoff,1,3,20,1.0,True,-0.1488
+Human Factors.Situational Awareness,Anomaly.Ground Incursion.Taxiway,1,2,20,1.0,True,-0.0729
+Human Factors.Troubleshooting,Problem.Malfunctioning,1,1,20,1.0,True,0.3929
+Human Factors.Troubleshooting,Anomaly.Inflight Event / Encounter.CFTT / CFIT,1,2,20,1.0,True,-0.0646
+Human Factors.Workload,Result.General.Maintenance Action,1,3,20,1.0,True,-0.2637
+Contributing Factors / Situations.Aircraft,Anomaly.Aircraft Equipment.Critical,1,2,20,1.0,True,1.5007
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,1,2,20,1.0,True,-1.249
+Contributing Factors / Situations.Aircraft,Anomaly.Inflight Event / Encounter.CFTT / CFIT,1,2,20,1.0,True,-1.1802
+Contributing Factors / Situations.Aircraft,"Anomaly.Conflict.Ground Conflict, Critical",1,2,20,1.0,True,-1.1397
+Contributing Factors / Situations.Aircraft,Anomaly.ATC Issue.All Types,1,2,20,1.0,True,-0.9892
+Contributing Factors / Situations.Aircraft,Anomaly.Ground Event / Encounter.Ground Equipment Issue,1,2,20,1.0,True,-1.0013
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation - Altitude.Overshoot,1,2,20,1.0,True,-1.0156
+Contributing Factors / Situations.Aircraft,Anomaly.Inflight Event / Encounter.Unstabilized Approach,1,2,20,1.0,True,-1.0012
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation - Speed.All Types,1,2,20,1.0,True,-0.9682
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),1,2,20,1.0,True,-0.9611
+Contributing Factors / Situations.Aircraft,Anomaly.Ground Incursion.Taxiway,1,2,20,1.0,True,-0.9384
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Became Reoriented,1,3,20,1.0,True,-0.885
+Contributing Factors / Situations.Aircraft,Anomaly.Ground Event / Encounter.Weather / Turbulence,1,2,20,1.0,True,-0.9427
+Contributing Factors / Situations.Aircraft,Anomaly.Airspace Violation.All Types,1,2,20,1.0,True,-0.9286
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation / Discrepancy - Procedural.FAR,1,2,20,1.0,True,-0.8881
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,1,2,20,1.0,True,-0.9249
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,1,2,20,1.0,True,-0.8836
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,1,2,20,1.0,True,-0.8861
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Took Evasive Action,1,3,20,1.0,True,-0.8906
+Contributing Factors / Situations.Aircraft,Anomaly.Ground Incursion.Runway,1,2,20,1.0,True,-0.8744
+Contributing Factors / Situations.Aircraft,Human Factors.Communication Breakdown,1,1,20,1.0,True,-0.8932
+Contributing Factors / Situations.Aircraft,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,1,2,20,1.0,True,-0.895
+Contributing Factors / Situations.Aircraft,Anomaly.Ground Event / Encounter.Object,1,2,20,1.0,True,-0.8576
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation - Track / Heading.All Types,1,2,20,1.0,True,-0.866
+Contributing Factors / Situations.Aircraft,Anomaly.Ground Excursion.Runway,1,2,20,1.0,True,-0.8754
+Contributing Factors / Situations.Aircraft,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,1,2,20,1.0,True,-0.8301
+Contributing Factors / Situations.Aircraft,Anomaly.Inflight Event / Encounter.Weather / Turbulence,1,2,20,1.0,True,-0.8769
+Contributing Factors / Situations.Aircraft,Human Factors.Confusion,1,1,20,1.0,True,-0.8154
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Returned To Clearance,1,3,20,1.0,True,-0.7533
+Contributing Factors / Situations.Aircraft,Human Factors.Fatigue,1,1,20,1.0,True,-0.7846
+Contributing Factors / Situations.Aircraft,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,1,2,20,1.0,True,-0.7736
+Contributing Factors / Situations.Aircraft,Result.Air Traffic Control.Issued Advisory / Alert,1,3,20,1.0,True,-0.7461
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Exited Penetrated Airspace,1,3,20,1.0,True,-0.6887
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Returned To Gate,1,3,20,1.0,True,-0.6396
+Contributing Factors / Situations.Aircraft,Human Factors.Training / Qualification,1,1,20,1.0,True,-0.7184
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,1,2,20,1.0,True,-0.6541
+Contributing Factors / Situations.Aircraft,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,1,2,20,1.0,True,-0.7286
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,1,2,20,1.0,True,-0.6004
+Contributing Factors / Situations.Aircraft,Result.Air Traffic Control.Issued New Clearance,1,3,20,1.0,True,-0.5568
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Executed Go Around / Missed Approach,1,3,20,1.0,True,-0.6769
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Regained Aircraft Control,1,3,20,1.0,True,-0.6821
+Contributing Factors / Situations.Aircraft,Result.General.Release Refused / Aircraft Not Accepted,1,3,20,1.0,True,-0.5896
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Rejected Takeoff,1,3,20,1.0,True,-0.5867
+Contributing Factors / Situations.Aircraft,Human Factors.Physiological - Other,1,1,20,1.0,True,-0.6839
+Contributing Factors / Situations.Aircraft,Result.General.Evacuated,1,3,20,1.0,True,-0.6246
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.FLC Overrode Automation,1,3,20,1.0,True,-0.5256
+Contributing Factors / Situations.Aircraft,Human Factors.Distraction,1,1,20,1.0,True,-0.5568
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Inflight Shutdown,1,3,20,1.0,True,-0.5724
+Contributing Factors / Situations.Aircraft,Result.Aircraft.Equipment Problem Dissipated,1,3,20,1.0,True,-0.492
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.FLC Complied With Automation / Advisory,1,3,20,1.0,True,-0.4576
+Contributing Factors / Situations.Aircraft,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,1,2,20,1.0,True,-0.4221
+Contributing Factors / Situations.Aircraft,Human Factors.Human-Machine Interface,1,1,20,1.0,True,-0.5179
+Contributing Factors / Situations.Aircraft,Anomaly.Inflight Event / Encounter.Fuel Issue,1,2,20,1.0,True,-0.486
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation / Discrepancy - Procedural.Clearance,1,2,20,1.0,True,-0.3707
+Contributing Factors / Situations.Aircraft,Human Factors.Workload,1,1,20,1.0,True,-0.372
+Contributing Factors / Situations.Aircraft,Human Factors.Time Pressure,1,1,20,1.0,True,-0.3449
+Contributing Factors / Situations.Aircraft,Result.Aircraft.Aircraft Damaged,1,3,20,1.0,True,-0.3314
+Contributing Factors / Situations.Aircraft,Result.Flight Crew.Landed As Precaution,1,3,20,1.0,True,-0.2451
+Contributing Factors / Situations.Human Factors,Problem.Failed,1,1,20,1.0,True,-1.1988
+Contributing Factors / Situations.Human Factors,Anomaly.Ground Incursion.Taxiway,1,2,20,1.0,True,-1.0
+Contributing Factors / Situations.Human Factors,Human Factors.Physiological - Other,1,1,20,1.0,True,-1.0011
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation - Speed.All Types,1,2,20,1.0,True,-1.0051
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Diverted,1,3,20,1.0,True,-1.0212
+Contributing Factors / Situations.Human Factors,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,1,2,20,1.0,True,-0.9911
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Landed In Emergency Condition,1,3,20,1.0,True,-1.0474
+Contributing Factors / Situations.Human Factors,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,1,2,20,1.0,True,-1.0249
+Contributing Factors / Situations.Human Factors,Anomaly.Ground Event / Encounter.Ground Equipment Issue,1,2,20,1.0,True,-1.0001
+Contributing Factors / Situations.Human Factors,Anomaly.Aircraft Equipment.Critical,1,2,20,1.0,True,-0.9671
+Contributing Factors / Situations.Human Factors,Human Factors.Fatigue,1,1,20,1.0,True,-0.951
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Returned To Departure Airport,1,3,20,1.0,True,-0.9862
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Inflight Shutdown,1,3,20,1.0,True,-0.9343
+Contributing Factors / Situations.Human Factors,Anomaly.Ground Incursion.Runway,1,2,20,1.0,True,-0.9545
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Requested ATC Assistance / Clarification,1,3,20,1.0,True,-0.9778
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,1,2,20,1.0,True,-0.9361
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,1,2,20,1.0,True,-0.9057
+Contributing Factors / Situations.Human Factors,Anomaly.Aircraft Equipment.Less Severe,1,2,20,1.0,True,-0.9466
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.FLC Overrode Automation,1,3,20,1.0,True,-0.9552
+Contributing Factors / Situations.Human Factors,Result.Aircraft.Equipment Problem Dissipated,1,3,20,1.0,True,-0.9244
+Contributing Factors / Situations.Human Factors,Anomaly.Inflight Event / Encounter.Fuel Issue,1,2,20,1.0,True,-0.9177
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,1,2,20,1.0,True,-0.9264
+Contributing Factors / Situations.Human Factors,Problem.Malfunctioning,1,1,20,1.0,True,-0.9629
+Contributing Factors / Situations.Human Factors,Anomaly.Ground Event / Encounter.Object,1,2,20,1.0,True,-0.8979
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Rejected Takeoff,1,3,20,1.0,True,-0.9236
+Contributing Factors / Situations.Human Factors,Anomaly.Inflight Event / Encounter.Unstabilized Approach,1,2,20,1.0,True,-0.8828
+Contributing Factors / Situations.Human Factors,Result.General.Release Refused / Aircraft Not Accepted,1,3,20,1.0,True,-0.8641
+Contributing Factors / Situations.Human Factors,Anomaly.Inflight Event / Encounter.Weather / Turbulence,1,2,20,1.0,True,-0.8628
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Exited Penetrated Airspace,1,3,20,1.0,True,-0.8576
+Contributing Factors / Situations.Human Factors,Anomaly.Ground Event / Encounter.Weather / Turbulence,1,2,20,1.0,True,-0.8738
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.FLC Complied With Automation / Advisory,1,3,20,1.0,True,-0.9108
+Contributing Factors / Situations.Human Factors,Result.General.Evacuated,1,3,20,1.0,True,-0.8328
+Contributing Factors / Situations.Human Factors,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,1,2,20,1.0,True,-0.8673
+Contributing Factors / Situations.Human Factors,Result.Air Traffic Control.Provided Assistance,1,3,20,1.0,True,-0.8652
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,1,2,20,1.0,True,-0.8705
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Returned To Gate,1,3,20,1.0,True,-0.8388
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Landed As Precaution,1,3,20,1.0,True,-0.8526
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation - Track / Heading.All Types,1,2,20,1.0,True,-0.761
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Executed Go Around / Missed Approach,1,3,20,1.0,True,-0.8202
+Contributing Factors / Situations.Human Factors,"Anomaly.Conflict.Ground Conflict, Critical",1,2,20,1.0,True,-0.781
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation - Altitude.Overshoot,1,2,20,1.0,True,-0.7395
+Contributing Factors / Situations.Human Factors,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,1,2,20,1.0,True,-0.8052
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,1,2,20,1.0,True,0.759
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Returned To Clearance,1,3,20,1.0,True,-0.7209
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,1,2,20,1.0,True,-0.5936
+Contributing Factors / Situations.Human Factors,Result.General.Flight Cancelled / Delayed,1,3,20,1.0,True,-0.6822
+Contributing Factors / Situations.Human Factors,Human Factors.Troubleshooting,1,1,20,1.0,True,-0.709
+Contributing Factors / Situations.Human Factors,Anomaly.Ground Excursion.Runway,1,2,20,1.0,True,-0.6132
+Contributing Factors / Situations.Human Factors,Result.Air Traffic Control.Issued Advisory / Alert,1,3,20,1.0,True,-0.632
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),1,2,20,1.0,True,-0.699
+Contributing Factors / Situations.Human Factors,Anomaly.Airspace Violation.All Types,1,2,20,1.0,True,-0.6661
+Contributing Factors / Situations.Human Factors,Human Factors.Distraction,1,1,20,1.0,True,-0.655
+Contributing Factors / Situations.Human Factors,Result.Aircraft.Aircraft Damaged,1,3,20,1.0,True,-0.5051
+Contributing Factors / Situations.Human Factors,Result.General.Maintenance Action,1,3,20,1.0,True,-0.593
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Overcame Equipment Problem,1,3,20,1.0,True,-0.5904
+Contributing Factors / Situations.Human Factors,Result.Air Traffic Control.Issued New Clearance,1,3,20,1.0,True,-0.458
+Contributing Factors / Situations.Human Factors,Human Factors.Human-Machine Interface,1,1,20,1.0,True,-0.5548
+Contributing Factors / Situations.Human Factors,Anomaly.ATC Issue.All Types,1,2,20,1.0,True,-0.3901
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Became Reoriented,1,3,20,1.0,True,-0.549
+Contributing Factors / Situations.Human Factors,Problem.Improperly Operated,1,1,20,1.0,True,-0.4892
+Contributing Factors / Situations.Human Factors,Human Factors.Workload,1,1,20,1.0,True,-0.4048
+Contributing Factors / Situations.Human Factors,Human Factors.Time Pressure,1,1,20,1.0,True,-0.4627
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Regained Aircraft Control,1,3,20,1.0,True,-0.4556
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation / Discrepancy - Procedural.Clearance,1,2,20,1.0,True,-0.3882
+Contributing Factors / Situations.Human Factors,Human Factors.Confusion,1,1,20,1.0,True,-0.4064
+Contributing Factors / Situations.Human Factors,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,1,2,20,1.0,True,-0.1709
+Contributing Factors / Situations.Human Factors,Result.Flight Crew.Took Evasive Action,1,3,20,1.0,True,-0.2841
+Contributing Factors / Situations.Procedure,Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,1,2,20,1.0,True,0.2508
+Contributing Factors / Situations.Weather,Anomaly.Inflight Event / Encounter.Weather / Turbulence,1,2,20,1.0,True,0.7368
+Function.Captain,Qualification.Flight Crew.Air Transport Pilot (ATP),0,0,20,1.0,True,1.4937
+Function.Captain,Qualification.Flight Crew.Multiengine,0,0,20,1.0,True,1.0465
+Function.Captain,Qualification.Flight Crew.Instrument,0,0,20,1.0,True,0.795
+Function.Captain,Qualification.Air Traffic Control.Fully Certified,0,0,20,1.0,True,-0.26
+Function.Captain,Qualification.Flight Crew.Private,0,0,20,1.0,True,-0.2246
+Function.Captain,Flight Plan.IFR,0,0,20,1.0,True,0.2326
+Function.Captain,Qualification.Flight Crew.Commercial,0,0,20,1.0,True,-0.2037
+Function.Captain,Qualification.Flight Attendant.Current,0,0,20,1.0,True,-0.1366
+Function.Captain,Qualification.Maintenance.Airframe,0,0,20,1.0,True,-0.1124
+Function.Captain,Qualification.Maintenance.Powerplant,0,0,20,1.0,True,-0.1116
+Function.Captain,Qualification.Flight Crew.Remote Pilot (UAS),0,0,20,1.0,True,-0.0537
+Function.Captain,Qualification.Flight Crew.Student,0,0,20,1.0,True,-0.0327
+Function.Instructor,Mission.Training,0,0,20,1.0,True,0.5008
+Function.Instructor,Qualification.Flight Crew.Flight Instructor,0,0,20,1.0,True,0.3992
+Function.Pilot Flying,Qualification.Flight Crew.Remote Pilot (UAS),0,0,20,1.0,True,-0.8738
+Function.Pilot Flying,Qualification.Air Traffic Control.Fully Certified,0,0,20,1.0,True,-0.8547
+Function.Pilot Flying,Qualification.Flight Attendant.Current,0,0,20,1.0,True,-0.7886
+Function.Pilot Flying,Qualification.Maintenance.Airframe,0,0,20,1.0,True,-0.7853
+Function.Pilot Flying,Qualification.Maintenance.Powerplant,0,0,20,1.0,True,-0.7792
+Function.Pilot Flying,Aircraft Operator.Commercial Operator (UAS),0,0,20,1.0,True,-0.641
+Function.Pilot Flying,Aircraft Operator.Recreational / Hobbyist (UAS),0,0,20,1.0,True,-0.5933
+Function.Pilot Flying,Qualification.Flight Crew.Instrument,0,0,20,1.0,True,0.5245
+Function.Pilot Flying,Flight Conditions.Marginal,0,0,20,1.0,True,-0.5798
+Function.Pilot Flying,Mission.Photo Shoot / Video,0,0,20,1.0,True,-0.5953
+Function.Pilot Flying,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,20,1.0,True,-0.4878
+Function.Pilot Flying,Qualification.Flight Crew.Student,0,0,20,1.0,True,-0.4735
+Function.Pilot Flying,Flight Conditions.Mixed,0,0,20,1.0,True,-0.5329
+Function.Pilot Flying,Aircraft Operator.Government,0,0,20,1.0,True,-0.4979
+Function.Pilot Flying,Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.4806
+Function.Pilot Flying,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.4507
+Function.Pilot Flying,Contributing Factors / Situations.Airspace Structure,0,1,20,1.0,True,-0.4323
+Function.Pilot Flying,Flight Phase.Takeoff / Launch,0,0,20,1.0,True,-0.365
+Function.Pilot Flying,Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.4413
+Function.Pilot Flying,Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.4505
+Function.Pilot Flying,Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.4336
+Function.Pilot Flying,Anomaly.Airspace Violation.All Types,0,2,20,1.0,True,-0.3384
+Function.Pilot Flying,Contributing Factors / Situations.Software and Automation,0,1,20,1.0,True,-0.3496
+Function.Pilot Flying,Contributing Factors / Situations.Chart Or Publication,0,1,20,1.0,True,-0.4106
+Function.Pilot Flying,Aircraft Operator.Corporate,0,0,20,1.0,True,-0.3633
+Function.Pilot Flying,Aircraft Operator.FBO,0,0,20,1.0,True,-0.3039
+Function.Pilot Flying,Route In Use.Vectors,0,0,20,1.0,True,-0.3836
+Function.Pilot Flying,Light.Dusk,0,0,20,1.0,True,-0.4062
+Function.Pilot Flying,Mission.Test Flight / Demonstration,0,0,20,1.0,True,-0.4244
+Function.Pilot Flying,Weather Elements / Visibility.Thunderstorm,0,0,20,1.0,True,-0.377
+Function.Pilot Flying,Flight Conditions.IMC,0,0,20,1.0,True,-0.3292
+Function.Pilot Flying,Flight Phase.Final Approach,0,0,20,1.0,True,-0.3481
+Function.Pilot Flying,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,20,1.0,True,-0.2806
+Function.Pilot Flying,Mission.Ferry / Re-Positioning,0,0,20,1.0,True,-0.3123
+Function.Pilot Flying,Airspace.Class C,0,0,20,1.0,True,-0.3596
+Function.Pilot Flying,Human Factors.Training / Qualification,0,1,20,1.0,True,-0.1927
+Function.Pilot Flying,Weather Elements / Visibility.Icing,0,0,20,1.0,True,-0.3669
+Function.Pilot Flying,Flight Phase.Descent,0,0,20,1.0,True,-0.2826
+Function.Pilot Flying,Mission.Training,0,0,20,1.0,True,-0.2895
+Function.Pilot Flying,Flight Phase.Initial Approach,0,0,20,1.0,True,-0.2653
+Function.Pilot Flying,Airspace.Class D,0,0,20,1.0,True,-0.228
+Function.Pilot Flying,Contributing Factors / Situations.Equipment / Tooling,0,1,20,1.0,True,-0.299
+Function.Pilot Flying,Aircraft Operator.Fractional,0,0,20,1.0,True,-0.306
+Function.Pilot Flying,Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.2909
+Function.Pilot Flying,Contributing Factors / Situations.Company Policy,0,1,20,1.0,True,-0.2552
+Function.Pilot Flying,Flight Phase.Initial Climb,0,0,20,1.0,True,-0.3056
+Function.Pilot Flying,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,20,1.0,True,-0.2446
+Function.Pilot Flying,Contributing Factors / Situations.Procedure,0,1,20,1.0,True,-0.2602
+Function.Pilot Flying,Airspace.Class G,0,0,20,1.0,True,-0.3007
+Function.Pilot Flying,Airspace.Class B,0,0,20,1.0,True,-0.2878
+Function.Pilot Flying,Anomaly.Deviation / Discrepancy - Procedural.FAR,0,2,20,1.0,True,-0.2294
+Function.Pilot Flying,Weather Elements / Visibility.Turbulence,0,0,20,1.0,True,-0.2376
+Function.Pilot Flying,Result.Flight Crew.Exited Penetrated Airspace,0,3,20,1.0,True,-0.1908
+Function.Pilot Flying,Light.Night,0,0,20,1.0,True,-0.2322
+Function.Pilot Flying,Result.Flight Crew.Landed As Precaution,0,3,20,1.0,True,-0.1252
+Function.Pilot Flying,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,20,1.0,True,-0.1263
+Function.Pilot Flying,Weather Elements / Visibility.Rain,0,0,20,1.0,True,-0.2366
+Function.Pilot Flying,Human Factors.Communication Breakdown,0,1,20,1.0,True,-0.204
+Function.Pilot Flying,Mission.Cargo / Freight / Delivery,0,0,20,1.0,True,-0.2348
+Function.Pilot Flying,Contributing Factors / Situations.Environment - Non Weather Related,0,1,20,1.0,True,-0.1772
+Function.Pilot Flying,Anomaly.Deviation - Altitude.Overshoot,0,2,20,1.0,True,-0.1558
+Function.Pilot Flying,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,20,1.0,True,-0.1634
+Function.Pilot Flying,Human Factors.Fatigue,0,1,20,1.0,True,-0.1563
+Function.Pilot Flying,Anomaly.Deviation / Discrepancy - Procedural.Clearance,0,2,20,1.0,True,-0.1689
+Function.Pilot Flying,Airspace.Class A,0,0,20,1.0,True,-0.2006
+Function.Pilot Flying,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,20,1.0,True,-0.1595
+Function.Pilot Flying,Anomaly.Deviation - Track / Heading.All Types,0,2,20,1.0,True,-0.2208
+Function.Pilot Flying,Qualification.Flight Crew.Flight Instructor,0,0,20,1.0,True,-0.1946
+Function.Pilot Flying,Human Factors.Physiological - Other,0,1,20,1.0,True,-0.1546
+Function.Pilot Flying,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,20,1.0,True,-0.1243
+Function.Pilot Flying,Result.Flight Crew.Rejected Takeoff,0,3,20,1.0,True,-0.1054
+Function.Pilot Flying,Anomaly.Aircraft Equipment.Less Severe,0,2,20,1.0,True,-0.1406
+Function.Pilot Flying,Problem.Improperly Operated,0,1,20,1.0,True,-0.1397
+Function.Pilot Flying,Anomaly.Ground Incursion.Runway,0,2,20,1.0,True,-0.1071
+Function.Pilot Flying,Anomaly.Ground Incursion.Taxiway,0,2,20,1.0,True,-0.0679
+Function.Pilot Flying,Flight Phase.Climb,0,0,20,1.0,True,-0.1974
+Function.Pilot Flying,Human Factors.Human-Machine Interface,0,1,20,1.0,True,-0.1439
+Function.Pilot Flying,Anomaly.Inflight Event / Encounter.CFTT / CFIT,0,2,20,1.0,True,-0.0946
+Function.Pilot Flying,Result.General.Release Refused / Aircraft Not Accepted,0,3,20,1.0,True,-0.0944
+Function.Pilot Flying,Result.Flight Crew.FLC Overrode Automation,0,3,20,1.0,True,-0.07
+Function.Pilot Flying,Aircraft Operator.Air Taxi,0,0,20,1.0,True,-0.1445
+Function.Pilot Not Flying,Qualification.Flight Crew.Instrument,0,0,20,1.0,True,0.4468
+Airspace.Class A,Flight Phase.Cruise,0,0,20,1.0,True,0.3588
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Became Reoriented,2,3,20,1.0,True,-0.79
+Anomaly.Aircraft Equipment.Critical,Result.Air Traffic Control.Issued Advisory / Alert,2,3,20,1.0,True,-0.7197
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Took Evasive Action,2,3,20,1.0,True,-0.6712
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Regained Aircraft Control,2,3,20,1.0,True,-0.6598
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Returned To Clearance,2,3,20,1.0,True,-0.6565
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.FLC Complied With Automation / Advisory,2,3,20,1.0,True,-0.4987
+Anomaly.Aircraft Equipment.Critical,Result.Aircraft.Equipment Problem Dissipated,2,3,20,1.0,True,-0.4525
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.FLC Overrode Automation,2,3,20,1.0,True,-0.5435
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Exited Penetrated Airspace,2,3,20,1.0,True,-0.3965
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Executed Go Around / Missed Approach,2,3,20,1.0,True,-0.413
+Anomaly.Aircraft Equipment.Critical,Result.General.Release Refused / Aircraft Not Accepted,2,3,20,1.0,True,-0.1313
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Returned To Gate,2,3,20,1.0,True,-0.1304
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Overcame Equipment Problem,2,3,20,1.0,True,-0.1233
+Anomaly.Aircraft Equipment.Critical,Result.General.Evacuated,2,3,20,1.0,True,-0.0964
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Rejected Takeoff,2,3,20,1.0,True,-0.1152
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Returned To Departure Airport,2,3,20,1.0,True,-0.5746
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Rejected Takeoff,2,3,20,1.0,True,-0.5927
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Landed As Precaution,2,3,20,1.0,True,-0.5135
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Returned To Gate,2,3,20,1.0,True,-0.5252
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Returned To Clearance,2,3,20,1.0,True,-0.4384
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Inflight Shutdown,2,3,20,1.0,True,-0.5665
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Landed In Emergency Condition,2,3,20,1.0,True,-0.612
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.General.Evacuated,2,3,20,1.0,True,-0.5178
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.FLC Overrode Automation,2,3,20,1.0,True,-0.5002
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Aircraft.Equipment Problem Dissipated,2,3,20,1.0,True,-0.5032
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Air Traffic Control.Provided Assistance,2,3,20,1.0,True,-0.4618
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Diverted,2,3,20,1.0,True,-0.5246
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Requested ATC Assistance / Clarification,2,3,20,1.0,True,-0.4724
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.FLC Complied With Automation / Advisory,2,3,20,1.0,True,-0.5015
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.General.Release Refused / Aircraft Not Accepted,2,3,20,1.0,True,-0.4589
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Took Evasive Action,2,3,20,1.0,True,-0.435
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Executed Go Around / Missed Approach,2,3,20,1.0,True,-0.4906
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Exited Penetrated Airspace,2,3,20,1.0,True,-0.3619
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Regained Aircraft Control,2,3,20,1.0,True,-0.4178
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Air Traffic Control.Issued New Clearance,2,3,20,1.0,True,-0.4182
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Air Traffic Control.Issued Advisory / Alert,2,3,20,1.0,True,-0.2793
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Became Reoriented,2,3,20,1.0,True,-0.3405
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Aircraft.Aircraft Damaged,2,3,20,1.0,True,-0.3627
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.General.Maintenance Action,2,3,20,1.0,True,-0.2497
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.Flight Crew.Overcame Equipment Problem,2,3,20,1.0,True,-0.1076
+Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,Result.General.Flight Cancelled / Delayed,2,3,20,1.0,True,-0.2548
+Qualification.Flight Crew.Air Transport Pilot (ATP),Mission.Passenger,0,0,20,1.0,True,0.8954
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.FBO,0,0,20,1.0,True,-0.6705
+Qualification.Flight Crew.Air Transport Pilot (ATP),Mission.Training,0,0,20,1.0,True,-0.6029
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Instructor,0,0,20,1.0,True,-0.5695
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Plan.IFR,0,0,20,1.0,True,0.7529
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.Air Carrier,0,0,20,1.0,True,0.7125
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Plan.VFR,0,0,20,1.0,True,-0.5599
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.Personal,0,0,20,1.0,True,-0.4765
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Ramp,0,0,20,1.0,True,-0.4166
+Qualification.Flight Crew.Air Transport Pilot (ATP),Mission.Personal,0,0,20,1.0,True,-0.477
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Flight Attendant (On Duty),0,0,20,1.0,True,-0.3593
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Technician,0,0,20,1.0,True,-0.3356
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Single Pilot,0,0,20,1.0,True,-0.3102
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Enroute,0,0,20,1.0,True,-0.2913
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.279
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Approach,0,0,20,1.0,True,-0.3028
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.Commercial Operator (UAS),0,0,20,1.0,True,-0.2521
+Qualification.Flight Crew.Air Transport Pilot (ATP),Human Factors.Time Pressure,0,1,20,1.0,True,-0.266
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Local,0,0,20,1.0,True,-0.2485
+Qualification.Flight Crew.Air Transport Pilot (ATP),Mission.Photo Shoot / Video,0,0,20,1.0,True,-0.2263
+Qualification.Flight Crew.Air Transport Pilot (ATP),Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.2043
+Qualification.Flight Crew.Air Transport Pilot (ATP),Function.Remote PIC (UAS),0,0,20,1.0,True,-0.2347
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.Recreational / Hobbyist (UAS),0,0,20,1.0,True,-0.2106
+Qualification.Flight Crew.Air Transport Pilot (ATP),Mission.Test Flight / Demonstration,0,0,20,1.0,True,-0.1934
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.Government,0,0,20,1.0,True,-0.1853
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.General.Evacuated,0,3,20,1.0,True,-0.1058
+Qualification.Flight Crew.Air Transport Pilot (ATP),Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.1189
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Conditions.Mixed,0,0,20,1.0,True,-0.1016
+Qualification.Flight Crew.Air Transport Pilot (ATP),Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.1178
+Qualification.Flight Crew.Air Transport Pilot (ATP),Airspace.Class G,0,0,20,1.0,True,-0.1392
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,0,2,20,1.0,True,-0.1044
+Qualification.Flight Crew.Air Transport Pilot (ATP),Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.0999
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.Aircraft.Aircraft Damaged,0,3,20,1.0,True,-0.1037
+Qualification.Flight Crew.Air Transport Pilot (ATP),Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.1091
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Ground Excursion.Runway,0,2,20,1.0,True,-0.1241
+Qualification.Flight Crew.Air Transport Pilot (ATP),Human Factors.Physiological - Other,0,1,20,1.0,True,-0.055
+Qualification.Flight Crew.Air Transport Pilot (ATP),Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.075
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Conditions.Marginal,0,0,20,1.0,True,-0.0454
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Airspace Violation.All Types,0,2,20,1.0,True,-0.0287
+Qualification.Flight Crew.Air Transport Pilot (ATP),Route In Use.Visual Approach,0,0,20,1.0,True,-0.0809
+Qualification.Flight Crew.Air Transport Pilot (ATP),Light.Dusk,0,0,20,1.0,True,-0.0701
+Qualification.Flight Crew.Air Transport Pilot (ATP),Airspace.Class E,0,0,20,1.0,True,-0.113
+Qualification.Flight Crew.Multiengine,Function.Ramp,0,0,20,1.0,True,-0.5585
+Qualification.Flight Crew.Multiengine,Function.Flight Attendant (On Duty),0,0,20,1.0,True,-0.5195
+Qualification.Flight Crew.Multiengine,Function.Technician,0,0,20,1.0,True,-0.5069
+Qualification.Flight Crew.Multiengine,Aircraft Operator.Air Taxi,0,0,20,1.0,True,-0.4461
+Qualification.Flight Crew.Multiengine,Function.Enroute,0,0,20,1.0,True,-0.4668
+Qualification.Flight Crew.Multiengine,Function.Approach,0,0,20,1.0,True,-0.4808
+Qualification.Flight Crew.Multiengine,Aircraft Operator.Fractional,0,0,20,1.0,True,-0.4424
+Qualification.Flight Crew.Multiengine,Aircraft Operator.Recreational / Hobbyist (UAS),0,0,20,1.0,True,-0.4454
+Qualification.Flight Crew.Multiengine,Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.4445
+Qualification.Flight Crew.Multiengine,Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.4275
+Qualification.Flight Crew.Multiengine,Aircraft Operator.Commercial Operator (UAS),0,0,20,1.0,True,-0.4428
+Qualification.Flight Crew.Multiengine,Function.Local,0,0,20,1.0,True,-0.4339
+Qualification.Flight Crew.Multiengine,Function.Remote PIC (UAS),0,0,20,1.0,True,-0.4181
+Qualification.Flight Crew.Multiengine,Aircraft Operator.Government,0,0,20,1.0,True,-0.4072
+Qualification.Flight Crew.Multiengine,Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.3702
+Qualification.Flight Crew.Multiengine,Flight Conditions.Mixed,0,0,20,1.0,True,-0.3788
+Qualification.Flight Crew.Multiengine,Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.3576
+Qualification.Flight Crew.Multiengine,Mission.Test Flight / Demonstration,0,0,20,1.0,True,-0.3641
+Qualification.Flight Crew.Multiengine,Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.3664
+Qualification.Flight Crew.Multiengine,Mission.Photo Shoot / Video,0,0,20,1.0,True,-0.387
+Qualification.Flight Crew.Multiengine,Flight Conditions.Marginal,0,0,20,1.0,True,-0.3771
+Qualification.Flight Crew.Multiengine,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.3596
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Equipment / Tooling,0,1,20,1.0,True,-0.3138
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Airspace Structure,0,1,20,1.0,True,-0.3423
+Qualification.Flight Crew.Multiengine,Flight Plan.VFR,0,0,20,1.0,True,-0.3193
+Qualification.Flight Crew.Multiengine,Human Factors.Physiological - Other,0,1,20,1.0,True,-0.2564
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,20,1.0,True,-0.2664
+Qualification.Flight Crew.Multiengine,Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.299
+Qualification.Flight Crew.Multiengine,Light.Dusk,0,0,20,1.0,True,-0.3018
+Qualification.Flight Crew.Multiengine,Mission.Personal,0,0,20,1.0,True,-0.3229
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Chart Or Publication,0,1,20,1.0,True,-0.2279
+Qualification.Flight Crew.Multiengine,Weather Elements / Visibility.Icing,0,0,20,1.0,True,-0.2808
+Qualification.Flight Crew.Multiengine,Anomaly.Ground Event / Encounter.Object,0,2,20,1.0,True,-0.2806
+Qualification.Flight Crew.Multiengine,Weather Elements / Visibility.Thunderstorm,0,0,20,1.0,True,-0.2698
+Qualification.Flight Crew.Multiengine,Flight Conditions.IMC,0,0,20,1.0,True,-0.2559
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,20,1.0,True,-0.3052
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,20,1.0,True,-0.2533
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Exited Penetrated Airspace,0,3,20,1.0,True,-0.2609
+Qualification.Flight Crew.Multiengine,Anomaly.ATC Issue.All Types,0,2,20,1.0,True,-0.2541
+Qualification.Flight Crew.Multiengine,Anomaly.Airspace Violation.All Types,0,2,20,1.0,True,-0.2905
+Qualification.Flight Crew.Multiengine,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,20,1.0,True,-0.2365
+Qualification.Flight Crew.Multiengine,Result.Air Traffic Control.Issued New Clearance,0,3,20,1.0,True,-0.2324
+Qualification.Flight Crew.Multiengine,Airspace.Class G,0,0,20,1.0,True,-0.2427
+Qualification.Flight Crew.Multiengine,Weather Elements / Visibility.Rain,0,0,20,1.0,True,-0.225
+Qualification.Flight Crew.Multiengine,Anomaly.Ground Incursion.Runway,0,2,20,1.0,True,-0.2637
+Qualification.Flight Crew.Multiengine,Aircraft Operator.Personal,0,0,20,1.0,True,-0.289
+Qualification.Flight Crew.Multiengine,Mission.Ferry / Re-Positioning,0,0,20,1.0,True,-0.2233
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,0,2,20,1.0,True,-0.1581
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Company Policy,0,1,20,1.0,True,-0.269
+Qualification.Flight Crew.Multiengine,Human Factors.Fatigue,0,1,20,1.0,True,-0.2428
+Qualification.Flight Crew.Multiengine,Aircraft Operator.Corporate,0,0,20,1.0,True,-0.1891
+Qualification.Flight Crew.Multiengine,Problem.Improperly Operated,0,1,20,1.0,True,-0.1963
+Qualification.Flight Crew.Multiengine,Flight Phase.Initial Climb,0,0,20,1.0,True,-0.1681
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,20,1.0,True,-0.217
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Returned To Gate,0,3,20,1.0,True,-0.1707
+Qualification.Flight Crew.Multiengine,Result.General.Release Refused / Aircraft Not Accepted,0,3,20,1.0,True,-0.1975
+Qualification.Flight Crew.Multiengine,Anomaly.Ground Incursion.Taxiway,0,2,20,1.0,True,-0.1949
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Inflight Shutdown,0,3,20,1.0,True,-0.1686
+Qualification.Flight Crew.Multiengine,Flight Phase.Descent,0,0,20,1.0,True,-0.2222
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.FLC Overrode Automation,0,3,20,1.0,True,-0.1399
+Qualification.Flight Crew.Multiengine,Weather Elements / Visibility.Turbulence,0,0,20,1.0,True,-0.1769
+Qualification.Flight Crew.Multiengine,Flight Phase.Parked,0,0,20,1.0,True,-0.1387
+Qualification.Flight Crew.Multiengine,Route In Use.Visual Approach,0,0,20,1.0,True,-0.1567
+Qualification.Flight Crew.Multiengine,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,20,1.0,True,-0.2002
+Qualification.Flight Crew.Multiengine,Airspace.Class C,0,0,20,1.0,True,-0.1564
+Qualification.Flight Crew.Multiengine,Human Factors.Human-Machine Interface,0,1,20,1.0,True,-0.0756
+Qualification.Flight Crew.Multiengine,Result.General.Evacuated,0,3,20,1.0,True,-0.1055
+Qualification.Flight Crew.Multiengine,Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,20,1.0,True,-0.1271
+Qualification.Flight Crew.Multiengine,Result.Aircraft.Equipment Problem Dissipated,0,3,20,1.0,True,-0.1129
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation - Track / Heading.All Types,0,2,20,1.0,True,-0.1505
+Qualification.Flight Crew.Multiengine,Result.Air Traffic Control.Issued Advisory / Alert,0,3,20,1.0,True,-0.129
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation - Altitude.Overshoot,0,2,20,1.0,True,-0.1306
+Qualification.Flight Crew.Multiengine,Anomaly.Ground Excursion.Runway,0,2,20,1.0,True,-0.1666
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Rejected Takeoff,0,3,20,1.0,True,-0.1224
+Qualification.Flight Crew.Multiengine,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,0,2,20,1.0,True,-0.1597
+Qualification.Flight Crew.Multiengine,Anomaly.Inflight Event / Encounter.Unstabilized Approach,0,2,20,1.0,True,-0.0828
+Qualification.Flight Crew.Multiengine,Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,20,1.0,True,-0.1399
+Qualification.Flight Crew.Multiengine,"Anomaly.Conflict.Ground Conflict, Critical",0,2,20,1.0,True,-0.1427
+Qualification.Flight Crew.Multiengine,Mission.Cargo / Freight / Delivery,0,0,20,1.0,True,-0.1005
+Qualification.Flight Crew.Multiengine,Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.1062
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Executed Go Around / Missed Approach,0,3,20,1.0,True,-0.1081
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,0,2,20,1.0,True,-0.1057
+Qualification.Flight Crew.Multiengine,Human Factors.Training / Qualification,0,1,20,1.0,True,-0.1191
+Qualification.Flight Crew.Multiengine,Route In Use.Vectors,0,0,20,1.0,True,-0.0781
+Qualification.Flight Crew.Multiengine,Airspace.Class D,0,0,20,1.0,True,-0.1066
+Qualification.Flight Crew.Multiengine,Flight Phase.Final Approach,0,0,20,1.0,True,-0.0949
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,20,1.0,True,-0.0735
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation - Speed.All Types,0,2,20,1.0,True,-0.089
+Qualification.Flight Crew.Multiengine,Function.Single Pilot,0,0,20,1.0,True,-0.1376
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Returned To Clearance,0,3,20,1.0,True,-0.106
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation / Discrepancy - Procedural.FAR,0,2,20,1.0,True,-0.0828
+Qualification.Flight Crew.Multiengine,Aircraft Operator.FBO,0,0,20,1.0,True,-0.0818
+Qualification.Flight Crew.Multiengine,Airspace.Class E,0,0,20,1.0,True,-0.127
+Qualification.Flight Crew.Multiengine,Airspace.Class B,0,0,20,1.0,True,-0.0114
+Qualification.Flight Crew.Instrument,Function.Ramp,0,0,20,1.0,True,-0.811
+Qualification.Flight Crew.Instrument,Function.Flight Attendant (On Duty),0,0,20,1.0,True,-0.7863
+Qualification.Flight Crew.Instrument,Function.Technician,0,0,20,1.0,True,-0.7763
+Qualification.Flight Crew.Instrument,Function.Enroute,0,0,20,1.0,True,-0.7567
+Qualification.Flight Crew.Instrument,Function.Person Manipulating Controls (UAS),0,0,20,1.0,True,-0.7694
+Qualification.Flight Crew.Instrument,Function.Approach,0,0,20,1.0,True,-0.7655
+Qualification.Flight Crew.Instrument,Aircraft Operator.Air Taxi,0,0,20,1.0,True,-0.7204
+Qualification.Flight Crew.Instrument,Aircraft Operator.Recreational / Hobbyist (UAS),0,0,20,1.0,True,-0.7351
+Qualification.Flight Crew.Instrument,Flight Conditions.Marginal,0,0,20,1.0,True,-0.7221
+Qualification.Flight Crew.Instrument,Cabin Activity.Safety Related Duties,0,0,20,1.0,True,-0.7115
+Qualification.Flight Crew.Instrument,Function.Local,0,0,20,1.0,True,-0.7241
+Qualification.Flight Crew.Instrument,Aircraft Operator.Commercial Operator (UAS),0,0,20,1.0,True,-0.7081
+Qualification.Flight Crew.Instrument,Flight Conditions.Mixed,0,0,20,1.0,True,-0.6896
+Qualification.Flight Crew.Instrument,Aircraft Operator.Corporate,0,0,20,1.0,True,-0.7068
+Qualification.Flight Crew.Instrument,Function.Remote PIC (UAS),0,0,20,1.0,True,-0.6963
+Qualification.Flight Crew.Instrument,Mission.Photo Shoot / Video,0,0,20,1.0,True,-0.6882
+Qualification.Flight Crew.Instrument,Aircraft Operator.Government,0,0,20,1.0,True,-0.6967
+Qualification.Flight Crew.Instrument,Anomaly.Deviation / Discrepancy - Procedural.FAR,0,2,20,1.0,True,-0.6047
+Qualification.Flight Crew.Instrument,Aircraft Operator.Fractional,0,0,20,1.0,True,-0.7096
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Airspace Structure,0,1,20,1.0,True,-0.6605
+Qualification.Flight Crew.Instrument,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,20,1.0,True,-0.6517
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Chart Or Publication,0,1,20,1.0,True,-0.6373
+Qualification.Flight Crew.Instrument,Maintenance Status.Maintenance Items Involved.Repair,0,0,20,1.0,True,-0.6477
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Equipment / Tooling,0,1,20,1.0,True,-0.6158
+Qualification.Flight Crew.Instrument,Maintenance Status.Released For Service.Y,0,0,20,1.0,True,-0.6483
+Qualification.Flight Crew.Instrument,Maintenance Status.Maintenance Items Involved.Inspection,0,0,20,1.0,True,-0.6417
+Qualification.Flight Crew.Instrument,Flight Phase.Parked,0,0,20,1.0,True,-0.5898
+Qualification.Flight Crew.Instrument,Light.Dusk,0,0,20,1.0,True,-0.6092
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Company Policy,0,1,20,1.0,True,-0.5844
+Qualification.Flight Crew.Instrument,Mission.Test Flight / Demonstration,0,0,20,1.0,True,-0.6338
+Qualification.Flight Crew.Instrument,Anomaly.Airspace Violation.All Types,0,2,20,1.0,True,-0.63
+Qualification.Flight Crew.Instrument,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,20,1.0,True,-0.6248
+Qualification.Flight Crew.Instrument,Weather Elements / Visibility.Thunderstorm,0,0,20,1.0,True,-0.5843
+Qualification.Flight Crew.Instrument,Flight Phase.Descent,0,0,20,1.0,True,-0.5716
+Qualification.Flight Crew.Instrument,Airspace.Class G,0,0,20,1.0,True,-0.5442
+Qualification.Flight Crew.Instrument,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,20,1.0,True,-0.6315
+Qualification.Flight Crew.Instrument,Flight Conditions.IMC,0,0,20,1.0,True,-0.5374
+Qualification.Flight Crew.Instrument,Weather Elements / Visibility.Windshear,0,0,20,1.0,True,-0.55
+Qualification.Flight Crew.Instrument,Mission.Cargo / Freight / Delivery,0,0,20,1.0,True,-0.5444
+Qualification.Flight Crew.Instrument,Flight Plan.VFR,0,0,20,1.0,True,-0.5544
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Software and Automation,0,1,20,1.0,True,-0.561
+Qualification.Flight Crew.Instrument,Human Factors.Physiological - Other,0,1,20,1.0,True,-0.5195
+Qualification.Flight Crew.Instrument,Mission.Ferry / Re-Positioning,0,0,20,1.0,True,-0.5808
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Exited Penetrated Airspace,0,3,20,1.0,True,-0.5684
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Returned To Gate,0,3,20,1.0,True,-0.5474
+Qualification.Flight Crew.Instrument,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,20,1.0,True,-0.5361
+Qualification.Flight Crew.Instrument,Route In Use.Vectors,0,0,20,1.0,True,-0.55
+Qualification.Flight Crew.Instrument,Light.Night,0,0,20,1.0,True,-0.5111
+Qualification.Flight Crew.Instrument,Weather Elements / Visibility.Icing,0,0,20,1.0,True,-0.5617
+Qualification.Flight Crew.Instrument,Human Factors.Fatigue,0,1,20,1.0,True,-0.5321
+Qualification.Flight Crew.Instrument,Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,20,1.0,True,-0.5479
+Qualification.Flight Crew.Instrument,Anomaly.Ground Incursion.Taxiway,0,2,20,1.0,True,-0.5324
+Qualification.Flight Crew.Instrument,Result.General.Evacuated,0,3,20,1.0,True,-0.5129
+Qualification.Flight Crew.Instrument,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,20,1.0,True,-0.5389
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Procedure,0,1,20,1.0,True,-0.657
+Qualification.Flight Crew.Instrument,Flight Phase.Taxi,0,0,20,1.0,True,-0.5016
+Qualification.Flight Crew.Instrument,Route In Use.Visual Approach,0,0,20,1.0,True,-0.4389
+Qualification.Flight Crew.Instrument,Result.Aircraft.Equipment Problem Dissipated,0,3,20,1.0,True,-0.4695
+Qualification.Flight Crew.Instrument,Airspace.Class A,0,0,20,1.0,True,-0.4324
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,20,1.0,True,-0.5235
+Qualification.Flight Crew.Instrument,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,0,2,20,1.0,True,-0.5124
+Qualification.Flight Crew.Instrument,Flight Phase.Landing,0,0,20,1.0,True,-0.4575
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Inflight Shutdown,0,3,20,1.0,True,-0.49
+Qualification.Flight Crew.Instrument,Result.General.Release Refused / Aircraft Not Accepted,0,3,20,1.0,True,-0.5002
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Rejected Takeoff,0,3,20,1.0,True,-0.5003
+Qualification.Flight Crew.Instrument,Airspace.Class C,0,0,20,1.0,True,-0.5415
+Qualification.Flight Crew.Instrument,Anomaly.Ground Event / Encounter.Object,0,2,20,1.0,True,-0.4736
+Qualification.Flight Crew.Instrument,Result.Flight Crew.FLC Overrode Automation,0,3,20,1.0,True,-0.4742
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Returned To Clearance,0,3,20,1.0,True,-0.434
+Qualification.Flight Crew.Instrument,Weather Elements / Visibility.Rain,0,0,20,1.0,True,-0.4845
+Qualification.Flight Crew.Instrument,"Anomaly.Conflict.Ground Conflict, Critical",0,2,20,1.0,True,-0.4925
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Landed As Precaution,0,3,20,1.0,True,-0.4576
+Qualification.Flight Crew.Instrument,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,0,2,20,1.0,True,-0.4398
+Qualification.Flight Crew.Instrument,Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,20,1.0,True,-0.4233
+Qualification.Flight Crew.Instrument,Airspace.Class B,0,0,20,1.0,True,-0.5125
+Qualification.Flight Crew.Instrument,Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,20,1.0,True,-0.4798
+Qualification.Flight Crew.Instrument,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,20,1.0,True,-0.4932
+Qualification.Flight Crew.Instrument,Anomaly.ATC Issue.All Types,0,2,20,1.0,True,-0.5534
+Qualification.Flight Crew.Instrument,Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.4141
+Qualification.Flight Crew.Instrument,Flight Phase.Climb,0,0,20,1.0,True,-0.482
+Qualification.Flight Crew.Instrument,Anomaly.Ground Incursion.Runway,0,2,20,1.0,True,-0.5078
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Airport,0,1,20,1.0,True,-0.4555
+Qualification.Flight Crew.Instrument,Result.Air Traffic Control.Issued Advisory / Alert,0,3,20,1.0,True,-0.4574
+Qualification.Flight Crew.Instrument,Anomaly.Deviation - Speed.All Types,0,2,20,1.0,True,-0.4361
+Qualification.Flight Crew.Instrument,Weather Elements / Visibility.Turbulence,0,0,20,1.0,True,-0.4294
+Qualification.Flight Crew.Instrument,Flight Phase.Final Approach,0,0,20,1.0,True,-0.5081
+Qualification.Flight Crew.Instrument,Anomaly.Deviation - Altitude.Overshoot,0,2,20,1.0,True,-0.4727
+Qualification.Flight Crew.Instrument,Airspace.Class E,0,0,20,1.0,True,-0.3437
+Qualification.Flight Crew.Instrument,Flight Phase.Initial Climb,0,0,20,1.0,True,-0.4526
+Qualification.Flight Crew.Instrument,Anomaly.Deviation - Track / Heading.All Types,0,2,20,1.0,True,-0.4196
+Qualification.Flight Crew.Instrument,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,0,2,20,1.0,True,-0.4421
+Qualification.Flight Crew.Instrument,Flight Phase.Initial Approach,0,0,20,1.0,True,-0.4008
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Environment - Non Weather Related,0,1,20,1.0,True,-0.4669
+Qualification.Flight Crew.Instrument,Human Factors.Time Pressure,0,1,20,1.0,True,-0.3795
+Qualification.Flight Crew.Instrument,Human Factors.Human-Machine Interface,0,1,20,1.0,True,-0.3951
+Qualification.Flight Crew.Instrument,Anomaly.Inflight Event / Encounter.Unstabilized Approach,0,2,20,1.0,True,-0.4298
+Qualification.Flight Crew.Instrument,Result.Air Traffic Control.Issued New Clearance,0,3,20,1.0,True,-0.4595
+Qualification.Flight Crew.Instrument,Anomaly.Aircraft Equipment.Less Severe,0,2,20,1.0,True,-0.4005
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Executed Go Around / Missed Approach,0,3,20,1.0,True,-0.4327
+Qualification.Flight Crew.Instrument,Flight Phase.Takeoff / Launch,0,0,20,1.0,True,-0.418
+Qualification.Flight Crew.Instrument,Flight Phase.Cruise,0,0,20,1.0,True,-0.357
+Qualification.Flight Crew.Instrument,Problem.Improperly Operated,0,1,20,1.0,True,-0.3952
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Returned To Departure Airport,0,3,20,1.0,True,-0.3434
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Diverted,0,3,20,1.0,True,-0.3472
+Qualification.Flight Crew.Instrument,Result.Aircraft.Aircraft Damaged,0,3,20,1.0,True,-0.4333
+Qualification.Flight Crew.Instrument,Anomaly.Ground Excursion.Runway,0,2,20,1.0,True,-0.3671
+Qualification.Flight Crew.Instrument,Result.Flight Crew.FLC Complied With Automation / Advisory,0,3,20,1.0,True,-0.3978
+Qualification.Flight Crew.Instrument,Result.General.Flight Cancelled / Delayed,0,3,20,1.0,True,-0.4778
+Qualification.Flight Crew.Instrument,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,0,2,20,1.0,True,-0.2766
+Qualification.Flight Crew.Instrument,Human Factors.Training / Qualification,0,1,20,1.0,True,-0.3625
+Qualification.Flight Crew.Instrument,Human Factors.Distraction,0,1,20,1.0,True,-0.2434
+Qualification.Flight Crew.Instrument,Human Factors.Confusion,0,1,20,1.0,True,-0.3493
+Qualification.Flight Crew.Instrument,Function.First Officer,0,0,20,1.0,True,-0.2799
+Qualification.Flight Crew.Instrument,Route In Use.Direct,0,0,20,1.0,True,-0.204
+Qualification.Flight Crew.Instrument,Airspace.Class D,0,0,20,1.0,True,-0.3351
+Qualification.Flight Crew.Instrument,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.1905
+Qualification.Flight Crew.Instrument,Anomaly.Inflight Event / Encounter.CFTT / CFIT,0,2,20,1.0,True,-0.3198
+Qualification.Flight Crew.Instrument,Result.General.Maintenance Action,0,3,20,1.0,True,-0.1706
+Qualification.Flight Crew.Instrument,Human Factors.Communication Breakdown,0,1,20,1.0,True,-0.2299
+Qualification.Flight Crew.Instrument,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,0,2,20,1.0,True,-0.0999
+Qualification.Flight Crew.Instrument,Contributing Factors / Situations.Weather,0,1,20,1.0,True,-0.2101
+Qualification.Flight Crew.Instrument,Anomaly.Inflight Event / Encounter.Weather / Turbulence,0,2,20,1.0,True,-0.1489
+Qualification.Flight Crew.Instrument,Result.Air Traffic Control.Provided Assistance,0,3,20,1.0,True,-0.1561
+Qualification.Flight Crew.Instrument,Aircraft Operator.FBO,0,0,20,1.0,True,-0.2183
+Qualification.Flight Crew.Instrument,Problem.Failed,0,1,20,1.0,True,-0.1646
+Qualification.Flight Crew.Instrument,Mission.Training,0,0,20,1.0,True,-0.1418
+Flight Conditions.VMC,Route In Use.Visual Approach,0,0,19,0.95,True,-0.1083
+Light.Daylight,Anomaly.Inflight Event / Encounter.Unstabilized Approach,0,2,19,0.95,True,-0.1547
+Light.Daylight,Problem.Improperly Operated,0,1,19,0.95,True,-0.1308
+Light.Daylight,Result.Aircraft.Equipment Problem Dissipated,0,3,19,0.95,True,-0.122
+Light.Daylight,Result.Flight Crew.Returned To Gate,0,3,19,0.95,True,-0.111
+Light.Daylight,Human Factors.Physiological - Other,0,1,19,0.95,True,-0.1098
+Light.Daylight,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,19,0.95,True,-0.0768
+Light.Daylight,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,19,0.95,True,-0.0754
+Aircraft Operator.Air Carrier,Function.Pilot Not Flying,0,0,19,0.95,True,-0.1665
+Aircraft Operator.Air Carrier,Human Factors.Time Pressure,0,1,19,0.95,True,-0.1714
+Aircraft Operator.Air Carrier,Result.Air Traffic Control.Provided Assistance,0,3,19,0.95,True,-0.1819
+Flight Plan.IFR,Anomaly.Deviation - Altitude.Overshoot,0,2,19,0.95,True,-0.1033
+Flight Plan.IFR,Qualification.Flight Crew.Multiengine,0,0,19,0.95,True,0.1144
+Mission.Passenger,Result.Air Traffic Control.Provided Assistance,0,3,19,0.95,True,-0.1249
+Mission.Passenger,Anomaly.Inflight Event / Encounter.Weather / Turbulence,0,2,19,0.95,True,-0.0639
+Mission.Passenger,Result.Flight Crew.Returned To Departure Airport,0,3,19,0.95,True,-0.0959
+Mission.Passenger,Airspace.Class B,0,0,19,0.95,True,-0.0228
+Mission.Personal,Aircraft Operator.FBO,0,0,19,0.95,True,-0.17
+Mission.Personal,Function.Pilot Not Flying,0,0,19,0.95,False,0.0
+Flight Phase.Cruise,Airspace.Class D,0,0,19,0.95,True,-0.1159
+Flight Phase.Cruise,Airspace.Class B,0,0,19,0.95,True,-0.0869
+Human Factors.Situational Awareness,Problem.Malfunctioning,1,1,19,0.95,True,-0.0767
+Human Factors.Situational Awareness,Anomaly.Deviation / Discrepancy - Procedural.FAR,1,2,19,0.95,True,-0.1279
+Human Factors.Situational Awareness,Anomaly.Deviation / Discrepancy - Procedural.Clearance,1,2,19,0.95,True,-0.1061
+Human Factors.Situational Awareness,Anomaly.Ground Event / Encounter.Object,1,2,19,0.95,True,-0.0741
+Human Factors.Situational Awareness,Contributing Factors / Situations.Airspace Structure,1,1,19,0.95,True,-0.0578
+Human Factors.Situational Awareness,Result.Aircraft.Equipment Problem Dissipated,1,3,19,0.95,True,-0.1073
+Human Factors.Situational Awareness,Result.General.Evacuated,1,3,19,0.95,True,-0.0422
+Human Factors.Troubleshooting,Contributing Factors / Situations.Aircraft,1,1,19,0.95,True,0.0918
+Function.Captain,Mission.Passenger,0,0,19,0.95,True,0.1181
+Function.Captain,Mission.Training,0,0,19,0.95,False,0.0
+Function.Pilot Flying,Result.Flight Crew.Executed Go Around / Missed Approach,0,3,19,0.95,True,-0.0721
+Function.Single Pilot,Aircraft Operator.Personal,0,0,19,0.95,True,0.2191
+Airspace.Class E,Flight Phase.Taxi,0,0,19,0.95,True,-0.1784
+Qualification.Flight Crew.Air Transport Pilot (ATP),Contributing Factors / Situations.Equipment / Tooling,0,1,19,0.95,True,-0.0391
+Qualification.Flight Crew.Air Transport Pilot (ATP),Weather Elements / Visibility.Icing,0,0,19,0.95,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Airspace.Class D,0,0,19,0.95,True,-0.0638
+Qualification.Flight Crew.Air Transport Pilot (ATP),Contributing Factors / Situations.Airspace Structure,0,1,19,0.95,True,-0.0575
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Phase.Descent,0,0,19,0.95,True,-0.024
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Ground Event / Encounter.Object,0,2,19,0.95,True,-0.0403
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Phase.Landing,0,0,19,0.95,True,-0.0523
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,19,0.95,False,0.0
+Qualification.Flight Crew.Multiengine,Light.Night,0,0,19,0.95,True,-0.0584
+Qualification.Flight Crew.Multiengine,Flight Phase.Landing,0,0,19,0.95,True,-0.0574
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Environment - Non Weather Related,0,1,19,0.95,True,-0.0537
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,0,2,19,0.95,False,0.0
+Qualification.Flight Crew.Multiengine,Flight Phase.Initial Approach,0,0,19,0.95,True,-0.029
+Qualification.Flight Crew.Multiengine,Flight Phase.Takeoff / Launch,0,0,19,0.95,False,0.0
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Airport,0,1,19,0.95,True,-0.0324
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Became Reoriented,0,3,19,0.95,True,-0.1737
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Took Evasive Action,0,3,19,0.95,True,-0.0992
+Qualification.Flight Crew.Instrument,Anomaly.Deviation / Discrepancy - Procedural.Clearance,0,2,19,0.95,True,-0.1447
+Flight Conditions.VMC,Human Factors.Confusion,0,1,19,0.95,True,-0.0742
+Aircraft Operator.Personal,Function.Remote PIC (UAS),0,0,19,0.95,True,-0.1355
+Contributing Factors / Situations.Aircraft,Problem.Improperly Operated,1,1,19,0.95,True,-0.1653
+Function.Pilot Flying,Anomaly.ATC Issue.All Types,0,2,19,0.95,True,-0.1215
+Function.Pilot Flying,Result.Flight Crew.Inflight Shutdown,0,3,19,0.95,True,-0.0814
+Function.Pilot Flying,Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,19,0.95,True,-0.1286
+Function.Pilot Flying,Flight Phase.Parked,0,0,19,0.95,True,-0.1037
+Function.Pilot Flying,Anomaly.Deviation - Speed.All Types,0,2,19,0.95,True,-0.0313
+Flight Conditions.VMC,Contributing Factors / Situations.Procedure,0,1,18,0.9,True,-0.0944
+Flight Conditions.VMC,Result.Flight Crew.Overcame Equipment Problem,0,3,18,0.9,True,-0.1097
+Light.Daylight,Flight Plan.IFR,0,0,18,0.9,True,-0.3071
+Aircraft Operator.Air Carrier,Result.Flight Crew.Requested ATC Assistance / Clarification,0,3,18,0.9,True,-0.1186
+Aircraft Operator.Air Carrier,Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor,0,2,18,0.9,True,-0.0751
+Flight Plan.IFR,Flight Phase.Cruise,0,0,18,0.9,True,-0.1006
+Mission.Passenger,Problem.Failed,0,1,18,0.9,True,-0.0787
+Mission.Passenger,Result.Air Traffic Control.Issued New Clearance,0,3,18,0.9,True,-0.0593
+Mission.Passenger,Result.Flight Crew.Overcame Equipment Problem,0,3,18,0.9,True,-0.1065
+Mission.Passenger,Result.Flight Crew.Took Evasive Action,0,3,18,0.9,True,-0.0987
+Mission.Passenger,Result.Flight Crew.Returned To Clearance,0,3,18,0.9,True,-0.0742
+Flight Phase.Cruise,Contributing Factors / Situations.Airport,0,1,18,0.9,True,-0.1006
+Problem.Malfunctioning,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,1,2,18,0.9,True,-0.0284
+Human Factors.Situational Awareness,Anomaly.Ground Event / Encounter.Weather / Turbulence,1,2,18,0.9,True,-0.0802
+Function.Pilot Flying,Flight Phase.Cruise,0,0,18,0.9,True,-0.1082
+Function.Pilot Flying,Result.Aircraft.Equipment Problem Dissipated,0,3,18,0.9,True,-0.0207
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,18,0.9,True,-0.015
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,18,0.9,False,0.0
+Qualification.Flight Crew.Multiengine,Anomaly.Inflight Event / Encounter.CFTT / CFIT,0,2,18,0.9,True,-0.0415
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Weather,0,1,18,0.9,True,-0.0218
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.FLC Complied With Automation / Advisory,0,3,18,0.9,True,-0.0101
+Qualification.Flight Crew.Instrument,Human Factors.Workload,0,1,18,0.9,True,-0.1609
+Qualification.Flight Crew.Instrument,Function.Instructor,0,0,18,0.9,False,0.0
+Light.Daylight,Human Factors.Workload,0,1,18,0.9,True,-0.1559
+Problem.Malfunctioning,Anomaly.ATC Issue.All Types,1,2,18,0.9,False,0.0
+Function.Pilot Flying,Result.Air Traffic Control.Issued Advisory / Alert,0,3,18,0.9,True,-0.0397
+Function.Pilot Flying,Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,18,0.9,False,0.0
+Qualification.Flight Crew.Multiengine,Mission.Training,0,0,18,0.9,True,-0.0388
+Flight Conditions.VMC,Problem.Failed,0,1,17,0.85,True,-0.0681
+Light.Daylight,Human Factors.Human-Machine Interface,0,1,17,0.85,True,-0.0682
+Aircraft Operator.Air Carrier,Result.Flight Crew.Landed In Emergency Condition,0,3,17,0.85,True,-0.1502
+Aircraft Operator.Air Carrier,Human Factors.Workload,0,1,17,0.85,True,-0.1146
+Aircraft Operator.Air Carrier,Function.Pilot Flying,0,0,17,0.85,True,-0.0714
+Flight Plan.IFR,Contributing Factors / Situations.Aircraft,0,1,17,0.85,True,-0.1619
+Mission.Passenger,Human Factors.Troubleshooting,0,1,17,0.85,True,-0.1754
+Function.Captain,Aircraft Operator.Personal,0,0,17,0.85,False,0.0
+Function.Pilot Flying,Contributing Factors / Situations.Airport,0,1,17,0.85,True,-0.0881
+Function.Single Pilot,Mission.Training,0,0,17,0.85,True,-0.0821
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.Corporate,0,0,17,0.85,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,0,2,17,0.85,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Human Factors.Training / Qualification,0,1,17,0.85,True,-0.0249
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Ground Incursion.Runway,0,2,17,0.85,False,0.0
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Landed In Emergency Condition,0,3,17,0.85,True,-0.0853
+Light.Daylight,Human Factors.Distraction,0,1,17,0.85,True,-0.1052
+Aircraft Operator.Air Carrier,Result.Flight Crew.Returned To Departure Airport,0,3,17,0.85,True,-0.0612
+Aircraft Operator.Personal,Function.Flight Attendant (On Duty),0,0,17,0.85,False,0.0
+Problem.Failed,Anomaly.Aircraft Equipment.Critical,1,2,17,0.85,False,0.0
+Problem.Malfunctioning,Anomaly.Ground Event / Encounter.Ground Equipment Issue,1,2,17,0.85,False,0.0
+Function.Pilot Flying,Result.Air Traffic Control.Issued New Clearance,0,3,17,0.85,True,-0.0813
+Qualification.Flight Crew.Multiengine,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,0,2,17,0.85,True,-0.0131
+Light.Daylight,Mission.Passenger,0,0,16,0.8,True,-0.6866
+Aircraft Operator.Air Carrier,Anomaly.Aircraft Equipment.Critical,0,2,16,0.8,True,-0.0656
+Aircraft Operator.Personal,Function.Instructor,0,0,16,0.8,True,-0.0335
+Human Factors.Communication Breakdown,Contributing Factors / Situations.Procedure,1,1,16,0.8,True,0.1278
+Human Factors.Troubleshooting,Contributing Factors / Situations.Weather,1,1,16,0.8,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Contributing Factors / Situations.Company Policy,0,1,16,0.8,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Airspace.Class C,0,0,16,0.8,False,0.0
+Qualification.Flight Crew.Multiengine,Anomaly.Inflight Event / Encounter.Weather / Turbulence,0,2,16,0.8,False,0.0
+Light.Daylight,Anomaly.Ground Incursion.Runway,0,2,16,0.8,True,-0.0112
+Light.Daylight,Anomaly.ATC Issue.All Types,0,2,16,0.8,True,-0.0322
+Light.Daylight,Anomaly.Ground Incursion.Taxiway,0,2,16,0.8,True,-0.015
+Aircraft Operator.Air Carrier,Anomaly.Aircraft Equipment.Less Severe,0,2,16,0.8,False,0.0
+Aircraft Operator.Personal,Airspace.Class B,0,0,16,0.8,True,-0.0102
+Flight Plan.IFR,Human Factors.Distraction,0,1,16,0.8,True,-0.0238
+Problem.Malfunctioning,Anomaly.Inflight Event / Encounter.Unstabilized Approach,1,2,16,0.8,False,0.0
+Human Factors.Situational Awareness,Result.Flight Crew.Executed Go Around / Missed Approach,1,3,16,0.8,False,0.0
+Function.Captain,Flight Plan.VFR,0,0,16,0.8,False,0.0
+Function.Pilot Flying,Anomaly.Inflight Event / Encounter.Unstabilized Approach,0,2,16,0.8,True,-0.0185
+Function.Pilot Flying,Result.Flight Crew.Returned To Gate,0,3,16,0.8,True,-0.0239
+Flight Conditions.VMC,Mission.Personal,0,0,15,0.75,True,-0.0629
+Qualification.Flight Crew.Air Transport Pilot (ATP),Weather Elements / Visibility.Thunderstorm,0,0,15,0.75,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Problem.Improperly Operated,0,1,15,0.75,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.Flight Crew.Exited Penetrated Airspace,0,3,15,0.75,False,0.0
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Procedure,0,1,15,0.75,False,0.0
+Light.Daylight,Anomaly.Deviation - Speed.All Types,0,2,15,0.75,True,-0.0346
+Mission.Passenger,Result.Flight Crew.FLC Complied With Automation / Advisory,0,3,15,0.75,True,-0.0511
+Problem.Malfunctioning,Anomaly.Deviation - Altitude.Overshoot,1,2,15,0.75,False,0.0
+Human Factors.Troubleshooting,Contributing Factors / Situations.Airport,1,1,15,0.75,True,-0.0211
+Function.Pilot Flying,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,0,2,15,0.75,False,0.0
+Function.Pilot Flying,Result.Flight Crew.FLC Complied With Automation / Advisory,0,3,15,0.75,False,0.0
+Anomaly.Aircraft Equipment.Critical,Result.Air Traffic Control.Issued New Clearance,2,3,15,0.75,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.Fractional,0,0,15,0.75,False,0.0
+Function.Pilot Flying,Result.Flight Crew.Returned To Clearance,0,3,15,0.75,False,0.0
+Light.Daylight,Anomaly.Inflight Event / Encounter.Fuel Issue,0,2,14,0.7,True,-0.0481
+Mission.Passenger,Contributing Factors / Situations.Aircraft,0,1,14,0.7,True,-0.0647
+Mission.Passenger,Result.Flight Crew.Requested ATC Assistance / Clarification,0,3,14,0.7,True,-0.0535
+Qualification.Flight Crew.Air Transport Pilot (ATP),Weather Elements / Visibility.Rain,0,0,14,0.7,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Deviation / Discrepancy - Procedural.MEL / CDL,0,2,14,0.7,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Route In Use.Direct,0,0,14,0.7,False,0.0
+Light.Daylight,Result.Flight Crew.Became Reoriented,0,3,14,0.7,False,0.0
+Aircraft Operator.Air Carrier,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,0,2,14,0.7,False,0.0
+Aircraft Operator.Personal,Function.Ramp,0,0,14,0.7,False,0.0
+Aircraft Operator.Personal,Function.Technician,0,0,14,0.7,False,0.0
+Flight Plan.IFR,Airspace.Class E,0,0,14,0.7,False,0.0
+Mission.Passenger,Anomaly.Inflight Event / Encounter.CFTT / CFIT,0,2,14,0.7,False,0.0
+Human Factors.Situational Awareness,Contributing Factors / Situations.Airport,1,1,14,0.7,False,0.0
+Human Factors.Situational Awareness,Result.Flight Crew.Exited Penetrated Airspace,1,3,14,0.7,False,0.0
+Human Factors.Situational Awareness,Anomaly.Ground Excursion.Runway,1,2,14,0.7,False,0.0
+Human Factors.Situational Awareness,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,1,2,14,0.7,False,0.0
+Function.Pilot Flying,Result.General.Evacuated,0,3,14,0.7,False,0.0
+Function.Pilot Flying,Anomaly.Ground Event / Encounter.Object,0,2,14,0.7,False,0.0
+Function.Pilot Not Flying,Qualification.Air Traffic Control.Fully Certified,0,0,14,0.7,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Human Factors.Fatigue,0,1,14,0.7,False,0.0
+Qualification.Flight Crew.Multiengine,Route In Use.Direct,0,0,14,0.7,True,-0.0327
+Qualification.Flight Crew.Multiengine,Human Factors.Time Pressure,0,1,14,0.7,False,0.0
+Function.Pilot Flying,Qualification.Flight Crew.Commercial,0,0,14,0.7,False,0.0
+Flight Conditions.VMC,Flight Plan.VFR,0,0,13,0.65,True,-0.024
+Mission.Passenger,Human Factors.Confusion,0,1,13,0.65,False,0.0
+Anomaly.Deviation / Discrepancy - Procedural.Clearance,Result.Flight Crew.Requested ATC Assistance / Clarification,2,3,13,0.65,True,0.07
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Deviation - Altitude.Crossing Restriction Not Met,0,2,13,0.65,False,0.0
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Landed As Precaution,0,3,13,0.65,False,0.0
+Light.Daylight,Flight Phase.Cruise,0,0,13,0.65,True,-0.0353
+Light.Daylight,Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,13,0.65,False,0.0
+Aircraft Operator.Personal,Qualification.Flight Attendant.Current,0,0,13,0.65,False,0.0
+Aircraft Operator.Personal,Flight Conditions.Marginal,0,0,13,0.65,False,0.0
+Problem.Malfunctioning,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),1,2,13,0.65,False,0.0
+Problem.Malfunctioning,Anomaly.Ground Event / Encounter.Weather / Turbulence,1,2,13,0.65,False,0.0
+Problem.Malfunctioning,Anomaly.Ground Incursion.Taxiway,1,2,13,0.65,False,0.0
+Problem.Malfunctioning,Anomaly.Ground Incursion.Runway,1,2,13,0.65,False,0.0
+Human Factors.Situational Awareness,Result.Flight Crew.FLC Overrode Automation,1,3,13,0.65,False,0.0
+Human Factors.Workload,Result.Flight Crew.Overcame Equipment Problem,1,3,13,0.65,True,0.038
+Function.Captain,Mission.Personal,0,0,13,0.65,False,0.0
+Function.Captain,Aircraft Operator.FBO,0,0,13,0.65,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Weather Elements / Visibility.Turbulence,0,0,13,0.65,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Phase.Initial Climb,0,0,13,0.65,False,0.0
+Route In Use.Vectors,Anomaly.Deviation / Discrepancy - Procedural.Clearance,0,2,13,0.65,True,0.0879
+Human Factors.Workload,Result.Flight Crew.Took Evasive Action,1,3,12,0.6,True,-0.0118
+Qualification.Flight Crew.Multiengine,Human Factors.Confusion,0,1,12,0.6,False,0.0
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Overcame Equipment Problem,0,3,12,0.6,True,-0.0316
+Flight Conditions.VMC,Flight Plan.IFR,0,0,12,0.6,False,0.0
+Light.Daylight,Anomaly.Deviation - Track / Heading.All Types,0,2,12,0.6,False,0.0
+Aircraft Operator.Air Carrier,Flight Plan.IFR,0,0,12,0.6,False,0.0
+Aircraft Operator.Air Carrier,"Anomaly.Conflict.Ground Conflict, Critical",0,2,12,0.6,False,0.0
+Aircraft Operator.Air Carrier,Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,12,0.6,False,0.0
+Aircraft Operator.Personal,Flight Conditions.Mixed,0,0,12,0.6,False,0.0
+Mission.Passenger,Function.Pilot Not Flying,0,0,12,0.6,True,-0.0215
+Mission.Passenger,Result.Flight Crew.Diverted,0,3,12,0.6,True,-0.0274
+Problem.Malfunctioning,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,1,2,12,0.6,False,0.0
+Human Factors.Situational Awareness,Anomaly.Inflight Event / Encounter.Unstabilized Approach,1,2,12,0.6,False,0.0
+Human Factors.Situational Awareness,Result.Air Traffic Control.Provided Assistance,1,3,12,0.6,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Aircraft Operator.Air Taxi,0,0,12,0.6,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Mission.Ferry / Re-Positioning,0,0,12,0.6,False,0.0
+Qualification.Flight Crew.Multiengine,Flight Phase.Climb,0,0,12,0.6,False,0.0
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Software and Automation,0,1,12,0.6,False,0.0
+Qualification.Flight Crew.Multiengine,Function.Instructor,0,0,12,0.6,False,0.0
+Aircraft Operator.Air Carrier,Result.Flight Crew.Took Evasive Action,0,3,12,0.6,True,-0.0116
+Light.Daylight,Result.Air Traffic Control.Issued New Clearance,0,3,12,0.6,False,0.0
+Problem.Malfunctioning,Result.Flight Crew.Took Evasive Action,1,3,12,0.6,False,0.0
+Light.Daylight,Qualification.Flight Crew.Air Transport Pilot (ATP),0,0,11,0.55,True,-0.2475
+Mission.Passenger,Result.Flight Crew.Landed In Emergency Condition,0,3,11,0.55,False,0.0
+Light.Daylight,Result.Flight Crew.Returned To Clearance,0,3,11,0.55,False,0.0
+Light.Daylight,Result.Flight Crew.Inflight Shutdown,0,3,11,0.55,False,0.0
+Light.Daylight,Result.Flight Crew.Rejected Takeoff,0,3,11,0.55,False,0.0
+Aircraft Operator.Air Carrier,Result.Flight Crew.Returned To Gate,0,3,11,0.55,False,0.0
+Flight Plan.IFR,Result.Flight Crew.Became Reoriented,0,3,11,0.55,True,-0.0195
+Flight Phase.Cruise,Qualification.Maintenance.Airframe,0,0,11,0.55,False,0.0
+Flight Phase.Cruise,Qualification.Maintenance.Powerplant,0,0,11,0.55,False,0.0
+Flight Phase.Cruise,Contributing Factors / Situations.Human Factors,0,1,11,0.55,True,-0.0472
+Human Factors.Situational Awareness,Contributing Factors / Situations.Chart Or Publication,1,1,11,0.55,False,0.0
+Function.Captain,Qualification.Flight Crew.Flight Instructor,0,0,11,0.55,False,0.0
+Function.Pilot Flying,Route In Use.Visual Approach,0,0,11,0.55,False,0.0
+Qualification.Flight Crew.Instrument,Human Factors.Troubleshooting,0,1,11,0.55,True,-0.0606
+Flight Conditions.VMC,Anomaly.Deviation / Discrepancy - Procedural.FAR,0,2,11,0.55,False,0.0
+Flight Plan.IFR,Anomaly.Deviation - Track / Heading.All Types,0,2,11,0.55,False,0.0
+Mission.Passenger,Anomaly.ATC Issue.All Types,0,2,11,0.55,False,0.0
+Flight Phase.Taxi,Contributing Factors / Situations.Aircraft,0,1,11,0.55,False,0.0
+Function.Pilot Flying,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,0,2,11,0.55,False,0.0
+Aircraft Operator.Personal,Function.Pilot Flying,0,0,10,0.5,True,0.0351
+Mission.Passenger,Flight Conditions.VMC,0,0,10,0.5,True,-0.166
+Problem.Failed,Contributing Factors / Situations.Procedure,1,1,10,0.5,True,-0.0202
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Requested ATC Assistance / Clarification,0,3,10,0.5,True,-0.0201
+Flight Conditions.VMC,Mission.Passenger,0,0,10,0.5,False,0.0
+Light.Daylight,Function.Captain,0,0,10,0.5,False,0.0
+Aircraft Operator.Personal,Flight Phase.Takeoff / Launch,0,0,10,0.5,False,0.0
+Aircraft Operator.Personal,Mission.Photo Shoot / Video,0,0,10,0.5,False,0.0
+Aircraft Operator.Personal,Function.Local,0,0,10,0.5,False,0.0
+Flight Phase.Cruise,Qualification.Flight Crew.Student,0,0,10,0.5,False,0.0
+Problem.Malfunctioning,Human Factors.Communication Breakdown,1,1,10,0.5,False,0.0
+Problem.Malfunctioning,Anomaly.Ground Excursion.Runway,1,2,10,0.5,False,0.0
+Human Factors.Situational Awareness,Anomaly.Ground Event / Encounter.Ground Equipment Issue,1,2,10,0.5,False,0.0
+Human Factors.Situational Awareness,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),1,2,10,0.5,False,0.0
+Human Factors.Troubleshooting,Result.Flight Crew.Took Evasive Action,1,3,10,0.5,False,0.0
+Function.Pilot Flying,Anomaly.Ground Event / Encounter.Ground Strike - Aircraft,0,2,10,0.5,False,0.0
+Function.Pilot Flying,"Anomaly.Conflict.Ground Conflict, Critical",0,2,10,0.5,False,0.0
+Light.Daylight,Anomaly.Ground Event / Encounter.Object,0,2,10,0.5,False,0.0
+Light.Daylight,Human Factors.Communication Breakdown,0,1,10,0.5,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,10,0.5,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Ground Incursion.Taxiway,0,2,10,0.5,False,0.0
+Problem.Malfunctioning,Human Factors.Training / Qualification,1,1,10,0.5,False,0.0
+Qualification.Flight Crew.Multiengine,Human Factors.Distraction,0,1,9,0.45,False,0.0
+Aircraft Operator.Personal,Flight Phase.Parked,0,0,9,0.45,False,0.0
+Aircraft Operator.Personal,Light.Dusk,0,0,9,0.45,False,0.0
+Flight Phase.Cruise,Contributing Factors / Situations.Procedure,0,1,9,0.45,False,0.0
+Function.Pilot Flying,Anomaly.Ground Event / Encounter.Weather / Turbulence,0,2,9,0.45,False,0.0
+Function.Pilot Not Flying,Qualification.Flight Crew.Private,0,0,9,0.45,False,0.0
+Flight Conditions.VMC,Result.Flight Crew.Returned To Departure Airport,0,3,9,0.45,False,0.0
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Became Reoriented,0,3,9,0.45,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Light.Daylight,0,0,9,0.45,False,0.0
+Mission.Passenger,Human Factors.Situational Awareness,0,1,9,0.45,False,0.0
+Flight Plan.IFR,Flight Conditions.VMC,0,0,8,0.4,True,-0.284
+Function.Captain,Light.Daylight,0,0,8,0.4,True,-0.185
+Light.Daylight,Result.Flight Crew.Exited Penetrated Airspace,0,3,8,0.4,False,0.0
+Problem.Malfunctioning,Anomaly.Airspace Violation.All Types,1,2,8,0.4,False,0.0
+Problem.Malfunctioning,Anomaly.Deviation - Altitude.Crossing Restriction Not Met,1,2,8,0.4,False,0.0
+Function.Pilot Flying,Qualification.Flight Crew.Private,0,0,8,0.4,False,0.0
+Function.Pilot Not Flying,Qualification.Flight Crew.Remote Pilot (UAS),0,0,8,0.4,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Conditions.IMC,0,0,8,0.4,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.General.Release Refused / Aircraft Not Accepted,0,3,8,0.4,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,8,0.4,False,0.0
+Human Factors.Situational Awareness,Contributing Factors / Situations.Software and Automation,1,1,8,0.4,False,0.0
+Function.Pilot Flying,Human Factors.Confusion,0,1,8,0.4,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.Flight Crew.Inflight Shutdown,0,3,8,0.4,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Mission.Cargo / Freight / Delivery,0,0,8,0.4,False,0.0
+Mission.Passenger,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,0,2,8,0.4,False,0.0
+Problem.Malfunctioning,Anomaly.Ground Event / Encounter.Object,1,2,8,0.4,False,0.0
+Qualification.Flight Crew.Multiengine,Flight Phase.Taxi,0,0,8,0.4,False,0.0
+Mission.Passenger,Function.First Officer,0,0,7,0.35,False,0.0
+Qualification.Flight Crew.Multiengine,Result.General.Flight Cancelled / Delayed,0,3,7,0.35,False,0.0
+Qualification.Flight Crew.Multiengine,Anomaly.Aircraft Equipment.Less Severe,0,2,7,0.35,False,0.0
+Flight Conditions.VMC,Function.Captain,0,0,7,0.35,False,0.0
+Aircraft Operator.Personal,Function.Approach,0,0,7,0.35,False,0.0
+Flight Plan.IFR,Human Factors.Troubleshooting,0,1,7,0.35,False,0.0
+Problem.Malfunctioning,Human Factors.Workload,1,1,7,0.35,False,0.0
+Function.Pilot Not Flying,Qualification.Flight Attendant.Current,0,0,7,0.35,False,0.0
+Qualification.Flight Crew.Multiengine,Airspace.Class A,0,0,7,0.35,False,0.0
+Aircraft Operator.Personal,Mission.Ferry / Re-Positioning,0,0,7,0.35,False,0.0
+Light.Daylight,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,0,2,7,0.35,False,0.0
+Anomaly.Aircraft Equipment.Critical,Result.Flight Crew.Inflight Shutdown,2,3,7,0.35,False,0.0
+Qualification.Flight Crew.Multiengine,Result.Aircraft.Aircraft Damaged,0,3,7,0.35,False,0.0
+Human Factors.Situational Awareness,Result.Flight Crew.Requested ATC Assistance / Clarification,1,3,7,0.35,False,0.0
+Aircraft Operator.Personal,Contributing Factors / Situations.Environment - Non Weather Related,0,1,6,0.3,False,0.0
+Aircraft Operator.Personal,Qualification.Maintenance.Powerplant,0,0,6,0.3,False,0.0
+Aircraft Operator.Personal,Qualification.Maintenance.Airframe,0,0,6,0.3,False,0.0
+Aircraft Operator.Personal,Flight Phase.Initial Approach,0,0,6,0.3,False,0.0
+Aircraft Operator.Personal,Function.Enroute,0,0,6,0.3,False,0.0
+Problem.Malfunctioning,Result.Flight Crew.Became Reoriented,1,3,6,0.3,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Deviation / Discrepancy - Procedural.FAR,0,2,6,0.3,False,0.0
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Diverted,0,3,6,0.3,False,0.0
+Flight Conditions.VMC,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,6,0.3,False,0.0
+Flight Conditions.VMC,Anomaly.Airspace Violation.All Types,0,2,6,0.3,False,0.0
+Light.Daylight,Result.General.Evacuated,0,3,6,0.3,False,0.0
+Aircraft Operator.Personal,Flight Conditions.IMC,0,0,6,0.3,False,0.0
+Human Factors.Situational Awareness,Anomaly.Aircraft Equipment.Less Severe,1,2,6,0.3,False,0.0
+Mission.Training,Function.First Officer,0,0,6,0.3,False,0.0
+Mission.Passenger,Result.Flight Crew.Returned To Gate,0,3,6,0.3,False,0.0
+Problem.Malfunctioning,Anomaly.Deviation / Discrepancy - Procedural.FAR,1,2,6,0.3,False,0.0
+Light.Daylight,Contributing Factors / Situations.Procedure,0,1,6,0.3,False,0.0
+Flight Phase.Taxi,Anomaly.Inflight Event / Encounter.CFTT / CFIT,0,2,5,0.25,True,-0.0153
+Function.Single Pilot,Aircraft Operator.FBO,0,0,5,0.25,False,0.0
+Qualification.Flight Crew.Multiengine,Anomaly.Deviation / Discrepancy - Procedural.Clearance,0,2,5,0.25,False,0.0
+Aircraft Operator.Personal,Cabin Activity.Safety Related Duties,0,0,5,0.25,False,0.0
+Problem.Malfunctioning,Anomaly.Deviation - Speed.All Types,1,2,5,0.25,False,0.0
+Human Factors.Situational Awareness,Anomaly.Deviation - Altitude.Overshoot,1,2,5,0.25,False,0.0
+Function.Captain,Aircraft Operator.Air Carrier,0,0,5,0.25,False,0.0
+Function.Pilot Flying,Result.Flight Crew.Returned To Departure Airport,0,3,5,0.25,False,0.0
+Mission.Training,Qualification.Flight Crew.Private,0,0,5,0.25,False,0.0
+Human Factors.Troubleshooting,"Anomaly.Conflict.Ground Conflict, Critical",1,2,5,0.25,False,0.0
+Flight Plan.IFR,Human Factors.Confusion,0,1,5,0.25,False,0.0
+Light.Daylight,Result.Air Traffic Control.Issued Advisory / Alert,0,3,5,0.25,False,0.0
+Light.Daylight,Contributing Factors / Situations.Weather,0,1,5,0.25,False,0.0
+Aircraft Operator.Personal,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,0,1,5,0.25,False,0.0
+Flight Phase.Landing,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,0,2,5,0.25,False,0.0
+Contributing Factors / Situations.Aircraft,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,1,2,5,0.25,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Contributing Factors / Situations.Chart Or Publication,0,1,5,0.25,False,0.0
+Flight Plan.IFR,Human Factors.Time Pressure,0,1,5,0.25,False,0.0
+Anomaly.Deviation / Discrepancy - Procedural.Clearance,Result.Air Traffic Control.Provided Assistance,2,3,4,0.2,False,0.0
+Aircraft Operator.Personal,Weather Elements / Visibility.Thunderstorm,0,0,4,0.2,False,0.0
+Aircraft Operator.Personal,Mission.Test Flight / Demonstration,0,0,4,0.2,False,0.0
+Mission.Training,Qualification.Flight Crew.Remote Pilot (UAS),0,0,4,0.2,False,0.0
+Flight Phase.Cruise,Function.Ramp,0,0,4,0.2,False,0.0
+Problem.Malfunctioning,Anomaly.Deviation - Altitude.Excursion From Assigned Altitude,1,2,4,0.2,False,0.0
+Human Factors.Situational Awareness,"Anomaly.Conflict.Ground Conflict, Critical",1,2,4,0.2,False,0.0
+Human Factors.Workload,Result.Flight Crew.Landed As Precaution,1,3,4,0.2,False,0.0
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Regained Aircraft Control,0,3,4,0.2,False,0.0
+Flight Conditions.VMC,Anomaly.Ground Excursion.Runway,0,2,4,0.2,False,0.0
+Flight Conditions.VMC,Result.Flight Crew.Landed As Precaution,0,3,4,0.2,False,0.0
+Human Factors.Troubleshooting,Contributing Factors / Situations.Chart Or Publication,1,1,4,0.2,False,0.0
+Function.Pilot Not Flying,Qualification.Maintenance.Airframe,0,0,4,0.2,False,0.0
+Function.Pilot Not Flying,Qualification.Maintenance.Powerplant,0,0,4,0.2,False,0.0
+Mission.Passenger,Anomaly.Deviation / Discrepancy - Procedural.Clearance,0,2,4,0.2,False,0.0
+Qualification.Flight Crew.Multiengine,Human Factors.Workload,0,1,4,0.2,False,0.0
+Mission.Passenger,Result.Flight Crew.Became Reoriented,0,3,4,0.2,False,0.0
+Problem.Malfunctioning,Human Factors.Fatigue,1,1,4,0.2,False,0.0
+Human Factors.Situational Awareness,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,1,2,4,0.2,False,0.0
+Human Factors.Troubleshooting,Result.Flight Crew.Regained Aircraft Control,1,3,4,0.2,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.Flight Crew.Rejected Takeoff,0,3,4,0.2,False,0.0
+Mission.Passenger,Light.Daylight,0,0,4,0.2,False,0.0
+Contributing Factors / Situations.Human Factors,Anomaly.Inflight Event / Encounter.CFTT / CFIT,1,2,4,0.2,False,0.0
+Qualification.Flight Crew.Instrument,Result.Flight Crew.Regained Aircraft Control,0,3,3,0.15,False,0.0
+Light.Daylight,Qualification.Flight Crew.Private,0,0,3,0.15,False,0.0
+Flight Phase.Cruise,Function.Technician,0,0,3,0.15,False,0.0
+Flight Phase.Cruise,Function.Local,0,0,3,0.15,False,0.0
+Problem.Malfunctioning,Result.Aircraft.Aircraft Damaged,1,3,3,0.15,False,0.0
+Function.Pilot Flying,Aircraft Operator.Air Carrier,0,0,3,0.15,False,0.0
+Function.Pilot Flying,Human Factors.Time Pressure,0,1,3,0.15,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Route In Use.Vectors,0,0,3,0.15,False,0.0
+Light.Daylight,Anomaly.Inflight Event / Encounter.Weather / Turbulence,0,2,3,0.15,False,0.0
+Flight Plan.IFR,Route In Use.Vectors,0,0,3,0.15,False,0.0
+Mission.Passenger,Result.General.Flight Cancelled / Delayed,0,3,3,0.15,False,0.0
+Mission.Personal,Function.Pilot Flying,0,0,3,0.15,False,0.0
+Qualification.Air Traffic Control.Fully Certified,Anomaly.ATC Issue.All Types,0,2,3,0.15,False,0.0
+Function.Instructor,Qualification.Flight Crew.Private,0,0,3,0.15,False,0.0
+Qualification.Flight Crew.Multiengine,Human Factors.Situational Awareness,0,1,3,0.15,False,0.0
+Light.Daylight,Flight Phase.Landing,0,0,3,0.15,False,0.0
+Problem.Malfunctioning,Human Factors.Distraction,1,1,3,0.15,False,0.0
+Problem.Malfunctioning,Result.Flight Crew.Returned To Clearance,1,3,3,0.15,False,0.0
+Contributing Factors / Situations.Human Factors,Anomaly.Deviation / Discrepancy - Procedural.Hazardous Material Violation,1,2,3,0.15,False,0.0
+Contributing Factors / Situations.Procedure,Anomaly.Deviation - Speed.All Types,1,2,3,0.15,False,0.0
+Qualification.Flight Crew.Multiengine,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,0,2,3,0.15,False,0.0
+Light.Daylight,Human Factors.Time Pressure,0,1,3,0.15,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Phase.Takeoff / Launch,0,0,3,0.15,False,0.0
+Flight Plan.IFR,Result.General.Flight Cancelled / Delayed,0,3,3,0.15,False,0.0
+Mission.Passenger,Result.General.Maintenance Action,0,3,3,0.15,False,0.0
+Flight Plan.IFR,Result.Flight Crew.Overcame Equipment Problem,0,3,3,0.15,False,0.0
+Qualification.Flight Crew.Multiengine,Flight Phase.Cruise,0,0,3,0.15,False,0.0
+Aircraft Operator.FBO,Mission.Training,0,0,3,0.15,False,0.0
+Aircraft Operator.Personal,Qualification.Flight Crew.Student,0,0,3,0.15,False,0.0
+Function.Pilot Flying,Flight Phase.Taxi,0,0,3,0.15,False,0.0
+Qualification.Flight Crew.Multiengine,Result.Flight Crew.Returned To Departure Airport,0,3,2,0.1,False,0.0
+Light.Daylight,Flight Plan.VFR,0,0,2,0.1,False,0.0
+Flight Phase.Cruise,Result.Aircraft.Aircraft Damaged,0,3,2,0.1,False,0.0
+Problem.Malfunctioning,Result.Flight Crew.Inflight Shutdown,1,3,2,0.1,False,0.0
+Human Factors.Situational Awareness,Result.Aircraft.Aircraft Damaged,1,3,2,0.1,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Human Factors.Workload,0,1,2,0.1,False,0.0
+Aircraft Operator.Air Carrier,Contributing Factors / Situations.Aircraft,0,1,2,0.1,False,0.0
+Mission.Training,Route In Use.Vectors,0,0,2,0.1,False,0.0
+Flight Plan.IFR,Result.Air Traffic Control.Issued Advisory / Alert,0,3,2,0.1,False,0.0
+Flight Phase.Cruise,Airspace.Class C,0,0,2,0.1,False,0.0
+Problem.Malfunctioning,Human Factors.Time Pressure,1,1,2,0.1,False,0.0
+Problem.Malfunctioning,Result.Air Traffic Control.Issued Advisory / Alert,1,3,2,0.1,False,0.0
+Human Factors.Troubleshooting,Contributing Factors / Situations.Environment - Non Weather Related,1,1,2,0.1,False,0.0
+Human Factors.Troubleshooting,Contributing Factors / Situations.Airspace Structure,1,1,2,0.1,False,0.0
+Human Factors.Troubleshooting,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,1,2,2,0.1,False,0.0
+Contributing Factors / Situations.Procedure,Problem.Failed,1,1,2,0.1,False,0.0
+Contributing Factors / Situations.Procedure,Human Factors.Physiological - Other,1,1,2,0.1,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.ATC Issue.All Types,0,2,2,0.1,False,0.0
+Light.Daylight,Airspace.Class D,0,0,2,0.1,False,0.0
+Aircraft Operator.Air Carrier,Result.General.Flight Cancelled / Delayed,0,3,2,0.1,False,0.0
+Aircraft Operator.Personal,Human Factors.Communication Breakdown,0,1,2,0.1,False,0.0
+Function.Pilot Flying,Human Factors.Distraction,0,1,2,0.1,False,0.0
+Light.Daylight,Airspace.Class E,0,0,2,0.1,False,0.0
+Flight Plan.IFR,Light.Daylight,0,0,2,0.1,False,0.0
+Function.Pilot Flying,Mission.Passenger,0,0,2,0.1,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,0,2,2,0.1,False,0.0
+Human Factors.Communication Breakdown,Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,1,2,2,0.1,False,0.0
+Human Factors.Workload,Contributing Factors / Situations.Airport,1,1,2,0.1,False,0.0
+Aircraft Operator.Air Carrier,Result.Flight Crew.Overcame Equipment Problem,0,3,2,0.1,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Flight Phase.Parked,0,0,2,0.1,False,0.0
+Function.Pilot Flying,Contributing Factors / Situations.Weather,0,1,2,0.1,False,0.0
+Qualification.Flight Crew.Multiengine,Function.Pilot Flying,0,0,2,0.1,False,0.0
+Contributing Factors / Situations.Software and Automation,Anomaly.Aircraft Equipment.Critical,1,2,2,0.1,False,0.0
+Aircraft Operator.Personal,Airspace.Class C,0,0,2,0.1,False,0.0
+Human Factors.Situational Awareness,Contributing Factors / Situations.Weather,1,1,2,0.1,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.General.Flight Cancelled / Delayed,0,3,1,0.05,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Aircraft Equipment.Critical,0,2,1,0.05,False,0.0
+Flight Phase.Cruise,Weather Elements / Visibility.Windshear,0,0,1,0.05,False,0.0
+Flight Phase.Cruise,Flight Conditions.Marginal,0,0,1,0.05,False,0.0
+Problem.Malfunctioning,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,1,2,1,0.05,False,0.0
+Function.Single Pilot,Contributing Factors / Situations.Procedure,0,1,1,0.05,False,0.0
+Function.Single Pilot,Human Factors.Communication Breakdown,0,1,1,0.05,False,0.0
+Flight Phase.Parked,Contributing Factors / Situations.Human Factors,0,1,1,0.05,False,0.0
+Flight Conditions.VMC,Aircraft Operator.Personal,0,0,1,0.05,False,0.0
+Aircraft Operator.Personal,Function.Single Pilot,0,0,1,0.05,False,0.0
+Mission.Training,Function.Single Pilot,0,0,1,0.05,False,0.0
+Mission.Training,Aircraft Operator.FBO,0,0,1,0.05,False,0.0
+Qualification.Flight Crew.Multiengine,Human Factors.Troubleshooting,0,1,1,0.05,False,0.0
+Light.Daylight,Result.Flight Crew.Executed Go Around / Missed Approach,0,3,1,0.05,False,0.0
+Flight Phase.Cruise,Anomaly.Ground Excursion.Runway,0,2,1,0.05,False,0.0
+Problem.Malfunctioning,Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance,1,2,1,0.05,False,0.0
+Problem.Malfunctioning,Anomaly.Flight Deck / Cabin / Aircraft Event.Illness / Injury,1,2,1,0.05,False,0.0
+Contributing Factors / Situations.Procedure,Anomaly.Inflight Event / Encounter.Weather / Turbulence,1,2,1,0.05,False,0.0
+Contributing Factors / Situations.Procedure,Anomaly.Ground Event / Encounter.Loss Of Aircraft Control,1,2,1,0.05,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Ground Event / Encounter.Ground Equipment Issue,0,2,1,0.05,False,0.0
+Light.Daylight,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,0,2,1,0.05,False,0.0
+Contributing Factors / Situations.Procedure,Result.Flight Crew.Landed In Emergency Condition,1,3,1,0.05,False,0.0
+Function.Pilot Not Flying,Qualification.Flight Crew.Student,0,0,1,0.05,False,0.0
+Flight Phase.Taxi,Problem.Malfunctioning,0,1,1,0.05,False,0.0
+Mission.Training,Airspace.Class A,0,0,1,0.05,False,0.0
+Mission.Training,Light.Night,0,0,1,0.05,False,0.0
+Mission.Training,Flight Conditions.IMC,0,0,1,0.05,False,0.0
+Qualification.Flight Crew.Multiengine,Contributing Factors / Situations.Human Factors,0,1,1,0.05,False,0.0
+Aircraft Operator.Air Carrier,Anomaly.Deviation / Discrepancy - Procedural.Maintenance,0,2,1,0.05,False,0.0
+Problem.Malfunctioning,Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings,1,1,1,0.05,False,0.0
+Function.Pilot Flying,Result.Flight Crew.Became Reoriented,0,3,1,0.05,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.Flight Crew.Returned To Gate,0,3,1,0.05,False,0.0
+Mission.Passenger,Human Factors.Time Pressure,0,1,1,0.05,False,0.0
+Problem.Malfunctioning,Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy,1,2,1,0.05,False,0.0
+Contributing Factors / Situations.Procedure,Anomaly.Ground Excursion.Runway,1,2,1,0.05,False,0.0
+Contributing Factors / Situations.Procedure,Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control,1,2,1,0.05,False,0.0
+Function.Pilot Flying,Result.Aircraft.Aircraft Damaged,0,3,1,0.05,False,0.0
+Function.Pilot Flying,Anomaly.Ground Excursion.Runway,0,2,1,0.05,False,0.0
+Function.Pilot Flying,Result.Air Traffic Control.Provided Assistance,0,3,1,0.05,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Result.Air Traffic Control.Issued Advisory / Alert,0,3,1,0.05,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),"Anomaly.Conflict.Ground Conflict, Critical",0,2,1,0.05,False,0.0
+Function.Captain,Mission.Photo Shoot / Video,0,0,1,0.05,False,0.0
+Function.Captain,Aircraft Operator.Commercial Operator (UAS),0,0,1,0.05,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Contributing Factors / Situations.Weather,0,1,1,0.05,False,0.0
+Human Factors.Situational Awareness,Anomaly.Deviation - Track / Heading.All Types,1,2,1,0.05,False,0.0
+Function.Pilot Flying,Qualification.Flight Crew.Multiengine,0,0,1,0.05,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Anomaly.Deviation - Track / Heading.All Types,0,2,1,0.05,False,0.0
+Qualification.Flight Crew.Multiengine,Result.General.Maintenance Action,0,3,1,0.05,False,0.0
+Aircraft Operator.Personal,Maintenance Status.Maintenance Type.Unscheduled Maintenance,0,0,1,0.05,False,0.0
+Aircraft Operator.Personal,Maintenance Status.Maintenance Items Involved.Inspection,0,0,1,0.05,False,0.0
+Aircraft Operator.Personal,Anomaly.Deviation / Discrepancy - Procedural.Unauthorized Flight Operations (UAS),0,2,1,0.05,False,0.0
+Light.Daylight,Human Factors.Confusion,0,1,1,0.05,False,0.0
+Aircraft Operator.Personal,Mission.Training,0,0,1,0.05,False,0.0
+Function.Pilot Flying,Result.General.Flight Cancelled / Delayed,0,3,1,0.05,False,0.0
+Function.Pilot Flying,Result.Flight Crew.Overcame Equipment Problem,0,3,1,0.05,False,0.0
+Qualification.Flight Crew.Air Transport Pilot (ATP),Human Factors.Situational Awareness,0,1,1,0.05,False,0.0
+Problem.Malfunctioning,Anomaly.Inflight Event / Encounter.Weather / Turbulence,1,2,1,0.05,False,0.0
+Human Factors.Situational Awareness,Contributing Factors / Situations.Environment - Non Weather Related,1,1,1,0.05,False,0.0
+Qualification.Flight Crew.Multiengine,Result.Air Traffic Control.Provided Assistance,0,3,1,0.05,False,0.0
+Flight Conditions.VMC,Qualification.Flight Crew.Commercial,0,0,1,0.05,False,0.0

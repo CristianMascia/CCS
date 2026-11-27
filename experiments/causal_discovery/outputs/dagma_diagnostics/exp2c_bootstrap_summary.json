@@ -1,0 +1,19 @@
+{
+  "n_bootstrap": 20,
+  "tau": 0.01,
+  "elapsed_sec": 107.49,
+  "full_dag_edges": 1281,
+  "mean_boot_edges": 1379.75,
+  "std_boot_edges": 59.44,
+  "vs_full_shd_mean": 138.55,
+  "vs_full_shd_std": 46.05,
+  "vs_full_edge_f1_mean": 0.9473,
+  "vs_full_edge_f1_std": 0.0165,
+  "pairwise_shd_mean": 141.95,
+  "pairwise_edge_f1_mean": 0.9473,
+  "full_edges_freq_ge_50pct": 1278,
+  "full_edges_freq_ge_80pct": 1252,
+  "pct_full_edges_ge_50pct": 99.8,
+  "pct_full_edges_ge_80pct": 97.7,
+  "mean_freq_of_full_edges": 0.9834
+}

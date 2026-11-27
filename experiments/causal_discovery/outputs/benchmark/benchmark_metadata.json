@@ -1,0 +1,37 @@
+{
+  "DAGMA-Linear": {
+    "algorithm": "DAGMA-Linear",
+    "elapsed_sec": 6.21,
+    "cached": true
+  },
+  "DAGMA-Linear+Bias": {
+    "algorithm": "DAGMA-Linear+Bias",
+    "elapsed_sec": 2.16,
+    "cached": true
+  },
+  "DAGMA-MLP": {
+    "algorithm": "DAGMA-MLP",
+    "elapsed_sec": 256.8,
+    "cached": true
+  },
+  "NOTEARS-Logistic": {
+    "algorithm": "NOTEARS-Logistic",
+    "elapsed_sec": 248.6,
+    "cached": true
+  },
+  "DAG-GNN": {
+    "algorithm": "DAG-GNN",
+    "elapsed_sec": 12.35,
+    "cached": true
+  },
+  "BOSS-BIC": {
+    "algorithm": "BOSS-BIC",
+    "elapsed_sec": 69.01,
+    "cached": true
+  },
+  "DirectLiNGAM": {
+    "algorithm": "DirectLiNGAM",
+    "elapsed_sec": 236.77,
+    "cached": true
+  }
+}

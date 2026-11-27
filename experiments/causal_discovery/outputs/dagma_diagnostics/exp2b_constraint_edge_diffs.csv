@@ -1,0 +1,4 @@
+reference,target,ref_edges,other_edges,common_edges,added_edges,removed_edges,reversed_edges,shd,edge_precision,edge_recall,edge_f1,skeleton_f1
+unconstrained_no_pp,minimal_old_no_pp,1737,1639,1573,64,162,2,228,0.9597,0.9056,0.9319,0.9331
+unconstrained_no_pp,tiered_no_pp,1737,1281,1141,127,583,13,723,0.8907,0.6569,0.7561,0.7647
+tiered_no_pp,tiered_with_pp (shared 165 nodes),1281,1435,1269,163,9,3,175,0.8843,0.9906,0.9345,0.9367

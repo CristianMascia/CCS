@@ -1,0 +1,414 @@
+{
+  "target": "Result.Flight Crew.Landed In Emergency Condition",
+  "n_nodes": 18,
+  "edges": [
+    {
+      "source": "Contributing Factors / Situations.Software and Automation",
+      "target": "Anomaly.Aircraft Equipment.Less Severe",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": 0.631,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings",
+      "target": "Anomaly.Aircraft Equipment.Less Severe",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": 0.628,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.Aircraft",
+      "target": "Anomaly.Aircraft Equipment.Less Severe",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": 0.617,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Problem.Improperly Operated",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": 0.611,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": -0.607,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.Aircraft",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": 0.604,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Problem.Failed",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": 0.599,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.Software and Automation",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": -0.592,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.58,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Function.Person Manipulating Controls (UAS)",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": -0.568,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Taxi",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": -0.567,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Climb",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.567,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.557,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Climb",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 0,
+      "target_tier": 2,
+      "weight": 0.546,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Anomaly.Aircraft Equipment.Critical",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 2,
+      "target_tier": 3,
+      "weight": 0.54,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Problem.Failed",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 1,
+      "target_tier": 3,
+      "weight": 0.54,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Anomaly.Aircraft Equipment.Less Severe",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 2,
+      "target_tier": 3,
+      "weight": -0.534,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Airspace.Class A",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.518,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Contributing Factors / Situations.Software and Automation",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.515,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.Aircraft",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 1,
+      "target_tier": 3,
+      "weight": 0.51,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Parked",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 0,
+      "target_tier": 3,
+      "weight": -0.491,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Taxi",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 0,
+      "target_tier": 2,
+      "weight": -0.49,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Function.Person Manipulating Controls (UAS)",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 0,
+      "target_tier": 2,
+      "weight": -0.487,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Taxi",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 0,
+      "target_tier": 3,
+      "weight": -0.481,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Airspace.Class A",
+      "target": "Problem.Failed",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.442,
+      "boot_freq": 0.9
+    },
+    {
+      "source": "Flight Phase.Climb",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 0,
+      "target_tier": 3,
+      "weight": 0.429,
+      "boot_freq": 0.95
+    },
+    {
+      "source": "Flight Phase.Taxi",
+      "target": "Contributing Factors / Situations.Software and Automation",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": -0.428,
+      "boot_freq": 0.9
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 0,
+      "target_tier": 3,
+      "weight": 0.414,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Route In Use.Direct",
+      "target": "Problem.Failed",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.394,
+      "boot_freq": 0.75
+    },
+    {
+      "source": "Function.Person Manipulating Controls (UAS)",
+      "target": "Contributing Factors / Situations.Software and Automation",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.384,
+      "boot_freq": 0.65
+    },
+    {
+      "source": "Airspace.Class A",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 0,
+      "target_tier": 2,
+      "weight": 0.382,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 0,
+      "target_tier": 2,
+      "weight": 0.37,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Problem.Improperly Operated",
+      "target": "Anomaly.Aircraft Equipment.Less Severe",
+      "source_tier": 1,
+      "target_tier": 2,
+      "weight": 0.365,
+      "boot_freq": 0.75
+    },
+    {
+      "source": "Flight Conditions.VMC",
+      "target": "Light.Daylight",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.334,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Light.Daylight",
+      "target": "Contributing Factors / Situations.ATC Equipment / Nav Facility / Buildings",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": -0.332,
+      "boot_freq": 0.7
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Problem.Failed",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.302,
+      "boot_freq": 0.8
+    },
+    {
+      "source": "Route In Use.Direct",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.3,
+      "boot_freq": 0.55
+    },
+    {
+      "source": "Problem.Failed",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 1,
+      "target_tier": 1,
+      "weight": 0.296,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Flight Conditions.VMC",
+      "target": "Flight Phase.Parked",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.281,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Airspace.Class A",
+      "target": "Result.Flight Crew.Landed In Emergency Condition",
+      "source_tier": 0,
+      "target_tier": 3,
+      "weight": 0.273,
+      "boot_freq": 0.7
+    },
+    {
+      "source": "Flight Conditions.VMC",
+      "target": "Contributing Factors / Situations.Aircraft",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.263,
+      "boot_freq": 0.85
+    },
+    {
+      "source": "Flight Phase.Climb",
+      "target": "Problem.Failed",
+      "source_tier": 0,
+      "target_tier": 1,
+      "weight": 0.258,
+      "boot_freq": 0.8
+    },
+    {
+      "source": "Airspace.Class B",
+      "target": "Flight Phase.Climb",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.247,
+      "boot_freq": 0.75
+    },
+    {
+      "source": "Flight Conditions.VMC",
+      "target": "Function.Person Manipulating Controls (UAS)",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.234,
+      "boot_freq": 0.95
+    },
+    {
+      "source": "Airspace.Class A",
+      "target": "Flight Phase.Cruise",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.231,
+      "boot_freq": 1.0
+    },
+    {
+      "source": "Contributing Factors / Situations.Aircraft",
+      "target": "Problem.Improperly Operated",
+      "source_tier": 1,
+      "target_tier": 1,
+      "weight": 0.224,
+      "boot_freq": 0.95
+    },
+    {
+      "source": "Light.Daylight",
+      "target": "Flight Phase.Parked",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.213,
+      "boot_freq": 0.75
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Route In Use.Direct",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.209,
+      "boot_freq": 0.7
+    },
+    {
+      "source": "Light.Daylight",
+      "target": "Route In Use.Direct",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": 0.209,
+      "boot_freq": 0.55
+    },
+    {
+      "source": "Flight Conditions.VMC",
+      "target": "Anomaly.Aircraft Equipment.Critical",
+      "source_tier": 0,
+      "target_tier": 2,
+      "weight": 0.206,
+      "boot_freq": 0.65
+    },
+    {
+      "source": "Flight Phase.Cruise",
+      "target": "Airspace.Class B",
+      "source_tier": 0,
+      "target_tier": 0,
+      "weight": -0.203,
+      "boot_freq": 0.35
+    }
+  ]
+}
