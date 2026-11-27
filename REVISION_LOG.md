@@ -11,8 +11,8 @@ Questo documento traccia in modo incrementale **tutte le modifiche metodologiche
 | Punto | Area | Criticità Revisori Coperte | Stato | Commit |
 | :---: | :--- | :--- | :---: | :---: |
 | **1** | Preprocessing ASRS pulito, zero data leakage, gestione `None Reported` | R1.6, R3.4 (parte dati) | **Completato** | `80e456d` |
-| **2** | Causal Tiers, stabilità DAGMA (sweep $\tau$, ablation, 20× bootstrap), benchmark algoritmi causal discovery | AE, R1.2, R1.4, R1.5, R2.5, R3.3 | **Completato** | *(in corso)* |
-| **3** | Formulazione $S_{\text{str}}$, baseline in-support vs `do(X=0)`, gestione CI | AE, R1.2, R1.3, R3.3, R3.4 (parte CI) | Da iniziare | — |
+| **2** | Causal Tiers, stabilità DAGMA (sweep $\tau$, ablation, 20× bootstrap), benchmark algoritmi causal discovery | AE, R1.2, R1.4, R1.5, R2.5, R3.3 | **Completato** | `6c9caa1` |
+| **3** | Formulazione $S_{\text{str}}$, baseline in-support vs `do(X=0)`, gestione CI epistemici | AE, R1.2, R1.3, R3.3, R3.4 (parte CI) | **Completato** | *(in corso)* |
 | **4** | Componente narrativa $S_{\text{nar}}$, fix bug `CCS.py:203`, fix 61% missing RQ3, validazione estrattore LLM | R2.3, R3.5 | Da iniziare | — |
 | **5** | Estensione validazione sintetica RQ1–RQ2 (misspecificazione strutturale + rumore senza soglia 0.5) | R3.2 | Da iniziare | — |
 | **6** | Rafforzamento RQ3 (hard negatives *near-valid* + baseline correlazionale + monotonicità) | R3.1, R3.4 | Da iniziare | — |
@@ -105,3 +105,40 @@ Diagnostica eseguita su `ASRS_train` (4.177 × 165):
 - **Tipo di variabili & Sparsità:** 100% binarie $\{0,1\}$, **88,56% di zeri**; prevalenza mediana `6,1%` (79,4% delle feature $< 15\%$, 44,2% $< 5\%$, max `68,6%` per `Qualification.Flight Crew.Instrument`). → Impone **loss logistica con intercetta libera $b$** (altrimenti l'algoritmo crea un hub artificiale sul nodo più frequente) oppure score discreti/centrati.
 - **Rango e Collinearità:** Rango pieno `165/165` (0 colonne duplicate); 16 coppie con $|r|>0.7$, solo 1 con $|r|>0.9$ e 1 con $r<-0.5$.
 - **Non-Gaussianità:** Skewness mediana `3,67`, excess kurtosis mediana `11,45` (max `99,43`). → Spiega la buona performance empirica di `DirectLiNGAM`, ma i dati binari violano l'assunzione teorica LiNGAM di rumore additivo continuo indipendente; perciò **`DAGMA-Linear+Bias` (logistic)** è la scelta sia **teoricamente più coerente** sia **empiricamente migliore** (con `BOSS-BIC` come seconda alternativa score-based ultra-parsimoniosa).
+
+---
+
+## Punto 3 — Formulazione di $S_{\text{str}}(e)$, Baseline In-Support e Gestione CI Epistemici
+
+**Cartella sperimentale dedicata:** `experiments/ccs_formulation/`
+- [ccs_variants.py](experiments/ccs_formulation/ccs_variants.py)
+- [run_point3_experiments.py](experiments/ccs_formulation/run_point3_experiments.py)
+
+### Modifiche metodologiche chiave (risolve AE, R1.2, R1.3, R3.3, R3.4)
+1. **Sostituzione della baseline `all_zero` fuori supporto con baseline *in-support* (`nominal` e `marginal`):**
+   - `all_zero` ($P(Y=1 \mid do(\mathbf{X}=\mathbf{0}))$): media sui 26 `Result.*` pari a `0,0145` (0/5.223 eventi nel supporto empirico).
+   - **`nominal` (Profilo di volo nominale *in-support*, raccomandata):** fissa Tier 0 su un volo commerciale di routine (`VMC`, `Daylight`, `Air Carrier`, `Passenger`, `IFR`, `Cruise`, `Direct`, `Captain`, `Pilot Flying`, `ATP`, `Multiengine`, `Instrument`) e Tier 1–2 a `0` (assenza di guasti, fattori umani critici e anomalie); probabilità media di riferimento `0,0325`. Eguaglia le prestazioni di `all_zero` eliminando completamente l'estrapolazione fuori supporto.
+   - **`marginal` / `marginal_norm` ($P_{\text{train}}(Y=1)$, media `0,0872`):** riferimento conservativo zero-parametri (*causal lift over historical base-rate*), azzera il `92,2%` dei target random per `LB <= 0`.
+2. **Intervento stratificato congiuntivo (`tiered_chain_geom`):**
+   - Intervenire solo sui genitori diretti di `Result` (`direct_all_ancestors`) non penalizza incoerenze interne tra contesto operativo e anomalie (es. `Cruise` + `Ground Strike`: `AUROC(Anomaly-Swap) = 0,825`); intervenire solo su Tier 0–1 (`root_propagated`) ignora le anomalie dichiarate nello scenario (`AUROC(Anomaly-Swap) = 0,500`).
+   - La nuova formulazione congiuntiva **`tiered_chain_geom`** combina via media geometrica la consistenza dell'esito (Tier 3 dati Tier 0–2) e la consistenza delle anomalie intermedie (Tier 2 dati Tier 0–1):
+     $$S_{\text{str}}^{\text{chain}}(e) = \sqrt{S_{\text{res}}(e) \cdot S_{\text{anom}}(e)}$$
+     In questo modo **entrambi** gli anelli della catena causale devono essere coerenti per ottenere un punteggio alto.
+3. **Intervalli di Confidenza (CI) epistemici tramite 25 modelli bootstrap su `ASRS_train` (R3.4):**
+   - Nel vecchio codice `gcm.confidence_intervals` catturava solo il rumore Monte Carlo di un modello fisso. L'ensemble di 25 SCM bootstrap fittati su `ASRS_train` cattura la vera incertezza epistemica da campione finito (`mediana ampiezza CI al 95% = 0,129`).
+   - L'analisi di sensibilità ([point3_ci_sensitivity.csv](experiments/ccs_formulation/outputs/point3_ci_sensitivity.csv)) dimostra che: (i) la regola `LB <= 0` da sola filtra già il `73,6%` dei target random (vs `11,1%` reali) ed è stabile su `CL ∈ {0.90, 0.95, 0.99}` (`AUROC = 0,969 / 0,969 / 0,965`); (ii) soglie `max_width` troppo strette (`0,05–0,10`) scartano il 68–85% dei target reali, mentre `max_width = 0,30` (scarta `1,7%`) o `∞` (`0%`) preserva piena discriminazione.
+
+### Risultati Principali (`N = 150` per coorte su `ASRS_test`, [point3_ablation_matrix.csv](experiments/ccs_formulation/outputs/point3_ablation_matrix.csv))
+
+| Intervention Scope | Baseline | AUROC vs Random | AUROC vs HardNeg (Result-Swap) | AUROC vs HardNeg (Anomaly-Swap) | Media 3 Benchmark | Zeroed LB (Real / Rand) |
+| :--- | :--- | ---: | ---: | ---: | ---: | :---: |
+| `direct_all_ancestors` | `all_zero` *(vecchia)* | 0,9458 | **0,9137** | 0,8204 | 0,8933 | 7,4% / 59,1% |
+| `direct_all_ancestors` | `nominal` *(in-support)* | 0,9447 | 0,9087 | 0,8248 | 0,8927 | 11,1% / 73,6% |
+| `direct_all_ancestors` | `marginal_norm` *(in-support)* | 0,9153 | 0,8728 | 0,8251 | 0,8711 | 24,3% / 92,2% |
+| `root_propagated` | `nominal` | 0,9331 | 0,8829 | 0,5000 | 0,7720 | 14,5% / 68,7% |
+| `tiered_chain` *(additiva)* | `nominal` | **0,9847** | 0,7976 | 0,9513 | 0,9112 | 11,1% / 73,6% |
+| **`tiered_chain_geom`** *(congiuntiva)* | **`nominal` *(raccomandata)*** | **0,9688** | **0,8764** | **0,9530** | **0,9327** | **11,1% / 73,6%** |
+| `tiered_chain_geom` | `marginal_norm` | 0,9249 | 0,8432 | 0,9133 | 0,8938 | 24,3% / 92,2% |
+| `tiered_chain_geom` | `all_zero` | 0,9722 | 0,8810 | 0,9602 | 0,9378 | 7,4% / 59,1% |
+
+- **Output salvati:** [baseline_diagnostics.csv](experiments/ccs_formulation/outputs/baseline_diagnostics.csv), [point3_ablation_matrix.csv](experiments/ccs_formulation/outputs/point3_ablation_matrix.csv), [point3_ci_sensitivity.csv](experiments/ccs_formulation/outputs/point3_ci_sensitivity.csv), [point3_ablation_plot.pdf](experiments/ccs_formulation/outputs/point3_ablation_plot.pdf), [point3_metadata.json](experiments/ccs_formulation/outputs/point3_metadata.json).

@@ -1,0 +1,27 @@
+result,p_marginal_emp,p_all_zero_do0,p_nominal_flight,n_parents
+Result.General.Evacuated,0.0172,0.0018,0.0018,3
+Result.General.Flight Cancelled / Delayed,0.1798,0.0338,0.1,14
+Result.General.Maintenance Action,0.2004,0.0242,0.0647,21
+Result.General.Release Refused / Aircraft Not Accepted,0.0103,0.0033,0.0033,1
+Result.Flight Crew.Became Reoriented,0.0807,0.0134,0.0375,14
+Result.Flight Crew.Diverted,0.1154,0.0132,0.0624,14
+Result.Flight Crew.Executed Go Around / Missed Approach,0.0342,0.0119,0.0119,5
+Result.Flight Crew.Exited Penetrated Airspace,0.0103,0.0019,0.0005,6
+Result.Flight Crew.FLC Overrode Automation,0.0141,0.0054,0.0054,3
+Result.Flight Crew.FLC Complied With Automation / Advisory,0.05,0.0078,0.0542,8
+Result.Flight Crew.Inflight Shutdown,0.0223,0.001,0.001,3
+Result.Flight Crew.Landed As Precaution,0.0668,0.005,0.021,10
+Result.Flight Crew.Landed In Emergency Condition,0.1532,0.0173,0.0269,19
+Result.Flight Crew.Overcame Equipment Problem,0.2128,0.0271,0.0483,19
+Result.Flight Crew.Regained Aircraft Control,0.0979,0.0139,0.0262,16
+Result.Flight Crew.Rejected Takeoff,0.023,0.0014,0.0014,2
+Result.Flight Crew.Requested ATC Assistance / Clarification,0.2277,0.0481,0.0945,17
+Result.Flight Crew.Returned To Clearance,0.0383,0.0078,0.0154,7
+Result.Flight Crew.Returned To Departure Airport,0.1202,0.0047,0.0047,19
+Result.Flight Crew.Returned To Gate,0.0318,0.0023,0.003,5
+Result.Flight Crew.Took Evasive Action,0.1044,0.0218,0.0402,16
+Result.Air Traffic Control.Issued Advisory / Alert,0.05,0.0052,0.0091,13
+Result.Air Traffic Control.Issued New Clearance,0.0936,0.0382,0.0673,15
+Result.Air Traffic Control.Provided Assistance,0.2011,0.0187,0.1157,16
+Result.Aircraft.Aircraft Damaged,0.0893,0.0424,0.0124,9
+Result.Aircraft.Equipment Problem Dissipated,0.0223,0.0062,0.0165,3

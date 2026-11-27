@@ -1,0 +1,7 @@
+{
+  "dag_path": "../causal_discovery/outputs/dagma_biased_diagnostics/dag_dagma_biased_tiered.gml",
+  "n_eval_per_cohort": 150,
+  "n_bootstrap_models": 25,
+  "dowhy_gcm_mean_abs_diff": 0.06605,
+  "elapsed_sec": 168.6
+}
