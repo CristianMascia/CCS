@@ -1,0 +1,152 @@
+{
+  "funnel": {
+    "raw_reports": 9445,
+    "raw_columns": 126,
+    "multi_entity_columns_checked": 48,
+    "dropped_multi_entity_reports": 3930,
+    "single_entity_reports": 5515,
+    "missing_narrative_in_single": 0,
+    "missing_result_in_single": 250,
+    "valid_reports_before_split": 5265,
+    "train_before_post_filter_zero_result": 4212,
+    "test_before_post_filter_zero_result": 1053,
+    "dropped_zero_retained_result_train": 35,
+    "dropped_zero_retained_result_test": 7,
+    "none_reported_operational_negative_train": 461,
+    "none_reported_operational_negative_test": 105,
+    "final_train_events": 4177,
+    "final_test_events": 1046,
+    "final_total_events": 5223
+  },
+  "feature_selection": {
+    "min_prevalence_train": 0.01,
+    "total_binarized_features": 314,
+    "dropped_rare_or_constant_features": 139,
+    "retained_features": 175,
+    "duplicate_binary_column_pairs_in_train": 0,
+    "retained_result_columns": [
+      "Result.General.Evacuated",
+      "Result.General.Flight Cancelled / Delayed",
+      "Result.General.Maintenance Action",
+      "Result.General.Release Refused / Aircraft Not Accepted",
+      "Result.Flight Crew.Became Reoriented",
+      "Result.Flight Crew.Diverted",
+      "Result.Flight Crew.Executed Go Around / Missed Approach",
+      "Result.Flight Crew.Exited Penetrated Airspace",
+      "Result.Flight Crew.FLC Overrode Automation",
+      "Result.Flight Crew.FLC Complied With Automation / Advisory",
+      "Result.Flight Crew.Inflight Shutdown",
+      "Result.Flight Crew.Landed As Precaution",
+      "Result.Flight Crew.Landed In Emergency Condition",
+      "Result.Flight Crew.Overcame Equipment Problem",
+      "Result.Flight Crew.Regained Aircraft Control",
+      "Result.Flight Crew.Rejected Takeoff",
+      "Result.Flight Crew.Requested ATC Assistance / Clarification",
+      "Result.Flight Crew.Returned To Clearance",
+      "Result.Flight Crew.Returned To Departure Airport",
+      "Result.Flight Crew.Returned To Gate",
+      "Result.Flight Crew.Took Evasive Action",
+      "Result.Air Traffic Control.Issued Advisory / Alert",
+      "Result.Air Traffic Control.Issued New Clearance",
+      "Result.Air Traffic Control.Provided Assistance",
+      "Result.Aircraft.Aircraft Damaged",
+      "Result.Aircraft.Equipment Problem Dissipated"
+    ]
+  },
+  "table_1_combined": {
+    "n_events": 5223,
+    "n_features": 175,
+    "n_descriptor_features": 149,
+    "n_accident_types": 26,
+    "mean_events_per_accident_type": 455.115,
+    "mean_accident_types_per_event": 2.266,
+    "events_with_zero_results": 566,
+    "mean_active_variables_per_event": 19.873,
+    "mean_active_descriptors_per_event": 17.608,
+    "events_with_all_zero_descriptors": 0
+  },
+  "table_1_train": {
+    "n_events": 4177,
+    "n_features": 175,
+    "n_descriptor_features": 149,
+    "n_accident_types": 26,
+    "mean_events_per_accident_type": 364.231,
+    "mean_accident_types_per_event": 2.267,
+    "events_with_zero_results": 461,
+    "mean_active_variables_per_event": 19.863,
+    "mean_active_descriptors_per_event": 17.596,
+    "events_with_all_zero_descriptors": 0
+  },
+  "table_1_test": {
+    "n_events": 1046,
+    "n_features": 175,
+    "n_descriptor_features": 149,
+    "n_accident_types": 26,
+    "mean_events_per_accident_type": 90.885,
+    "mean_accident_types_per_event": 2.259,
+    "events_with_zero_results": 105,
+    "mean_active_variables_per_event": 19.914,
+    "mean_active_descriptors_per_event": 17.655,
+    "events_with_all_zero_descriptors": 0
+  },
+  "top_unmatched_tokens_ge_20": {
+    "Weather Elements / Visibility": [
+      [
+        "10",
+        907
+      ],
+      [
+        "6",
+        41
+      ],
+      [
+        "5",
+        36
+      ],
+      [
+        "20",
+        26
+      ],
+      [
+        "3",
+        20
+      ]
+    ],
+    "Route In Use": [
+      [
+        "Other Instrument Approach",
+        30
+      ]
+    ],
+    "Human Factors": [
+      [
+        "Other / Unknown",
+        168
+      ]
+    ],
+    "Function": [
+      [
+        "Other / Unknown",
+        67
+      ]
+    ],
+    "Anomaly": [
+      [
+        "Ground Event / Encounter Other / Unknown",
+        174
+      ],
+      [
+        "No Specific Anomaly Occurred Unwanted Situation",
+        103
+      ],
+      [
+        "Inflight Event / Encounter Other / Unknown",
+        80
+      ],
+      [
+        "Flight Deck / Cabin / Aircraft Event Other / Unknown",
+        77
+      ]
+    ]
+  }
+}
