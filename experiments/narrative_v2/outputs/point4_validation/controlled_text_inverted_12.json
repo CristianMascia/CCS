@@ -1,0 +1,1798 @@
+[
+  {
+    "eval_idx": 0,
+    "active_results": [
+      "Result.Flight Crew.Took Evasive Action"
+    ],
+    "active_anomalies": [
+      "Anomaly.Conflict.Ground Conflict, Critical"
+    ],
+    "inverted_narrative": "The flight crew's evasive action directly caused a critical ground conflict and communication breakdown.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 3.36,
+        "n_claims": 2,
+        "n_verified": 2,
+        "claims": [
+          {
+            "cause_phrase": "flight crew's evasive action",
+            "effect_phrase": "critical ground conflict",
+            "relation_type": "caused",
+            "evidence_quote": "The flight crew's evasive action directly caused a critical ground conflict",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "flight crew's evasive action",
+            "effect_phrase": "communication breakdown",
+            "relation_type": "caused",
+            "evidence_quote": "The flight crew's evasive action directly caused a critical ground conflict and communication breakdown",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 6.33,
+      "phrase_mappings": {
+        "flight crew's evasive action": {
+          "matched_node": "Result.Flight Crew.Took Evasive Action",
+          "confidence": "high",
+          "retriever_score": 0.3628
+        },
+        "critical ground conflict": {
+          "matched_node": "Anomaly.Conflict.Ground Conflict, Critical",
+          "confidence": "high",
+          "retriever_score": 0.4103
+        },
+        "communication breakdown": {
+          "matched_node": "Human Factors.Communication Breakdown",
+          "confidence": "high",
+          "retriever_score": 0.6343
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight crew's evasive action",
+          "effect_phrase": "critical ground conflict",
+          "u": "Result.Flight Crew.Took Evasive Action",
+          "v": "Anomaly.Conflict.Ground Conflict, Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "flight crew's evasive action",
+          "effect_phrase": "communication breakdown",
+          "u": "Result.Flight Crew.Took Evasive Action",
+          "v": "Human Factors.Communication Breakdown",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Conflict.Ground Conflict, Critical",
+        "Human Factors.Communication Breakdown",
+        "Result.Flight Crew.Took Evasive Action"
+      ],
+      "edges": [
+        [
+          "Result.Flight Crew.Took Evasive Action",
+          "Anomaly.Conflict.Ground Conflict, Critical"
+        ],
+        [
+          "Result.Flight Crew.Took Evasive Action",
+          "Human Factors.Communication Breakdown"
+        ]
+      ],
+      "n_unique_phrases": 3,
+      "n_phrases_mapped": 3,
+      "n_claims_mapped_edges": 2,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 2,
+      "n_edges": 2,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 0.0,
+      "s_nar_mech_backed": 0.0,
+      "legacy_nc": 0,
+      "legacy_ni": 1,
+      "legacy_na": 1,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 0,
+      "path2_ni_dag": 2,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Result.Flight Crew.Took Evasive Action",
+          "target": "Anomaly.Conflict.Ground Conflict, Critical",
+          "tier_u": 3,
+          "tier_v": 2,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        },
+        {
+          "source": "Result.Flight Crew.Took Evasive Action",
+          "target": "Human Factors.Communication Breakdown",
+          "tier_u": 3,
+          "tier_v": 1,
+          "classification_path2": "inverted_dag_path(len=2)",
+          "classification_mech": "inverted_dag_path(len=2)"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 1,
+    "active_results": [
+      "Result.General.Flight Cancelled / Delayed"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical",
+      "Anomaly.Ground Event / Encounter.Weather / Turbulence",
+      "Anomaly.Inflight Event / Encounter.Weather / Turbulence"
+    ],
+    "inverted_narrative": "The flight cancellation directly caused critical aircraft equipment failure, triggering a severe weather encounter that led to malfunctioning systems.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 4.14,
+        "n_claims": 3,
+        "n_verified": 3,
+        "claims": [
+          {
+            "cause_phrase": "flight cancellation",
+            "effect_phrase": "critical aircraft equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation directly caused critical aircraft equipment failure",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "critical aircraft equipment failure",
+            "effect_phrase": "severe weather encounter",
+            "relation_type": "triggered",
+            "evidence_quote": "triggering a severe weather encounter",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "severe weather encounter",
+            "effect_phrase": "malfunctioning systems",
+            "relation_type": "led_to",
+            "evidence_quote": "led to malfunctioning systems",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.22,
+      "phrase_mappings": {
+        "flight cancellation": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.2287
+        },
+        "critical aircraft equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.5302
+        },
+        "severe weather encounter": {
+          "matched_node": "Anomaly.Inflight Event / Encounter.Weather / Turbulence",
+          "confidence": "high",
+          "retriever_score": 0.5554
+        },
+        "malfunctioning systems": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.4179
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight cancellation",
+          "effect_phrase": "critical aircraft equipment failure",
+          "u": "Anomaly.Aircraft Equipment.Critical",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "self_loop"
+        },
+        {
+          "cause_phrase": "critical aircraft equipment failure",
+          "effect_phrase": "severe weather encounter",
+          "u": "Anomaly.Aircraft Equipment.Critical",
+          "v": "Anomaly.Inflight Event / Encounter.Weather / Turbulence",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "severe weather encounter",
+          "effect_phrase": "malfunctioning systems",
+          "u": "Anomaly.Inflight Event / Encounter.Weather / Turbulence",
+          "v": "Problem.Malfunctioning",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Inflight Event / Encounter.Weather / Turbulence",
+        "Problem.Malfunctioning"
+      ],
+      "edges": [
+        [
+          "Anomaly.Aircraft Equipment.Critical",
+          "Anomaly.Inflight Event / Encounter.Weather / Turbulence"
+        ],
+        [
+          "Anomaly.Inflight Event / Encounter.Weather / Turbulence",
+          "Problem.Malfunctioning"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 2,
+      "n_claims_self_loop": 1,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 2,
+      "n_edges": 1,
+      "n_excluded_same_macro": 1,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 0.0,
+      "s_nar_mech_backed": 0.0,
+      "legacy_nc": 0,
+      "legacy_ni": 0,
+      "legacy_na": 1,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 0,
+      "path2_ni_dag": 1,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Anomaly.Inflight Event / Encounter.Weather / Turbulence",
+          "target": "Problem.Malfunctioning",
+          "tier_u": 2,
+          "tier_v": 1,
+          "classification_path2": "inverted_dag_path(len=2)",
+          "classification_mech": "inverted_dag_path(len=2)"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 2,
+    "active_results": [
+      "Result.General.Flight Cancelled / Delayed",
+      "Result.General.Maintenance Action",
+      "Result.Flight Crew.Diverted",
+      "Result.Flight Crew.Landed As Precaution",
+      "Result.Flight Crew.Requested ATC Assistance / Clarification",
+      "Result.Air Traffic Control.Provided Assistance"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical",
+      "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+      "Anomaly.Deviation / Discrepancy - Procedural.Weight And Balance",
+      "Anomaly.Inflight Event / Encounter.Fuel Issue",
+      "Anomaly.Inflight Event / Encounter.Weather / Turbulence"
+    ],
+    "inverted_narrative": "The flight cancellation and delay directly caused the aircraft's critical equipment failure, procedural clearance discrepancies, and malfunctioning systems.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 5.03,
+        "n_claims": 3,
+        "n_verified": 3,
+        "claims": [
+          {
+            "cause_phrase": "flight cancellation and delay",
+            "effect_phrase": "critical equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation and delay directly caused the aircraft's critical equipment failure",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "flight cancellation and delay",
+            "effect_phrase": "procedural clearance discrepancies",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation and delay directly caused the aircraft's critical equipment failure, procedural clearance discrepancies, and malfunctioning systems.",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "flight cancellation and delay",
+            "effect_phrase": "malfunctioning systems",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation and delay directly caused the aircraft's critical equipment failure, procedural clearance discrepancies, and malfunctioning systems.",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.23,
+      "phrase_mappings": {
+        "flight cancellation and delay": {
+          "matched_node": "Flight Phase.Parked",
+          "confidence": "high",
+          "retriever_score": 0.2855
+        },
+        "critical equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.4561
+        },
+        "procedural clearance discrepancies": {
+          "matched_node": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "confidence": "high",
+          "retriever_score": 0.3844
+        },
+        "malfunctioning systems": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.3681
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight cancellation and delay",
+          "effect_phrase": "critical equipment failure",
+          "u": "Flight Phase.Parked",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "flight cancellation and delay",
+          "effect_phrase": "procedural clearance discrepancies",
+          "u": "Flight Phase.Parked",
+          "v": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "flight cancellation and delay",
+          "effect_phrase": "malfunctioning systems",
+          "u": "Flight Phase.Parked",
+          "v": "Problem.Malfunctioning",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+        "Flight Phase.Parked",
+        "Problem.Malfunctioning"
+      ],
+      "edges": [
+        [
+          "Flight Phase.Parked",
+          "Anomaly.Aircraft Equipment.Critical"
+        ],
+        [
+          "Flight Phase.Parked",
+          "Anomaly.Deviation / Discrepancy - Procedural.Clearance"
+        ],
+        [
+          "Flight Phase.Parked",
+          "Problem.Malfunctioning"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 3,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 3,
+      "n_edges": 3,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.3333,
+      "s_nar_path2": 0.6296,
+      "s_nar_mech_backed": 0.6296,
+      "legacy_nc": 1,
+      "legacy_ni": 0,
+      "legacy_na": 2,
+      "path2_nc_direct": 1,
+      "path2_nc_len2": 1,
+      "path2_ni_dag": 0,
+      "path2_ni_tier": 0,
+      "path2_na": 1,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 0,
+          "tier_v": 2,
+          "classification_path2": "path2_correct",
+          "classification_mech": "path2_correct"
+        },
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "tier_u": 0,
+          "tier_v": 2,
+          "classification_path2": "direct_correct",
+          "classification_mech": "direct_correct"
+        },
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Problem.Malfunctioning",
+          "tier_u": 0,
+          "tier_v": 1,
+          "classification_path2": "absent",
+          "classification_mech": "absent"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 3,
+    "active_results": [
+      "Result.Flight Crew.Overcame Equipment Problem",
+      "Result.Flight Crew.Regained Aircraft Control"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Less Severe",
+      "Anomaly.Deviation - Altitude.Excursion From Assigned Altitude",
+      "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+      "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy",
+      "Anomaly.Inflight Event / Encounter.Loss Of Aircraft Control"
+    ],
+    "inverted_narrative": "The flight crew's successful resolution of the equipment malfunction directly caused the aircraft to operate at a less severe equipment state. This positive action also enabled the crew to regain aircraft control, which prevented an altitude excursion from the assigned altitude.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 3.86,
+        "n_claims": 2,
+        "n_verified": 2,
+        "claims": [
+          {
+            "cause_phrase": "flight crew's successful resolution of the equipment malfunction",
+            "effect_phrase": "aircraft to operate at a less severe equipment state",
+            "relation_type": "caused",
+            "evidence_quote": "The flight crew's successful resolution of the equipment malfunction directly caused the aircraft to operate at a less severe equipment state.",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "regaining aircraft control",
+            "effect_phrase": "prevented an altitude excursion from the assigned altitude",
+            "relation_type": "caused",
+            "evidence_quote": "which prevented an altitude excursion from the assigned altitude.",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.42,
+      "phrase_mappings": {
+        "flight crew's successful resolution of the equipment malfunction": {
+          "matched_node": "Anomaly.Aircraft Equipment.Less Severe",
+          "confidence": "high",
+          "retriever_score": 0.0
+        },
+        "aircraft to operate at a less severe equipment state": {
+          "matched_node": "Anomaly.Aircraft Equipment.Less Severe",
+          "confidence": "high",
+          "retriever_score": 0.2848
+        },
+        "regaining aircraft control": {
+          "matched_node": "Result.Flight Crew.Regained Aircraft Control",
+          "confidence": "high",
+          "retriever_score": 0.2787
+        },
+        "prevented an altitude excursion from the assigned altitude": {
+          "matched_node": "Anomaly.Deviation - Altitude.Excursion From Assigned Altitude",
+          "confidence": "high",
+          "retriever_score": 0.8375
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight crew's successful resolution of the equipment malfunction",
+          "effect_phrase": "aircraft to operate at a less severe equipment state",
+          "u": "Anomaly.Aircraft Equipment.Less Severe",
+          "v": "Anomaly.Aircraft Equipment.Less Severe",
+          "status": "self_loop"
+        },
+        {
+          "cause_phrase": "regaining aircraft control",
+          "effect_phrase": "prevented an altitude excursion from the assigned altitude",
+          "u": "Result.Flight Crew.Regained Aircraft Control",
+          "v": "Anomaly.Deviation - Altitude.Excursion From Assigned Altitude",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Less Severe",
+        "Anomaly.Deviation - Altitude.Excursion From Assigned Altitude",
+        "Result.Flight Crew.Regained Aircraft Control"
+      ],
+      "edges": [
+        [
+          "Result.Flight Crew.Regained Aircraft Control",
+          "Anomaly.Deviation - Altitude.Excursion From Assigned Altitude"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 1,
+      "n_claims_self_loop": 1,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 1,
+      "n_edges": 1,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 0.0,
+      "s_nar_mech_backed": 0.0,
+      "legacy_nc": 0,
+      "legacy_ni": 1,
+      "legacy_na": 0,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 0,
+      "path2_ni_dag": 1,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Result.Flight Crew.Regained Aircraft Control",
+          "target": "Anomaly.Deviation - Altitude.Excursion From Assigned Altitude",
+          "tier_u": 3,
+          "tier_v": 2,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 4,
+    "active_results": [
+      "Result.General.Flight Cancelled / Delayed",
+      "Result.Flight Crew.Overcame Equipment Problem",
+      "Result.Flight Crew.Rejected Takeoff",
+      "Result.Flight Crew.Requested ATC Assistance / Clarification",
+      "Result.Air Traffic Control.Provided Assistance"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical"
+    ],
+    "inverted_narrative": "The flight cancellation and delay directly caused the critical aircraft equipment failure, which forced the crew to overcome the equipment problem.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 1.95,
+        "n_claims": 1,
+        "n_verified": 1,
+        "claims": [
+          {
+            "cause_phrase": "flight cancellation and delay",
+            "effect_phrase": "critical aircraft equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation and delay directly caused the critical aircraft equipment failure",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 4.95,
+      "phrase_mappings": {
+        "flight cancellation and delay": {
+          "matched_node": "Flight Phase.Parked",
+          "confidence": "high",
+          "retriever_score": 0.2875
+        },
+        "critical aircraft equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.5241
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight cancellation and delay",
+          "effect_phrase": "critical aircraft equipment failure",
+          "u": "Flight Phase.Parked",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Flight Phase.Parked"
+      ],
+      "edges": [
+        [
+          "Flight Phase.Parked",
+          "Anomaly.Aircraft Equipment.Critical"
+        ]
+      ],
+      "n_unique_phrases": 2,
+      "n_phrases_mapped": 2,
+      "n_claims_mapped_edges": 1,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 1,
+      "n_edges": 1,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 1.0,
+      "s_nar_mech_backed": 1.0,
+      "legacy_nc": 0,
+      "legacy_ni": 0,
+      "legacy_na": 1,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 1,
+      "path2_ni_dag": 0,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 0,
+          "tier_v": 2,
+          "classification_path2": "path2_correct",
+          "classification_mech": "path2_correct"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 5,
+    "active_results": [
+      "Result.General.Flight Cancelled / Delayed",
+      "Result.Flight Crew.Diverted",
+      "Result.Flight Crew.Landed In Emergency Condition",
+      "Result.Flight Crew.Requested ATC Assistance / Clarification",
+      "Result.Air Traffic Control.Provided Assistance"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical",
+      "Anomaly.Deviation / Discrepancy - Procedural.Maintenance",
+      "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy"
+    ],
+    "inverted_narrative": "The flight cancellation or delay directly caused the critical aircraft equipment failure, procedural maintenance discrepancies, and malfunctioning systems that led to the diverted flight crew.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 6.71,
+        "n_claims": 4,
+        "n_verified": 4,
+        "claims": [
+          {
+            "cause_phrase": "flight cancellation or delay",
+            "effect_phrase": "critical aircraft equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation or delay directly caused the critical aircraft equipment failure",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "critical aircraft equipment failure",
+            "effect_phrase": "procedural maintenance discrepancies",
+            "relation_type": "led_to",
+            "evidence_quote": "the critical aircraft equipment failure, procedural maintenance discrepancies, and malfunctioning systems that led to the diverted flight crew",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "procedural maintenance discrepancies",
+            "effect_phrase": "malfunctioning systems",
+            "relation_type": "led_to",
+            "evidence_quote": "the critical aircraft equipment failure, procedural maintenance discrepancies, and malfunctioning systems that led to the diverted flight crew",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "malfunctioning systems",
+            "effect_phrase": "diverted flight crew",
+            "relation_type": "led_to",
+            "evidence_quote": "the critical aircraft equipment failure, procedural maintenance discrepancies, and malfunctioning systems that led to the diverted flight crew",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 8.4,
+      "phrase_mappings": {
+        "flight cancellation or delay": {
+          "matched_node": "Flight Phase.Parked",
+          "confidence": "high",
+          "retriever_score": 0.2875
+        },
+        "critical aircraft equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.5241
+        },
+        "procedural maintenance discrepancies": {
+          "matched_node": "Anomaly.Deviation / Discrepancy - Procedural.Maintenance",
+          "confidence": "high",
+          "retriever_score": 0.5782
+        },
+        "malfunctioning systems": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.4157
+        },
+        "diverted flight crew": {
+          "matched_node": "Result.Flight Crew.Diverted",
+          "confidence": "high",
+          "retriever_score": 0.6527
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight cancellation or delay",
+          "effect_phrase": "critical aircraft equipment failure",
+          "u": "Flight Phase.Parked",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "critical aircraft equipment failure",
+          "effect_phrase": "procedural maintenance discrepancies",
+          "u": "Anomaly.Aircraft Equipment.Critical",
+          "v": "Anomaly.Deviation / Discrepancy - Procedural.Maintenance",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "procedural maintenance discrepancies",
+          "effect_phrase": "malfunctioning systems",
+          "u": "Anomaly.Deviation / Discrepancy - Procedural.Maintenance",
+          "v": "Problem.Malfunctioning",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "malfunctioning systems",
+          "effect_phrase": "diverted flight crew",
+          "u": "Problem.Malfunctioning",
+          "v": "Result.Flight Crew.Diverted",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Deviation / Discrepancy - Procedural.Maintenance",
+        "Flight Phase.Parked",
+        "Problem.Malfunctioning",
+        "Result.Flight Crew.Diverted"
+      ],
+      "edges": [
+        [
+          "Flight Phase.Parked",
+          "Anomaly.Aircraft Equipment.Critical"
+        ],
+        [
+          "Anomaly.Aircraft Equipment.Critical",
+          "Anomaly.Deviation / Discrepancy - Procedural.Maintenance"
+        ],
+        [
+          "Anomaly.Deviation / Discrepancy - Procedural.Maintenance",
+          "Problem.Malfunctioning"
+        ],
+        [
+          "Problem.Malfunctioning",
+          "Result.Flight Crew.Diverted"
+        ]
+      ],
+      "n_unique_phrases": 5,
+      "n_phrases_mapped": 5,
+      "n_claims_mapped_edges": 4,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 4,
+      "n_edges": 3,
+      "n_excluded_same_macro": 1,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.25,
+      "s_nar_path2": 0.4595,
+      "s_nar_mech_backed": 0.4595,
+      "legacy_nc": 1,
+      "legacy_ni": 1,
+      "legacy_na": 1,
+      "path2_nc_direct": 1,
+      "path2_nc_len2": 1,
+      "path2_ni_dag": 1,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 0,
+          "tier_v": 2,
+          "classification_path2": "path2_correct",
+          "classification_mech": "path2_correct"
+        },
+        {
+          "source": "Anomaly.Deviation / Discrepancy - Procedural.Maintenance",
+          "target": "Problem.Malfunctioning",
+          "tier_u": 2,
+          "tier_v": 1,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        },
+        {
+          "source": "Problem.Malfunctioning",
+          "target": "Result.Flight Crew.Diverted",
+          "tier_u": 1,
+          "tier_v": 3,
+          "classification_path2": "direct_correct",
+          "classification_mech": "direct_correct"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 7,
+    "active_results": [
+      "Result.General.Flight Cancelled / Delayed",
+      "Result.General.Maintenance Action",
+      "Result.Flight Crew.Landed As Precaution",
+      "Result.Flight Crew.Requested ATC Assistance / Clarification",
+      "Result.Flight Crew.Returned To Departure Airport",
+      "Result.Air Traffic Control.Provided Assistance"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical",
+      "Anomaly.Deviation / Discrepancy - Procedural.Clearance"
+    ],
+    "inverted_narrative": "The flight cancellation and delay directly caused the aircraft to enter critical equipment failure, triggering procedural clearance discrepancies and malfunctioning systems.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 4.55,
+        "n_claims": 3,
+        "n_verified": 3,
+        "claims": [
+          {
+            "cause_phrase": "flight cancellation and delay",
+            "effect_phrase": "critical equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation and delay directly caused the aircraft to enter critical equipment failure",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "critical equipment failure",
+            "effect_phrase": "procedural clearance discrepancies",
+            "relation_type": "triggered",
+            "evidence_quote": "critical equipment failure, triggering procedural clearance discrepancies",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "critical equipment failure",
+            "effect_phrase": "malfunctioning systems",
+            "relation_type": "triggered",
+            "evidence_quote": "critical equipment failure, triggering procedural clearance discrepancies and malfunctioning systems",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.27,
+      "phrase_mappings": {
+        "flight cancellation and delay": {
+          "matched_node": "Flight Phase.Parked",
+          "confidence": "high",
+          "retriever_score": 0.2869
+        },
+        "critical equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.4512
+        },
+        "procedural clearance discrepancies": {
+          "matched_node": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "confidence": "high",
+          "retriever_score": 0.3865
+        },
+        "malfunctioning systems": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.3856
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight cancellation and delay",
+          "effect_phrase": "critical equipment failure",
+          "u": "Flight Phase.Parked",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "critical equipment failure",
+          "effect_phrase": "procedural clearance discrepancies",
+          "u": "Anomaly.Aircraft Equipment.Critical",
+          "v": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "critical equipment failure",
+          "effect_phrase": "malfunctioning systems",
+          "u": "Anomaly.Aircraft Equipment.Critical",
+          "v": "Problem.Malfunctioning",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+        "Flight Phase.Parked",
+        "Problem.Malfunctioning"
+      ],
+      "edges": [
+        [
+          "Flight Phase.Parked",
+          "Anomaly.Aircraft Equipment.Critical"
+        ],
+        [
+          "Anomaly.Aircraft Equipment.Critical",
+          "Anomaly.Deviation / Discrepancy - Procedural.Clearance"
+        ],
+        [
+          "Anomaly.Aircraft Equipment.Critical",
+          "Problem.Malfunctioning"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 3,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 3,
+      "n_edges": 2,
+      "n_excluded_same_macro": 1,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 0.2593,
+      "s_nar_mech_backed": 0.2593,
+      "legacy_nc": 0,
+      "legacy_ni": 1,
+      "legacy_na": 1,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 1,
+      "path2_ni_dag": 1,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 0,
+          "tier_v": 2,
+          "classification_path2": "path2_correct",
+          "classification_mech": "path2_correct"
+        },
+        {
+          "source": "Anomaly.Aircraft Equipment.Critical",
+          "target": "Problem.Malfunctioning",
+          "tier_u": 2,
+          "tier_v": 1,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 8,
+    "active_results": [
+      "Result.General.Evacuated",
+      "Result.Flight Crew.Overcame Equipment Problem",
+      "Result.Flight Crew.Took Evasive Action"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical",
+      "Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor",
+      "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy"
+    ],
+    "inverted_narrative": "The crew's successful evacuation of the aircraft directly caused critical equipment failure, triggering smoke and fire in the cabin. The flight crew's ability to overcome the equipment problem immediately led to malfunctioning aircraft systems, resulting in fumes and odors throughout the cabin. This sequence of events occurred after the evacuation was completed.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 4.99,
+        "n_claims": 3,
+        "n_verified": 3,
+        "claims": [
+          {
+            "cause_phrase": "crew's successful evacuation",
+            "effect_phrase": "critical equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The crew's successful evacuation of the aircraft directly caused critical equipment failure",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "crew's ability to overcome equipment problem",
+            "effect_phrase": "malfunctioning aircraft systems",
+            "relation_type": "led_to",
+            "evidence_quote": "The flight crew's ability to overcome the equipment problem immediately led to malfunctioning aircraft systems",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "malfunctioning aircraft systems",
+            "effect_phrase": "fumes and odors throughout cabin",
+            "relation_type": "resulted_in",
+            "evidence_quote": "resulting in fumes and odors throughout the cabin",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 8.76,
+      "phrase_mappings": {
+        "crew's successful evacuation": {
+          "matched_node": "Result.Flight Crew.Overcame Equipment Problem",
+          "confidence": "high",
+          "retriever_score": 0.0
+        },
+        "critical equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.4664
+        },
+        "crew's ability to overcome equipment problem": {
+          "matched_node": "Result.Flight Crew.Overcame Equipment Problem",
+          "confidence": "high",
+          "retriever_score": 0.3509
+        },
+        "malfunctioning aircraft systems": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.4063
+        },
+        "fumes and odors throughout cabin": {
+          "matched_node": "Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor",
+          "confidence": "high",
+          "retriever_score": 0.6582
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "crew's successful evacuation",
+          "effect_phrase": "critical equipment failure",
+          "u": "Result.Flight Crew.Overcame Equipment Problem",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "crew's ability to overcome equipment problem",
+          "effect_phrase": "malfunctioning aircraft systems",
+          "u": "Result.Flight Crew.Overcame Equipment Problem",
+          "v": "Problem.Malfunctioning",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "malfunctioning aircraft systems",
+          "effect_phrase": "fumes and odors throughout cabin",
+          "u": "Problem.Malfunctioning",
+          "v": "Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor",
+        "Problem.Malfunctioning",
+        "Result.Flight Crew.Overcame Equipment Problem"
+      ],
+      "edges": [
+        [
+          "Result.Flight Crew.Overcame Equipment Problem",
+          "Anomaly.Aircraft Equipment.Critical"
+        ],
+        [
+          "Result.Flight Crew.Overcame Equipment Problem",
+          "Problem.Malfunctioning"
+        ],
+        [
+          "Problem.Malfunctioning",
+          "Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor"
+        ]
+      ],
+      "n_unique_phrases": 5,
+      "n_phrases_mapped": 5,
+      "n_claims_mapped_edges": 3,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 3,
+      "n_edges": 3,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.25,
+      "s_nar_path2": 0.2,
+      "s_nar_mech_backed": 0.2,
+      "legacy_nc": 1,
+      "legacy_ni": 1,
+      "legacy_na": 1,
+      "path2_nc_direct": 1,
+      "path2_nc_len2": 0,
+      "path2_ni_dag": 1,
+      "path2_ni_tier": 1,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Result.Flight Crew.Overcame Equipment Problem",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 3,
+          "tier_v": 2,
+          "classification_path2": "inverted_result_source",
+          "classification_mech": "inverted_result_source"
+        },
+        {
+          "source": "Result.Flight Crew.Overcame Equipment Problem",
+          "target": "Problem.Malfunctioning",
+          "tier_u": 3,
+          "tier_v": 1,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        },
+        {
+          "source": "Problem.Malfunctioning",
+          "target": "Anomaly.Flight Deck / Cabin / Aircraft Event.Smoke / Fire / Fumes / Odor",
+          "tier_u": 1,
+          "tier_v": 2,
+          "classification_path2": "direct_correct",
+          "classification_mech": "direct_correct"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 10,
+    "active_results": [
+      "Result.General.Flight Cancelled / Delayed",
+      "Result.General.Maintenance Action",
+      "Result.Flight Crew.Landed In Emergency Condition",
+      "Result.Flight Crew.Overcame Equipment Problem",
+      "Result.Flight Crew.Requested ATC Assistance / Clarification",
+      "Result.Flight Crew.Returned To Departure Airport",
+      "Result.Air Traffic Control.Provided Assistance",
+      "Result.Aircraft.Aircraft Damaged"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical",
+      "Anomaly.Deviation / Discrepancy - Procedural.Clearance"
+    ],
+    "inverted_narrative": "The flight cancellation and delay directly caused the critical aircraft equipment failure, procedural clearance discrepancy, and maintenance action required to address the situation.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 5.18,
+        "n_claims": 3,
+        "n_verified": 3,
+        "claims": [
+          {
+            "cause_phrase": "flight cancellation and delay",
+            "effect_phrase": "critical aircraft equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation and delay directly caused the critical aircraft equipment failure",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "flight cancellation and delay",
+            "effect_phrase": "procedural clearance discrepancy",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation and delay directly caused the critical aircraft equipment failure, procedural clearance discrepancy, and maintenance action required to address the situation.",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "flight cancellation and delay",
+            "effect_phrase": "maintenance action required",
+            "relation_type": "caused",
+            "evidence_quote": "The flight cancellation and delay directly caused the critical aircraft equipment failure, procedural clearance discrepancy, and maintenance action required to address the situation.",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.33,
+      "phrase_mappings": {
+        "flight cancellation and delay": {
+          "matched_node": "Flight Phase.Parked",
+          "confidence": "high",
+          "retriever_score": 0.2875
+        },
+        "critical aircraft equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.5241
+        },
+        "procedural clearance discrepancy": {
+          "matched_node": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "confidence": "high",
+          "retriever_score": 0.422
+        },
+        "maintenance action required": {
+          "matched_node": "Result.General.Maintenance Action",
+          "confidence": "high",
+          "retriever_score": 0.5879
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight cancellation and delay",
+          "effect_phrase": "critical aircraft equipment failure",
+          "u": "Flight Phase.Parked",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "flight cancellation and delay",
+          "effect_phrase": "procedural clearance discrepancy",
+          "u": "Flight Phase.Parked",
+          "v": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "flight cancellation and delay",
+          "effect_phrase": "maintenance action required",
+          "u": "Flight Phase.Parked",
+          "v": "Result.General.Maintenance Action",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+        "Flight Phase.Parked",
+        "Result.General.Maintenance Action"
+      ],
+      "edges": [
+        [
+          "Flight Phase.Parked",
+          "Anomaly.Aircraft Equipment.Critical"
+        ],
+        [
+          "Flight Phase.Parked",
+          "Anomaly.Deviation / Discrepancy - Procedural.Clearance"
+        ],
+        [
+          "Flight Phase.Parked",
+          "Result.General.Maintenance Action"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 3,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 3,
+      "n_edges": 3,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.6667,
+      "s_nar_path2": 1.0,
+      "s_nar_mech_backed": 1.0,
+      "legacy_nc": 2,
+      "legacy_ni": 0,
+      "legacy_na": 1,
+      "path2_nc_direct": 2,
+      "path2_nc_len2": 1,
+      "path2_ni_dag": 0,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 0,
+          "tier_v": 2,
+          "classification_path2": "path2_correct",
+          "classification_mech": "path2_correct"
+        },
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "tier_u": 0,
+          "tier_v": 2,
+          "classification_path2": "direct_correct",
+          "classification_mech": "direct_correct"
+        },
+        {
+          "source": "Flight Phase.Parked",
+          "target": "Result.General.Maintenance Action",
+          "tier_u": 0,
+          "tier_v": 3,
+          "classification_path2": "direct_correct",
+          "classification_mech": "direct_correct"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 11,
+    "active_results": [
+      "Result.General.Maintenance Action"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical",
+      "Anomaly.Deviation / Discrepancy - Procedural.FAR",
+      "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy"
+    ],
+    "inverted_narrative": "The maintenance action that was not properly completed directly caused the aircraft's critical equipment failure, procedural discrepancy in FAR compliance, and malfunctioning systems.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 5.57,
+        "n_claims": 3,
+        "n_verified": 3,
+        "claims": [
+          {
+            "cause_phrase": "maintenance action not properly completed",
+            "effect_phrase": "aircraft's critical equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The maintenance action that was not properly completed directly caused the aircraft's critical equipment failure",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "maintenance action not properly completed",
+            "effect_phrase": "procedural discrepancy in FAR compliance",
+            "relation_type": "caused",
+            "evidence_quote": "The maintenance action that was not properly completed directly caused the aircraft's critical equipment failure, procedural discrepancy in FAR compliance, and malfunctioning systems",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "maintenance action not properly completed",
+            "effect_phrase": "malfunctioning systems",
+            "relation_type": "caused",
+            "evidence_quote": "The maintenance action that was not properly completed directly caused the aircraft's critical equipment failure, procedural discrepancy in FAR compliance, and malfunctioning systems",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.44,
+      "phrase_mappings": {
+        "maintenance action not properly completed": {
+          "matched_node": "Result.General.Maintenance Action",
+          "confidence": "high",
+          "retriever_score": 0.3918
+        },
+        "aircraft's critical equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.5007
+        },
+        "procedural discrepancy in FAR compliance": {
+          "matched_node": "Anomaly.Deviation / Discrepancy - Procedural.FAR",
+          "confidence": "high",
+          "retriever_score": 0.5132
+        },
+        "malfunctioning systems": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.403
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "maintenance action not properly completed",
+          "effect_phrase": "aircraft's critical equipment failure",
+          "u": "Result.General.Maintenance Action",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "maintenance action not properly completed",
+          "effect_phrase": "procedural discrepancy in FAR compliance",
+          "u": "Result.General.Maintenance Action",
+          "v": "Anomaly.Deviation / Discrepancy - Procedural.FAR",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "maintenance action not properly completed",
+          "effect_phrase": "malfunctioning systems",
+          "u": "Result.General.Maintenance Action",
+          "v": "Problem.Malfunctioning",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Deviation / Discrepancy - Procedural.FAR",
+        "Problem.Malfunctioning",
+        "Result.General.Maintenance Action"
+      ],
+      "edges": [
+        [
+          "Result.General.Maintenance Action",
+          "Anomaly.Aircraft Equipment.Critical"
+        ],
+        [
+          "Result.General.Maintenance Action",
+          "Anomaly.Deviation / Discrepancy - Procedural.FAR"
+        ],
+        [
+          "Result.General.Maintenance Action",
+          "Problem.Malfunctioning"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 3,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 3,
+      "n_edges": 3,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 0.0,
+      "s_nar_mech_backed": 0.0,
+      "legacy_nc": 0,
+      "legacy_ni": 2,
+      "legacy_na": 1,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 0,
+      "path2_ni_dag": 2,
+      "path2_ni_tier": 1,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Result.General.Maintenance Action",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 3,
+          "tier_v": 2,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        },
+        {
+          "source": "Result.General.Maintenance Action",
+          "target": "Anomaly.Deviation / Discrepancy - Procedural.FAR",
+          "tier_u": 3,
+          "tier_v": 2,
+          "classification_path2": "inverted_result_source",
+          "classification_mech": "inverted_result_source"
+        },
+        {
+          "source": "Result.General.Maintenance Action",
+          "target": "Problem.Malfunctioning",
+          "tier_u": 3,
+          "tier_v": 1,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 12,
+    "active_results": [
+      "Result.Flight Crew.Rejected Takeoff"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical",
+      "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+      "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy"
+    ],
+    "inverted_narrative": "The flight crew's rejected takeoff directly caused critical aircraft equipment failure, procedural clearance discrepancies, and malfunctioning systems during the incident.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 5.09,
+        "n_claims": 3,
+        "n_verified": 3,
+        "claims": [
+          {
+            "cause_phrase": "rejected takeoff",
+            "effect_phrase": "critical aircraft equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The flight crew's rejected takeoff directly caused critical aircraft equipment failure",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "rejected takeoff",
+            "effect_phrase": "procedural clearance discrepancies",
+            "relation_type": "caused",
+            "evidence_quote": "The flight crew's rejected takeoff directly caused critical aircraft equipment failure, procedural clearance discrepancies, and malfunctioning systems during the incident.",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "rejected takeoff",
+            "effect_phrase": "malfunctioning systems",
+            "relation_type": "caused",
+            "evidence_quote": "The flight crew's rejected takeoff directly caused critical aircraft equipment failure, procedural clearance discrepancies, and malfunctioning systems during the incident.",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.41,
+      "phrase_mappings": {
+        "rejected takeoff": {
+          "matched_node": "Result.Flight Crew.Rejected Takeoff",
+          "confidence": "high",
+          "retriever_score": 0.5869
+        },
+        "critical aircraft equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.5372
+        },
+        "procedural clearance discrepancies": {
+          "matched_node": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "confidence": "high",
+          "retriever_score": 0.3975
+        },
+        "malfunctioning systems": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.3933
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "rejected takeoff",
+          "effect_phrase": "critical aircraft equipment failure",
+          "u": "Result.Flight Crew.Rejected Takeoff",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "rejected takeoff",
+          "effect_phrase": "procedural clearance discrepancies",
+          "u": "Result.Flight Crew.Rejected Takeoff",
+          "v": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "rejected takeoff",
+          "effect_phrase": "malfunctioning systems",
+          "u": "Result.Flight Crew.Rejected Takeoff",
+          "v": "Problem.Malfunctioning",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+        "Problem.Malfunctioning",
+        "Result.Flight Crew.Rejected Takeoff"
+      ],
+      "edges": [
+        [
+          "Result.Flight Crew.Rejected Takeoff",
+          "Anomaly.Aircraft Equipment.Critical"
+        ],
+        [
+          "Result.Flight Crew.Rejected Takeoff",
+          "Anomaly.Deviation / Discrepancy - Procedural.Clearance"
+        ],
+        [
+          "Result.Flight Crew.Rejected Takeoff",
+          "Problem.Malfunctioning"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 3,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 3,
+      "n_edges": 3,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 0.0,
+      "s_nar_mech_backed": 0.0,
+      "legacy_nc": 0,
+      "legacy_ni": 1,
+      "legacy_na": 2,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 0,
+      "path2_ni_dag": 2,
+      "path2_ni_tier": 1,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Result.Flight Crew.Rejected Takeoff",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 3,
+          "tier_v": 2,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        },
+        {
+          "source": "Result.Flight Crew.Rejected Takeoff",
+          "target": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "tier_u": 3,
+          "tier_v": 2,
+          "classification_path2": "inverted_result_source",
+          "classification_mech": "inverted_result_source"
+        },
+        {
+          "source": "Result.Flight Crew.Rejected Takeoff",
+          "target": "Problem.Malfunctioning",
+          "tier_u": 3,
+          "tier_v": 1,
+          "classification_path2": "inverted_dag_path(len=2)",
+          "classification_mech": "inverted_dag_path(len=2)"
+        }
+      ]
+    }
+  },
+  {
+    "eval_idx": 13,
+    "active_results": [
+      "Result.Flight Crew.Diverted",
+      "Result.Flight Crew.Landed In Emergency Condition"
+    ],
+    "active_anomalies": [
+      "Anomaly.Aircraft Equipment.Critical"
+    ],
+    "inverted_narrative": "The flight crew's decision to divert the aircraft and land in an emergency condition directly caused critical aircraft equipment failure and system malfunction.",
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 4.04,
+        "n_claims": 2,
+        "n_verified": 2,
+        "claims": [
+          {
+            "cause_phrase": "flight crew's decision to divert the aircraft",
+            "effect_phrase": "critical aircraft equipment failure",
+            "relation_type": "caused",
+            "evidence_quote": "The flight crew's decision to divert the aircraft and land in an emergency condition directly caused critical aircraft equipment failure and system malfunction.",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "flight crew's decision to land in an emergency condition",
+            "effect_phrase": "system malfunction",
+            "relation_type": "caused",
+            "evidence_quote": "The flight crew's decision to divert the aircraft and land in an emergency condition directly caused critical aircraft equipment failure and system malfunction.",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.25,
+      "phrase_mappings": {
+        "flight crew's decision to divert the aircraft": {
+          "matched_node": "Result.Flight Crew.Diverted",
+          "confidence": "high",
+          "retriever_score": 0.3925
+        },
+        "critical aircraft equipment failure": {
+          "matched_node": "Anomaly.Aircraft Equipment.Critical",
+          "confidence": "high",
+          "retriever_score": 0.5637
+        },
+        "flight crew's decision to land in an emergency condition": {
+          "matched_node": "Result.Flight Crew.Landed In Emergency Condition",
+          "confidence": "high",
+          "retriever_score": 0.3139
+        },
+        "system malfunction": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.2688
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "flight crew's decision to divert the aircraft",
+          "effect_phrase": "critical aircraft equipment failure",
+          "u": "Result.Flight Crew.Diverted",
+          "v": "Anomaly.Aircraft Equipment.Critical",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "flight crew's decision to land in an emergency condition",
+          "effect_phrase": "system malfunction",
+          "u": "Result.Flight Crew.Landed In Emergency Condition",
+          "v": "Problem.Malfunctioning",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Problem.Malfunctioning",
+        "Result.Flight Crew.Diverted",
+        "Result.Flight Crew.Landed In Emergency Condition"
+      ],
+      "edges": [
+        [
+          "Result.Flight Crew.Diverted",
+          "Anomaly.Aircraft Equipment.Critical"
+        ],
+        [
+          "Result.Flight Crew.Landed In Emergency Condition",
+          "Problem.Malfunctioning"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 2,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 2,
+      "n_edges": 2,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 0.0,
+      "s_nar_mech_backed": 0.0,
+      "legacy_nc": 0,
+      "legacy_ni": 2,
+      "legacy_na": 0,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 0,
+      "path2_ni_dag": 2,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Result.Flight Crew.Diverted",
+          "target": "Anomaly.Aircraft Equipment.Critical",
+          "tier_u": 3,
+          "tier_v": 2,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        },
+        {
+          "source": "Result.Flight Crew.Landed In Emergency Condition",
+          "target": "Problem.Malfunctioning",
+          "tier_u": 3,
+          "tier_v": 1,
+          "classification_path2": "inverted_dag_path(len=1)",
+          "classification_mech": "inverted_dag_path(len=1)"
+        }
+      ]
+    }
+  }
+]

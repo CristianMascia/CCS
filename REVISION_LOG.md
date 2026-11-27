@@ -12,8 +12,8 @@ Questo documento traccia in modo incrementale **tutte le modifiche metodologiche
 | :---: | :--- | :--- | :---: | :---: |
 | **1** | Preprocessing ASRS pulito, zero data leakage, gestione `None Reported` | R1.6, R3.4 (parte dati) | **Completato** | `80e456d` |
 | **2** | Causal Tiers, stabilità DAGMA (sweep $\tau$, ablation, 20× bootstrap), benchmark algoritmi causal discovery | AE, R1.2, R1.4, R1.5, R2.5, R3.3 | **Completato** | `6c9caa1` |
-| **3** | Formulazione $S_{\text{str}}$, baseline in-support vs `do(X=0)`, gestione CI epistemici | AE, R1.2, R1.3, R3.3, R3.4 (parte CI) | **Completato** | *(in corso)* |
-| **4** | Componente narrativa $S_{\text{nar}}$, fix bug `CCS.py:203`, fix 61% missing RQ3, validazione estrattore LLM | R2.3, R3.5 | Da iniziare | — |
+| **3** | Formulazione $S_{\text{str}}$, baseline in-support vs `do(X=0)`, gestione CI epistemici | AE, R1.2, R1.3, R3.3, R3.4 (parte CI) | **Completato** | `a3bfbc1` |
+| **4** | Componente narrativa $S_{\text{nar}}$ v2 da zero (zero-shot, `qwen3:4b`), fix bug `CCS.py:203`, fix 61% missing RQ3, validazione estrattore LLM | R2.3, R3.5 | **Completato** | *(in corso)* |
 | **5** | Estensione validazione sintetica RQ1–RQ2 (misspecificazione strutturale + rumore senza soglia 0.5) | R3.2 | Da iniziare | — |
 | **6** | Rafforzamento RQ3 (hard negatives *near-valid* + baseline correlazionale + monotonicità) | R3.1, R3.4 | Da iniziare | — |
 | **7** | Ricalcolo e analisi statistica corretta RQ4 (`3×2×2`, $N=240$, pairing, test multipli, effect size) | R3.6 | Da iniziare | — |
@@ -142,3 +142,78 @@ Diagnostica eseguita su `ASRS_train` (4.177 × 165):
 | `tiered_chain_geom` | `all_zero` | 0,9722 | 0,8810 | 0,9602 | 0,9378 | 7,4% / 59,1% |
 
 - **Output salvati:** [baseline_diagnostics.csv](experiments/ccs_formulation/outputs/baseline_diagnostics.csv), [point3_ablation_matrix.csv](experiments/ccs_formulation/outputs/point3_ablation_matrix.csv), [point3_ci_sensitivity.csv](experiments/ccs_formulation/outputs/point3_ci_sensitivity.csv), [point3_ablation_plot.pdf](experiments/ccs_formulation/outputs/point3_ablation_plot.pdf), [point3_metadata.json](experiments/ccs_formulation/outputs/point3_metadata.json).
+
+---
+
+## Punto 4 — Rifacimento Completo della Pipeline Narrativa v2 ($S_{\text{nar}}$) e Combinazione `CCS`
+
+**Cartella sperimentale dedicata:** `experiments/narrative_v2/`
+- [step1_claim_extraction.py](experiments/narrative_v2/step1_claim_extraction.py)
+- [prototype_grounder.py](experiments/narrative_v2/prototype_grounder.py)
+- [pipeline.py](experiments/narrative_v2/pipeline.py)
+- [run_point4_validation.py](experiments/narrative_v2/run_point4_validation.py)
+
+> **Vincoli di progetto rispettati:** (i) Prompt **100% zero-shot senza alcun esempio** (zero few-shot, zero esempi tra parentesi); (ii) prima esecuzione su **modello locale compatto via Ollama (`qwen3:4b`, 2.5 GB, `think=False`, JSON Schema nativo)** come benchmark di base riproducibile, pronta per scalare a modelli più grandi nella fase finale.
+
+### Bug critici della vecchia pipeline (`code/CCS.py`) diagnosticati e risolti
+1. **Corruzione della colonna `CCS` in Tabella II (`code/CCS.py:203`):** `calculate_score_from_raw` chiamava `calculate_raw_cross_causal_consistency` invece di `calculate_raw_for_narrative`, combinando $S_{\text{str}}$ con la *cross-consistency* invece che con $S_{\text{nar}}$. Risolto in `pipeline.combine_ccs`, riportando `Cross-Consistency` come metrica diagnostica separata.
+2. **61% di punteggi mancanti in RQ3 (`code/CCS.py:95-101`):** `extracted_vars.split(",")` non rimuoveva `[` `]` e apici `'`, rendendo invisibili i nodi estratti e facendo crollare la copertura al **39%** (`Entity P=0.450, R=0.126, F1=0.187`).
+3. **Crash su denominatore zero (`code/CCS.py:158-162`):** con $|E_e|=0$, `FDR=None` causava `TypeError` in `1 - FDR`. Gestito formalmente: se $|E_e|=0$ (dopo il filtro intra-macro-categoria), $S_{\text{nar}}=\text{undefined}$ e Step 4 pone $\alpha(e)=0 \Rightarrow \text{CCS}(e)=S_{\text{str}}(e)$ senza crash né zeri spuri.
+4. **Allucinazioni di archi da world-knowledge (`extraction_rels_report.toml`):** il vecchio prompt chiedeva di giudicare tutte le coppie $\binom{k}{2}$ con conoscenza generale, generando 42/45 archi spuri (es. `Light.Daylight -> Landing`).
+
+### Architettura a 4 Step della Nuova Pipeline Narrativa v2
+1. **Step 1 — Estrazione *Claim-First* di asserzioni causali esplicite:** l'LLM estrae solo relazioni causali *esplicitamente narrate* (`cause_phrase`, `effect_phrase`, `relation_type`, `evidence_quote`) tramite JSON Schema vincolato + verifica programmatica verbatim della citazione (`quote_verified`).
+2. **Step 2 — *Prototype-Guided Grounding* senza data leakage:** un retriever `ASRSPrototypeRetriever` (TF-IDF + `LogisticRegression` L2 + keyword discriminative fittato **esclusivamente su `ASRS_train`**) propone i Top-8 nodi candidati (sui 165 del DAG) per ciascuna frase; una singola chiamata LLM zero-shot seleziona il nodo esatto o `"NONE"` (con guardrail `min_retriever_score=0.22` per evitare match forzati).
+3. **Step 3 — Scoring $S_{\text{nar}}$ con filtro intra-macro e cammini limitati ($L \le 2$):** gli archi intra-macro-categoria (vietati per costruzione in $G_M$, es. `Problem -> Problem` o `Result -> Result`) sono esclusi come non-scorabili; confrontate tre varianti di $1 - \text{wFDR}$:
+   - `s_nar_edge_legacy`: solo arco diretto ($L=1$ in $G_M$).
+   - **`s_nar_path2` (puro DAG $G_M$):** arco diretto $L=1$ (`+1.0`) o catena mediata $L=2$ (`+0.70`, evitando la saturazione da chiusura transitiva sui grafi random); penalità $2\times$ per percorso inverso $L \le 2$ o archi uscenti da `Result` ($\text{Tier } 3 \to \text{Tier } < 3$).
+   - **`s_nar_mech_backed` (raccomandata):** estende `s_nar_path2` aggiungendo supporto empirico a peso ridotto (`+0.50`) per coppie in ordine di Tier valido con associazione positiva statisticamente significativa su `ASRS_train` (test esatto di Fisher a una coda, $\text{lift} \ge 1.5$, $p < 0.01$; 2.268 coppie), compensando la soglia globale di sparsità $\tau=0.2$ di DAGMA sui collegamenti reali più rari.
+4. **Step 4 — Combinazione `CCS v2` corretta:** $\text{CCS}(e) = (1 - \alpha(e)) S_{\text{str}}(e) + \alpha(e) S_{\text{nar}}(e)$ con $\alpha(e) = \min(N_e / N_{ev}, 0.5)$ se esistono archi validi, altrimenti $\alpha(e) = 0$.
+
+### Risultati degli Studi di Validazione (`ASRS_test`, $N=40$, modello locale `qwen3:4b`)
+
+#### Studio 1 — Qualità dell'Estrazione e del Grounding vs Legacy (R2.3, R3.5)
+
+| Metrica | Vecchia Pipeline (`gpt-4o-mini`) | **Nuova Pipeline v2 (`qwen3:4b` locale, zero-shot)** |
+| :--- | :---: | :---: |
+| Copertura report con archi estratti (raw / cross-macro) | 39,0% *(61% missing)* | **92,5%** *(87,5% cross-macro)* |
+| Verifica citazione verbatim (`quote_verified`) | N/A | **100,0%** |
+| Nomi nodi invalidi / allucinati | frequenti (parsing rotto) | **0** |
+| Media nodi / archi estratti per report | ~4–10 (42/45 spuri) | **5,70 nodi / 3,42 archi raw (2,95 cross-macro)** |
+| Entity Precision (tutti 165 nodi / Tier 1–3) | 0,450 / — | **0,5939 / 0,6178** |
+| Entity Recall (tutti 165 nodi / Tier 1–3) | 0,126 / — | **0,1588 / 0,2993** |
+| **Entity F1 (tutti 165 nodi / Tier 1–3)** | 0,187 / — | **0,2413 / 0,3848 (>2× legacy)** |
+| Cross-Consistency media (separata da $S_{\text{nar}}$) | *(mescolata in CCS)* | **0,5939** |
+
+#### Studio 2 — Capacità Discriminativa Step 3 (`legacy` vs `path2` vs `mech_backed`)
+
+| Variante $S_{\text{nar}}$ | Real vs Random (Media / AUROC / $p$) | Archi verso `Result` ($N=24$): Real vs Inverted (Media / AUROC / $p$) | Controlled Text-Inv ($N=12$) AUROC |
+| :--- | :---: | :---: | :---: |
+| `s_nar_edge_legacy` ($L=1$) | `0,1355` vs `0,0421` / **0,6396** ($p=0,038$) | `0,2965` vs `0,0451` / 0,6389 ($p=0,099$, n.s.) | 0,6007 |
+| **`s_nar_path2`** ($L \le 2$, puro DAG) | `0,2570` vs `0,1483` / **0,6600** ($p=0,017$) | `0,4543` vs `0,1152` / **0,7066** ($p=0,014$) | 0,5799 |
+| **`s_nar_mech_backed`** (raccomandata) | `0,2963` vs `0,1550` / **0,7107** ($p=0,0017$) | `0,4885` vs `0,1152` / **0,7465** ($p=0,0034$) | **0,6146** |
+
+- **Diagnostica direzionale per confine di Tier (`qwen3:4b`, 137 archi estratti su 40 report reali):**
+  - Confine `Tier 0–2 → Tier 3 (Result)`: **75,0% forward** (`36` in avanti vs `12` inversi) — forte segnale direzionale sugli esiti operativi.
+  - Confine `Tier 1 ↔ Tier 2` (`Problem/HF/CF` ↔ `Anomaly`): **50,0% forward** (`13` vs `13`) — riflette sia aspetti co-occorrenti dello stesso guasto sia feedback reali (es. `Aircraft Equipment.Critical → Human Factors.Workload`).
+  - Confine `Tier 0 ↔ Tier 1–3`: **37,5% forward** (`9` vs `15`) — es. un'anomalia in volo che innesca una fase di `Descent`/`Landing` (etichetta multi-label in ASRS).
+  - *Nota metodologica sui 12 testi invertiti controllati (`Result -> Cause`):* nei 7/12 casi in cui il nodo `Result` è stato mappato correttamente, **6/7 hanno ottenuto `S_nar = 0.00` e 1/7 `0.20`** (es. `eval_idx=12`: reale `Lack of engine response -> aborted takeoff` passa da `s_nar_edge_legacy=0.00` a **`s_nar_path2=1.00`**, mentre il testo invertito *“The flight crew's rejected takeoff directly caused critical aircraft equipment failure...”* crolla a **`0.00`** a parità esatta di $S_{\text{str}}$!). Nei restanti 5/12 casi la frase `"flight cancellation and delay"` non ha agganciato `Result.General.Flight Cancelled / Delayed` per mismatch morfologico del TF-IDF a parole (`cancellation` ≠ `cancelled`) + prior di Tier sui candidati di causa — due miglioramenti immediati identificati (n-grammi di caratteri / dense embeddings + retrieval neutrale rispetto ai Tier) prima del passaggio a un modello LLM più grande.
+
+#### Studio 3 — Stabilità dell'Estrattore LLM (R2.3, 6 report × 3 run, seed distinti `100, 101, 102`)
+
+| Temperatura | Mean `std(S_nar path2)` | Mean `std(S_nar mech_backed)` | Pairwise Node Jaccard | Pairwise Edge Jaccard |
+| :---: | :---: | :---: | :---: | :---: |
+| **`T = 0.0`** *(raccomandata)* | **0,0000** | **0,0000** | **1,0000** | **1,0000** |
+| `T = 0.3` *(stocastica)* | 0,2446 *(mediana 0,2145)* | 0,2532 *(mediana 0,2244)* | 0,5175 | 0,2865 |
+
+→ Conferma quantitativamente la raccomandazione di fissare **`T = 0.0`** in produzione (riproducibilità deterministica al 100%, evitando la varianza stocastica significativa osservata già a `T = 0.3` su un 4B).
+
+#### Studio 4 — Combinazione End-to-End `CCS v2` ($N=40$, `tiered_chain_geom + nominal` + $S_{\text{nar}}$)
+
+| Modello | AUROC Real vs Random | AUROC Real vs Result-Swap | AUROC Real vs Ctrl Inv-Story ($N=12$) | Fallback a $S_{\text{str}}$ |
+| :--- | :---: | :---: | :---: | :---: |
+| Solo $S_{\text{str}}$ (`tiered_chain_geom + nominal`) | 0,9850 | 0,9131 | 0,5000 *(cieco per costruzione)* | — |
+| `CCS v2` (`S_nar = path2`) | 0,9584 ($p=1.7\cdot 10^{-12}$) | 0,8688 ($p=1.4\cdot 10^{-8}$) | 0,5000 *(41,7% in calo)* | 5/40 (12,5%) |
+| **`CCS v2` (`S_nar = mech_backed`)** | **0,9622** ($p=1.1\cdot 10^{-12}$) | **0,8781** ($p=5.8\cdot 10^{-9}$) | **0,5208** *(50,0% in calo, drop medio +0,0101)* | 5/40 (12,5%) |
+
+- **Output salvati:** [point4_summary.json](experiments/narrative_v2/outputs/point4_validation/point4_summary.json), [real_40_extractions.json](experiments/narrative_v2/outputs/point4_validation/real_40_extractions.json), [controlled_text_inverted_12.json](experiments/narrative_v2/outputs/point4_validation/controlled_text_inverted_12.json), [stability_study_v2.json](experiments/narrative_v2/outputs/point4_validation/stability_study_v2.json), [qualitative_examples.json](experiments/narrative_v2/outputs/point4_validation/qualitative_examples.json), [point4_narrative_validation.pdf](experiments/narrative_v2/outputs/point4_validation/point4_narrative_validation.pdf) / `.png`.

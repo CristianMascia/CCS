@@ -1,0 +1,491 @@
+{
+  "high_consistency_example": {
+    "eval_idx": 12,
+    "n_active_struct": 16,
+    "entity_p_all": 1.0,
+    "entity_r_all": 0.125,
+    "entity_f1_all": 0.2222,
+    "entity_p_t13": 1.0,
+    "entity_r_t13": 0.3333,
+    "entity_f1_t13": 0.5,
+    "cross_consistency": 1.0,
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 5.12,
+        "n_claims": 1,
+        "n_verified": 1,
+        "claims": [
+          {
+            "cause_phrase": "Lack of engine response",
+            "effect_phrase": "aborted takeoff",
+            "relation_type": "caused",
+            "evidence_quote": "Lack of engine response while advancing throttle for takeoff led to aborted takeoff.",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 5.46,
+      "phrase_mappings": {
+        "Lack of engine response": {
+          "matched_node": "Problem.Malfunctioning",
+          "confidence": "high",
+          "retriever_score": 0.2706
+        },
+        "aborted takeoff": {
+          "matched_node": "Result.Flight Crew.Rejected Takeoff",
+          "confidence": "high",
+          "retriever_score": 0.6875
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "Lack of engine response",
+          "effect_phrase": "aborted takeoff",
+          "u": "Problem.Malfunctioning",
+          "v": "Result.Flight Crew.Rejected Takeoff",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Problem.Malfunctioning",
+        "Result.Flight Crew.Rejected Takeoff"
+      ],
+      "edges": [
+        [
+          "Problem.Malfunctioning",
+          "Result.Flight Crew.Rejected Takeoff"
+        ]
+      ],
+      "n_unique_phrases": 2,
+      "n_phrases_mapped": 2,
+      "n_claims_mapped_edges": 1,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 1,
+      "n_edges": 1,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 1.0,
+      "s_nar_mech_backed": 1.0,
+      "legacy_nc": 0,
+      "legacy_ni": 0,
+      "legacy_na": 1,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 1,
+      "path2_ni_dag": 0,
+      "path2_ni_tier": 0,
+      "path2_na": 0,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Problem.Malfunctioning",
+          "target": "Result.Flight Crew.Rejected Takeoff",
+          "tier_u": 1,
+          "tier_v": 3,
+          "classification_path2": "path2_correct",
+          "classification_mech": "path2_correct"
+        }
+      ]
+    }
+  },
+  "low_consistency_example": {
+    "eval_idx": 38,
+    "n_active_struct": 21,
+    "entity_p_all": 1.0,
+    "entity_r_all": 0.1905,
+    "entity_f1_all": 0.32,
+    "entity_p_t13": 1.0,
+    "entity_r_t13": 0.5,
+    "entity_f1_t13": 0.6667,
+    "cross_consistency": 1.0,
+    "extraction": {
+      "step1": {
+        "model": "qwen3:4b",
+        "elapsed_sec": 6.34,
+        "n_claims": 2,
+        "n_verified": 2,
+        "claims": [
+          {
+            "cause_phrase": "vehicle entering runway",
+            "effect_phrase": "go-around executed",
+            "relation_type": "caused",
+            "evidence_quote": "a vehicle belonging to an onsite construction contractor entered the runway and proceed to drive northwest on the runway",
+            "quote_verified": true
+          },
+          {
+            "cause_phrase": "uncontrolled airport",
+            "effect_phrase": "contractor needs training",
+            "relation_type": "caused",
+            "evidence_quote": "The contractor needs training on required safety procedures at uncontrolled airports.",
+            "quote_verified": true
+          }
+        ]
+      },
+      "step2_elapsed_sec": 7.76,
+      "phrase_mappings": {
+        "vehicle entering runway": {
+          "matched_node": "Anomaly.Conflict.Ground Conflict, Critical",
+          "confidence": "high",
+          "retriever_score": 0.4667
+        },
+        "go-around executed": {
+          "matched_node": "Result.Flight Crew.Executed Go Around / Missed Approach",
+          "confidence": "high",
+          "retriever_score": 0.5333
+        },
+        "uncontrolled airport": {
+          "matched_node": "Contributing Factors / Situations.Airport",
+          "confidence": "high",
+          "retriever_score": 0.3371
+        },
+        "contractor needs training": {
+          "matched_node": "Human Factors.Training / Qualification",
+          "confidence": "high",
+          "retriever_score": 0.5586
+        }
+      },
+      "mapped_claims": [
+        {
+          "cause_phrase": "vehicle entering runway",
+          "effect_phrase": "go-around executed",
+          "u": "Anomaly.Conflict.Ground Conflict, Critical",
+          "v": "Result.Flight Crew.Executed Go Around / Missed Approach",
+          "status": "mapped_edge"
+        },
+        {
+          "cause_phrase": "uncontrolled airport",
+          "effect_phrase": "contractor needs training",
+          "u": "Contributing Factors / Situations.Airport",
+          "v": "Human Factors.Training / Qualification",
+          "status": "mapped_edge"
+        }
+      ],
+      "nodes": [
+        "Anomaly.Conflict.Ground Conflict, Critical",
+        "Contributing Factors / Situations.Airport",
+        "Human Factors.Training / Qualification",
+        "Result.Flight Crew.Executed Go Around / Missed Approach"
+      ],
+      "edges": [
+        [
+          "Anomaly.Conflict.Ground Conflict, Critical",
+          "Result.Flight Crew.Executed Go Around / Missed Approach"
+        ],
+        [
+          "Contributing Factors / Situations.Airport",
+          "Human Factors.Training / Qualification"
+        ]
+      ],
+      "n_unique_phrases": 4,
+      "n_phrases_mapped": 4,
+      "n_claims_mapped_edges": 2,
+      "n_claims_self_loop": 0,
+      "n_claims_unmapped": 0,
+      "n_filtered_low_sim": 0,
+      "n_invalid_node_names": 0
+    },
+    "scoring": {
+      "has_valid_edges": true,
+      "n_edges_raw": 2,
+      "n_edges": 2,
+      "n_excluded_same_macro": 0,
+      "n_excluded_not_in_gm": 0,
+      "s_nar_edge_legacy": 0.0,
+      "s_nar_path2": 0.0,
+      "s_nar_mech_backed": 0.0,
+      "legacy_nc": 0,
+      "legacy_ni": 0,
+      "legacy_na": 2,
+      "path2_nc_direct": 0,
+      "path2_nc_len2": 0,
+      "path2_ni_dag": 0,
+      "path2_ni_tier": 0,
+      "path2_na": 2,
+      "mech_nc_train_backed": 0,
+      "edge_classifications": [
+        {
+          "source": "Anomaly.Conflict.Ground Conflict, Critical",
+          "target": "Result.Flight Crew.Executed Go Around / Missed Approach",
+          "tier_u": 2,
+          "tier_v": 3,
+          "classification_path2": "absent",
+          "classification_mech": "absent"
+        },
+        {
+          "source": "Contributing Factors / Situations.Airport",
+          "target": "Human Factors.Training / Qualification",
+          "tier_u": 1,
+          "tier_v": 1,
+          "classification_path2": "absent",
+          "classification_mech": "absent"
+        }
+      ]
+    }
+  },
+  "controlled_text_inverted_pair": {
+    "original": {
+      "eval_idx": 12,
+      "n_active_struct": 16,
+      "entity_p_all": 1.0,
+      "entity_r_all": 0.125,
+      "entity_f1_all": 0.2222,
+      "entity_p_t13": 1.0,
+      "entity_r_t13": 0.3333,
+      "entity_f1_t13": 0.5,
+      "cross_consistency": 1.0,
+      "extraction": {
+        "step1": {
+          "model": "qwen3:4b",
+          "elapsed_sec": 5.12,
+          "n_claims": 1,
+          "n_verified": 1,
+          "claims": [
+            {
+              "cause_phrase": "Lack of engine response",
+              "effect_phrase": "aborted takeoff",
+              "relation_type": "caused",
+              "evidence_quote": "Lack of engine response while advancing throttle for takeoff led to aborted takeoff.",
+              "quote_verified": true
+            }
+          ]
+        },
+        "step2_elapsed_sec": 5.46,
+        "phrase_mappings": {
+          "Lack of engine response": {
+            "matched_node": "Problem.Malfunctioning",
+            "confidence": "high",
+            "retriever_score": 0.2706
+          },
+          "aborted takeoff": {
+            "matched_node": "Result.Flight Crew.Rejected Takeoff",
+            "confidence": "high",
+            "retriever_score": 0.6875
+          }
+        },
+        "mapped_claims": [
+          {
+            "cause_phrase": "Lack of engine response",
+            "effect_phrase": "aborted takeoff",
+            "u": "Problem.Malfunctioning",
+            "v": "Result.Flight Crew.Rejected Takeoff",
+            "status": "mapped_edge"
+          }
+        ],
+        "nodes": [
+          "Problem.Malfunctioning",
+          "Result.Flight Crew.Rejected Takeoff"
+        ],
+        "edges": [
+          [
+            "Problem.Malfunctioning",
+            "Result.Flight Crew.Rejected Takeoff"
+          ]
+        ],
+        "n_unique_phrases": 2,
+        "n_phrases_mapped": 2,
+        "n_claims_mapped_edges": 1,
+        "n_claims_self_loop": 0,
+        "n_claims_unmapped": 0,
+        "n_filtered_low_sim": 0,
+        "n_invalid_node_names": 0
+      },
+      "scoring": {
+        "has_valid_edges": true,
+        "n_edges_raw": 1,
+        "n_edges": 1,
+        "n_excluded_same_macro": 0,
+        "n_excluded_not_in_gm": 0,
+        "s_nar_edge_legacy": 0.0,
+        "s_nar_path2": 1.0,
+        "s_nar_mech_backed": 1.0,
+        "legacy_nc": 0,
+        "legacy_ni": 0,
+        "legacy_na": 1,
+        "path2_nc_direct": 0,
+        "path2_nc_len2": 1,
+        "path2_ni_dag": 0,
+        "path2_ni_tier": 0,
+        "path2_na": 0,
+        "mech_nc_train_backed": 0,
+        "edge_classifications": [
+          {
+            "source": "Problem.Malfunctioning",
+            "target": "Result.Flight Crew.Rejected Takeoff",
+            "tier_u": 1,
+            "tier_v": 3,
+            "classification_path2": "path2_correct",
+            "classification_mech": "path2_correct"
+          }
+        ]
+      }
+    },
+    "controlled_text_inverted": {
+      "eval_idx": 12,
+      "active_results": [
+        "Result.Flight Crew.Rejected Takeoff"
+      ],
+      "active_anomalies": [
+        "Anomaly.Aircraft Equipment.Critical",
+        "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+        "Anomaly.Deviation / Discrepancy - Procedural.Published Material / Policy"
+      ],
+      "inverted_narrative": "The flight crew's rejected takeoff directly caused critical aircraft equipment failure, procedural clearance discrepancies, and malfunctioning systems during the incident.",
+      "extraction": {
+        "step1": {
+          "model": "qwen3:4b",
+          "elapsed_sec": 5.09,
+          "n_claims": 3,
+          "n_verified": 3,
+          "claims": [
+            {
+              "cause_phrase": "rejected takeoff",
+              "effect_phrase": "critical aircraft equipment failure",
+              "relation_type": "caused",
+              "evidence_quote": "The flight crew's rejected takeoff directly caused critical aircraft equipment failure",
+              "quote_verified": true
+            },
+            {
+              "cause_phrase": "rejected takeoff",
+              "effect_phrase": "procedural clearance discrepancies",
+              "relation_type": "caused",
+              "evidence_quote": "The flight crew's rejected takeoff directly caused critical aircraft equipment failure, procedural clearance discrepancies, and malfunctioning systems during the incident.",
+              "quote_verified": true
+            },
+            {
+              "cause_phrase": "rejected takeoff",
+              "effect_phrase": "malfunctioning systems",
+              "relation_type": "caused",
+              "evidence_quote": "The flight crew's rejected takeoff directly caused critical aircraft equipment failure, procedural clearance discrepancies, and malfunctioning systems during the incident.",
+              "quote_verified": true
+            }
+          ]
+        },
+        "step2_elapsed_sec": 7.41,
+        "phrase_mappings": {
+          "rejected takeoff": {
+            "matched_node": "Result.Flight Crew.Rejected Takeoff",
+            "confidence": "high",
+            "retriever_score": 0.5869
+          },
+          "critical aircraft equipment failure": {
+            "matched_node": "Anomaly.Aircraft Equipment.Critical",
+            "confidence": "high",
+            "retriever_score": 0.5372
+          },
+          "procedural clearance discrepancies": {
+            "matched_node": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+            "confidence": "high",
+            "retriever_score": 0.3975
+          },
+          "malfunctioning systems": {
+            "matched_node": "Problem.Malfunctioning",
+            "confidence": "high",
+            "retriever_score": 0.3933
+          }
+        },
+        "mapped_claims": [
+          {
+            "cause_phrase": "rejected takeoff",
+            "effect_phrase": "critical aircraft equipment failure",
+            "u": "Result.Flight Crew.Rejected Takeoff",
+            "v": "Anomaly.Aircraft Equipment.Critical",
+            "status": "mapped_edge"
+          },
+          {
+            "cause_phrase": "rejected takeoff",
+            "effect_phrase": "procedural clearance discrepancies",
+            "u": "Result.Flight Crew.Rejected Takeoff",
+            "v": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+            "status": "mapped_edge"
+          },
+          {
+            "cause_phrase": "rejected takeoff",
+            "effect_phrase": "malfunctioning systems",
+            "u": "Result.Flight Crew.Rejected Takeoff",
+            "v": "Problem.Malfunctioning",
+            "status": "mapped_edge"
+          }
+        ],
+        "nodes": [
+          "Anomaly.Aircraft Equipment.Critical",
+          "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+          "Problem.Malfunctioning",
+          "Result.Flight Crew.Rejected Takeoff"
+        ],
+        "edges": [
+          [
+            "Result.Flight Crew.Rejected Takeoff",
+            "Anomaly.Aircraft Equipment.Critical"
+          ],
+          [
+            "Result.Flight Crew.Rejected Takeoff",
+            "Anomaly.Deviation / Discrepancy - Procedural.Clearance"
+          ],
+          [
+            "Result.Flight Crew.Rejected Takeoff",
+            "Problem.Malfunctioning"
+          ]
+        ],
+        "n_unique_phrases": 4,
+        "n_phrases_mapped": 4,
+        "n_claims_mapped_edges": 3,
+        "n_claims_self_loop": 0,
+        "n_claims_unmapped": 0,
+        "n_filtered_low_sim": 0,
+        "n_invalid_node_names": 0
+      },
+      "scoring": {
+        "has_valid_edges": true,
+        "n_edges_raw": 3,
+        "n_edges": 3,
+        "n_excluded_same_macro": 0,
+        "n_excluded_not_in_gm": 0,
+        "s_nar_edge_legacy": 0.0,
+        "s_nar_path2": 0.0,
+        "s_nar_mech_backed": 0.0,
+        "legacy_nc": 0,
+        "legacy_ni": 1,
+        "legacy_na": 2,
+        "path2_nc_direct": 0,
+        "path2_nc_len2": 0,
+        "path2_ni_dag": 2,
+        "path2_ni_tier": 1,
+        "path2_na": 0,
+        "mech_nc_train_backed": 0,
+        "edge_classifications": [
+          {
+            "source": "Result.Flight Crew.Rejected Takeoff",
+            "target": "Anomaly.Aircraft Equipment.Critical",
+            "tier_u": 3,
+            "tier_v": 2,
+            "classification_path2": "inverted_dag_path(len=1)",
+            "classification_mech": "inverted_dag_path(len=1)"
+          },
+          {
+            "source": "Result.Flight Crew.Rejected Takeoff",
+            "target": "Anomaly.Deviation / Discrepancy - Procedural.Clearance",
+            "tier_u": 3,
+            "tier_v": 2,
+            "classification_path2": "inverted_result_source",
+            "classification_mech": "inverted_result_source"
+          },
+          {
+            "source": "Result.Flight Crew.Rejected Takeoff",
+            "target": "Problem.Malfunctioning",
+            "tier_u": 3,
+            "tier_v": 1,
+            "classification_path2": "inverted_dag_path(len=2)",
+            "classification_mech": "inverted_dag_path(len=2)"
+          }
+        ]
+      }
+    }
+  }
+}

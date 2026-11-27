@@ -5,3 +5,4 @@ __pycache__/
 TR26_paper.pdf
 revisioni.txt
 .env
+*.pkl
