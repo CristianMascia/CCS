@@ -1,40 +1,32 @@
 """
 RQ4 Generation & Fine-Tuning Pipeline v2 — Clean Chat-Template LoRA / QLoRA Fine-Tuning
-(Optimized for 96 GB GPU pure bf16 LoRA or 4-bit QLoRA up to 70B).
+for the 9-Model (3 Families x 3 Dense Size Tiers) Scaling Matrix on 2x H100 NVL (94 GB).
 
 Key features:
-  1. Consumes proper chat-format `messages` JSONL (`system` + `user` + `assistant`) from `build_ft_datasets.py`.
-  2. Uses native chat template with `completion_only_loss=True` (trains strictly on assistant JSON+Narrative).
-  3. Proper pad_token handling (uses `<|finetune_right_pad_id|>` on Llama-3.1 when available, never overwrites
-     an existing dedicated pad_token) + `padding_side="right"` + `attn_implementation="sdpa"`.
-  4. Runs 3 epochs by default and exports a clean, vLLM-ready LoRA adapter directory for EVERY epoch
-     (`epoch_1/`, `epoch_2/`, `epoch_3/`) PLUS `best/` (lowest eval_loss) and full per-epoch metrics
-     in `training_meta.json`, so you can inspect and select the best checkpoint freely.
+  1. Uses `model_registry.py` (Qwen 3.5 [4B/9B/27B] x Gemma 4 [E4B/12B/31B] x Mistral [8B/14B/24B]).
+  2. Auto-calibrates per-device `batch_size` x `grad_accum` = 16 (constant effective batch size
+     across Small/Medium/Large so scaling comparisons have zero optimizer-batch confound!).
+  3. Uses `target_modules="all-linear"` so PEFT cleanly adapts every linear projection across
+     all 3 architectures (including Qwen 3.5 Gated DeltaNet + Gemma 4 + Mistral) without hardcoded
+     layer-name mismatches.
+  4. Disables thinking mode (`enable_thinking=False`) for dual-mode families (Qwen 3.5 & Gemma 4)
+     and uses `completion_only_loss=True` on clean `system` + `user` + `assistant` chat turns.
+  5. Exports vLLM-ready LoRA adapters for EVERY epoch (`epoch_1/`, `epoch_2/`, `epoch_3/`)
+     PLUS `best/` (lowest eval_loss) and full metrics in `training_meta.json`.
 """
 
 from __future__ import annotations
 
 import argparse
 import gc
+import inspect
 import json
 import os
-from typing import List, Tuple
+import sys
+from typing import Optional
 
-DEFAULT_MODELS: List[Tuple[str, str]] = [
-    ("meta-llama/Llama-3.1-8B-Instruct", "llama3_1"),
-    ("mistralai/Ministral-8B-Instruct-2410", "ministral"),
-    ("Qwen/Qwen2.5-7B-Instruct", "qwen2_5"),
-]
-
-TARGET_MODULES = [
-    "q_proj",
-    "k_proj",
-    "v_proj",
-    "o_proj",
-    "gate_proj",
-    "up_proj",
-    "down_proj",
-]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from model_registry import ModelSpec, select_models
 
 
 def flush_gpu():
@@ -47,7 +39,6 @@ def flush_gpu():
 
 
 def _configure_pad_token(tokenizer) -> None:
-    """Safely configure a dedicated pad token when missing without clobbering eos_token if avoidable."""
     if tokenizer.pad_token is None:
         vocab = tokenizer.get_vocab()
         if "<|finetune_right_pad_id|>" in vocab:
@@ -60,15 +51,14 @@ def _configure_pad_token(tokenizer) -> None:
 
 
 def finetune_one(
-    model_id: str,
-    model_label: str,
+    spec: ModelSpec,
     ptype: str,
     dataset_jsonl: str,
     output_root: str,
     use_4bit_qlora: bool = False,
     epochs: int = 3,
-    batch_size: int = 4,
-    grad_accum: int = 4,
+    batch_size: Optional[int] = None,
+    grad_accum: Optional[int] = None,
     lr: float = 8e-5,
     lora_r: int = 16,
     lora_alpha: int = 32,
@@ -88,13 +78,16 @@ def finetune_one(
     from trl import SFTConfig, SFTTrainer
 
     set_seed(seed)
-    run_dir = os.path.join(output_root, f"{model_label}-ft-{ptype}-v2")
+    bs = batch_size if batch_size is not None else spec.default_bs
+    ga = grad_accum if grad_accum is not None else spec.default_grad_accum
+
+    run_dir = os.path.join(output_root, f"{spec.label}-ft-{ptype}-v2")
     os.makedirs(run_dir, exist_ok=True)
 
     raw_ds = load_dataset("json", data_files=dataset_jsonl, split="train")
     split = raw_ds.train_test_split(test_size=0.05, seed=seed, shuffle=True)
 
-    tokenizer = AutoTokenizer.from_pretrained(model_id)
+    tokenizer = AutoTokenizer.from_pretrained(spec.model_id)
     _configure_pad_token(tokenizer)
 
     compute_dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
@@ -108,7 +101,7 @@ def finetune_one(
         )
 
     model = AutoModelForCausalLM.from_pretrained(
-        model_id,
+        spec.model_id,
         quantization_config=bnb_cfg,
         device_map="auto",
         torch_dtype=compute_dtype,
@@ -116,13 +109,14 @@ def finetune_one(
     )
     model.config.use_cache = False
 
+    # `all-linear` cleanly covers standard attention/MLP + Qwen 3.5 Gated DeltaNet projections
     peft_config = LoraConfig(
         r=lora_r,
         lora_alpha=lora_alpha,
         lora_dropout=0.05,
         bias="none",
         task_type=TaskType.CAUSAL_LM,
-        target_modules=TARGET_MODULES,
+        target_modules="all-linear",
     )
 
     def _to_prompt_completion(row):
@@ -146,15 +140,17 @@ def finetune_one(
             model.save_pretrained(ep_dir)
             tokenizer.save_pretrained(ep_dir)
             ev_loss = float(metrics.get("eval_loss", float("nan"))) if metrics else float("nan")
-            epoch_history.append({"epoch": ep_num, "global_step": int(state.global_step), "eval_loss": ev_loss, "adapter_dir": ep_dir})
-            print(f"  [Epoch {ep_num}] Saved vLLM-ready LoRA adapter -> {ep_dir} (eval_loss={ev_loss:.4f})")
+            epoch_history.append(
+                {"epoch": ep_num, "global_step": int(state.global_step), "eval_loss": ev_loss, "adapter_dir": ep_dir}
+            )
+            print(f"  [{spec.label}/{ptype} Epoch {ep_num}] Saved vLLM-ready LoRA -> {ep_dir} (eval_loss={ev_loss:.4f})")
 
-    sft_args = SFTConfig(
+    sft_kwargs = dict(
         output_dir=os.path.join(run_dir, "trainer_checkpoints"),
         num_train_epochs=epochs,
-        per_device_train_batch_size=batch_size,
-        gradient_accumulation_steps=grad_accum,
-        per_device_eval_batch_size=batch_size,
+        per_device_train_batch_size=bs,
+        gradient_accumulation_steps=ga,
+        per_device_eval_batch_size=bs,
         learning_rate=lr,
         warmup_ratio=0.1,
         lr_scheduler_type="cosine",
@@ -166,7 +162,7 @@ def finetune_one(
         logging_steps=20,
         eval_strategy="epoch",
         save_strategy="epoch",
-        save_total_limit=None,  # Keep every epoch checkpoint
+        save_total_limit=None,
         load_best_model_at_end=True,
         metric_for_best_model="eval_loss",
         greater_is_better=False,
@@ -175,6 +171,11 @@ def finetune_one(
         report_to="none",
         seed=seed,
     )
+    # Disable thinking mode cleanly in TRL SFTConfig when supported by installed TRL version
+    if spec.supports_thinking_toggle and "chat_template_kwargs" in inspect.signature(SFTConfig.__init__).parameters:
+        sft_kwargs["chat_template_kwargs"] = {"enable_thinking": False}
+
+    sft_args = SFTConfig(**sft_kwargs)
 
     trainer = SFTTrainer(
         model=model,
@@ -189,7 +190,6 @@ def finetune_one(
     train_res = trainer.train()
     best_eval = trainer.evaluate()
 
-    # Save best-by-eval_loss adapter in `best/` AND also directly in `run_dir/` (default path for generate_events.py)
     best_dir = os.path.join(run_dir, "best")
     os.makedirs(best_dir, exist_ok=True)
     trainer.model.save_pretrained(best_dir)
@@ -198,8 +198,12 @@ def finetune_one(
     tokenizer.save_pretrained(run_dir)
 
     meta = {
-        "model_id": model_id,
-        "model_label": model_label,
+        "model_id": spec.model_id,
+        "model_label": spec.label,
+        "family": spec.family,
+        "size_tier": spec.size_tier,
+        "params_b": spec.params_b,
+        "supports_thinking_toggle": spec.supports_thinking_toggle,
         "ptype": ptype,
         "dataset_jsonl": os.path.abspath(dataset_jsonl),
         "n_train": len(train_ds),
@@ -207,12 +211,13 @@ def finetune_one(
         "use_4bit_qlora": use_4bit_qlora,
         "precision": "4bit-nf4-qlora" if use_4bit_qlora else str(compute_dtype),
         "epochs": epochs,
-        "batch_size": batch_size,
-        "grad_accum": grad_accum,
-        "effective_batch_size": batch_size * grad_accum,
+        "batch_size": bs,
+        "grad_accum": ga,
+        "effective_batch_size": bs * ga,
         "lr": lr,
         "lora_r": lora_r,
         "lora_alpha": lora_alpha,
+        "target_modules": "all-linear",
         "max_seq_len": max_seq_len,
         "pad_token": tokenizer.pad_token,
         "train_loss_final": float(train_res.training_loss),
@@ -225,37 +230,42 @@ def finetune_one(
 
     del trainer, model, tokenizer
     flush_gpu()
-    print(f"Finished {model_label}/{ptype}: saved epoch_1..epoch_{epochs} and best/ in {run_dir} (best_eval_loss={meta['best_eval_loss']:.4f})")
+    print(f"Finished {spec.label}/{ptype}: saved epoch_1..epoch_{epochs} and best/ in {run_dir} (best_eval_loss={meta['best_eval_loss']:.4f})")
     return run_dir
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Clean bf16 LoRA / 4-bit QLoRA fine-tuning for RQ4 v2 (96 GB GPU ready)")
+    parser = argparse.ArgumentParser(description="Clean bf16 LoRA fine-tuning for 9-model (3x3) RQ4 v2 matrix")
     parser.add_argument("--ft-data-dir", default="./outputs/ft_datasets")
     parser.add_argument("--output-root", default="./outputs/lora_adapters")
-    parser.add_argument("--models", nargs="*", default=None, help="Subset of labels: llama3_1 ministral qwen2_5")
+    parser.add_argument("--families", nargs="*", default=None, choices=["qwen3_5", "gemma4", "mistral"])
+    parser.add_argument("--sizes", nargs="*", default=None, choices=["small", "medium", "large"])
+    parser.add_argument("--models", nargs="*", default=None, help="Explicit model labels (e.g. qwen35_4b gemma4_12b)")
     parser.add_argument("--ptypes", nargs="*", default=["zeroshot", "fewshot"])
     parser.add_argument("--epochs", type=int, default=3)
-    parser.add_argument("--batch-size", type=int, default=4, help="Per-device batch size (4 for 7-8B bf16 on 96GB; 1-2 for 32B/70B)")
-    parser.add_argument("--grad-accum", type=int, default=4, help="Gradient accumulation steps (effective_bs = batch_size * grad_accum)")
+    parser.add_argument("--batch-size", type=int, default=None, help="Override auto per-size batch size (default: 4/2/1 for S/M/L)")
+    parser.add_argument("--grad-accum", type=int, default=None, help="Override auto grad_accum (default: 4/8/16 -> effective_bs=16)")
     parser.add_argument("--lr", type=float, default=8e-5)
     parser.add_argument("--lora-r", type=int, default=16)
     parser.add_argument("--lora-alpha", type=int, default=32)
     parser.add_argument("--max-seq-len", type=int, default=4096)
-    parser.add_argument("--use-4bit", action="store_true", help="Enable 4-bit NF4 QLoRA (needed for 70B on 96GB; off by default for pure bf16 LoRA)")
+    parser.add_argument("--use-4bit", action="store_true")
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
 
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
-    chosen = DEFAULT_MODELS if not args.models else [m for m in DEFAULT_MODELS if m[1] in set(args.models)]
-    for model_id, label in chosen:
+    chosen = select_models(families=args.families, sizes=args.sizes, labels=args.models)
+    if not chosen:
+        raise ValueError("No models matched the provided --families / --sizes / --models filters.")
+
+    print(f"Selected {len(chosen)} model(s): {[m.label for m in chosen]} | ptypes={args.ptypes}")
+    for spec in chosen:
         for pt in args.ptypes:
             ds_path = os.path.join(args.ft_data_dir, f"ft_{pt}_v2.jsonl")
             if not os.path.exists(ds_path):
                 raise FileNotFoundError(f"Missing SFT dataset {ds_path}. Run build_ft_datasets.py first.")
             finetune_one(
-                model_id=model_id,
-                model_label=label,
+                spec=spec,
                 ptype=pt,
                 dataset_jsonl=ds_path,
                 output_root=args.output_root,
