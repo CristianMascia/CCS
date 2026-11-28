@@ -13,8 +13,8 @@ Questo documento traccia in modo incrementale **tutte le modifiche metodologiche
 | **1** | Preprocessing ASRS pulito, zero data leakage, gestione `None Reported` | R1.6, R3.4 (parte dati) | **Completato** | `80e456d` |
 | **2** | Causal Tiers, stabilità DAGMA (sweep $\tau$, ablation, 20× bootstrap), benchmark algoritmi causal discovery | AE, R1.2, R1.4, R1.5, R2.5, R3.3 | **Completato** | `6c9caa1` |
 | **3** | Formulazione $S_{\text{str}}$, baseline in-support vs `do(X=0)`, gestione CI epistemici | AE, R1.2, R1.3, R3.3, R3.4 (parte CI) | **Completato** | `a3bfbc1` |
-| **4** | Componente narrativa $S_{\text{nar}}$ v2 da zero (zero-shot, `qwen3:4b`), fix bug `CCS.py:203`, fix 61% missing RQ3, validazione estrattore LLM | R2.3, R3.5 | **Completato** | *(in corso)* |
-| **5** | Estensione validazione sintetica RQ1–RQ2 (misspecificazione strutturale + rumore senza soglia 0.5) | R3.2 | Da iniziare | — |
+| **4** | Componente narrativa $S_{\text{nar}}$ v2 da zero (zero-shot, `qwen3:4b`), fix bug `CCS.py:203`, fix 61% missing RQ3, validazione estrattore LLM | R2.3, R3.5 | **Completato** | `910aa2f` |
+| **5** | Estensione validazione sintetica **RQ0 (sanity check)** + **RQ2** (rumore senza soglia 0.5, misspecificazione strutturale, discovery end-to-end) | R3.2 | **Completato** | *(in corso)* |
 | **6** | Rafforzamento RQ3 (hard negatives *near-valid* + baseline correlazionale + monotonicità) | R3.1, R3.4 | Da iniziare | — |
 | **7** | Ricalcolo e analisi statistica corretta RQ4 (`3×2×2`, $N=240$, pairing, test multipli, effect size) | R3.6 | Da iniziare | — |
 
@@ -217,3 +217,63 @@ Diagnostica eseguita su `ASRS_train` (4.177 × 165):
 | **`CCS v2` (`S_nar = mech_backed`)** | **0,9622** ($p=1.1\cdot 10^{-12}$) | **0,8781** ($p=5.8\cdot 10^{-9}$) | **0,5208** *(50,0% in calo, drop medio +0,0101)* | 5/40 (12,5%) |
 
 - **Output salvati:** [point4_summary.json](experiments/narrative_v2/outputs/point4_validation/point4_summary.json), [real_40_extractions.json](experiments/narrative_v2/outputs/point4_validation/real_40_extractions.json), [controlled_text_inverted_12.json](experiments/narrative_v2/outputs/point4_validation/controlled_text_inverted_12.json), [stability_study_v2.json](experiments/narrative_v2/outputs/point4_validation/stability_study_v2.json), [qualitative_examples.json](experiments/narrative_v2/outputs/point4_validation/qualitative_examples.json), [point4_narrative_validation.pdf](experiments/narrative_v2/outputs/point4_validation/point4_narrative_validation.pdf) / `.png`.
+
+---
+
+## Punto 5 — Validazione Sintetica: RQ0 (Sanity Check) e RQ2 (Stress-Test Probabilistico e Strutturale)
+
+**Cartella sperimentale dedicata (separata da `results/rq1_rq2/`):** `experiments/synthetic_rq0_rq2/`
+- [synthetic_domain.py](experiments/synthetic_rq0_rq2/synthetic_domain.py)
+- [run_rq0_rq2.py](experiments/synthetic_rq0_rq2/run_rq0_rq2.py)
+
+### Modifiche metodologiche chiave (risolve R3.2)
+1. **Riposizionamento dell'ex RQ1 come `RQ0` (Sanity / Construction Check) con formulazione v2 completa:** dominio sintetico a 35 nodi su 4 *Causal Tiers* (`C0–C5` contesto nominale/avverso, `F0–F13` guasti/cause, `A0–A9` anomalie intermedie, `R0–R4` esiti; 5 repliche indipendenti × 120 scenari/coorte = 600 scenari per coorte), che permette una vera baseline *in-support* `nominal` (`C0..C2=1`, resto `0`), e valuta **separatamente $S_{\text{str}}$, $S_{\text{nar}}$ e `CCS`** su 5 coorti (`Valid`, `Invalid_Random`, `Invalid_ResultSwap`, `Invalid_AnomalySwap`, `Invalid_NarrativeInverted`).
+2. **Eliminazione dell'artefatto soglia `0.5` e del `fake fit` in `RQ2a`:** sostituito il vecchio `ANDModel` con rumore di canale simmetrico continuo $\eta \in \{0.00, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30\}$ (*bit-flip* reale attivo per qualunque $\eta > 0$, con $\eta=0.0$ come ancora ideale) e stima reale di `FastBinarySCM` su campioni finiti $N \in \{500, 2000, 5000\}$ vs Oracolo.
+3. **Stress-test di misspecificazione strutturale (`RQ2b`, ancorato a `0%` = DAG ideale, $\eta=0.05, N=3000$):** rimozione archi (FN), aggiunta archi spuri (FP), inversione archi (preservando DAG), confounder non osservati (rimozione di 1–4 cause condivise Tier 1).
+4. **Discovery causale end-to-end sul sintetico (`RQ2c`):** confronto diretto tra `Oracle DAG`, `DAGMA-Linear+Bias` (v2) e `DAGMA-Linear` senza bias (legacy) sugli stessi dati sintetici osservati ($N=3000$).
+
+### Risultati Principali
+
+#### RQ0 — Sanity Check Ideale ($\eta=0$, DAG & SCM Oracolari, [rq0_sanity_check.csv](experiments/synthetic_rq0_rq2/outputs/rq0_sanity_check.csv))
+
+| Scope $S_{\text{str}}$ | Baseline | $S_{\text{nar}}$ | $S_{\text{str}}$ (Valid / RSwap / ASwap) | AUROC $S_{\text{str}}$ (ASwap) | $S_{\text{nar}}$ (Valid / Inv) | AUROC `CCS` (Rand / RSwap / ASwap / NarInv) |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| `direct_all_ancestors` | `nominal` | `legacy` ($L=1$) | `1,000 / 0,005 / 0,380` | 0,8100 | `0,836 / 0,000` | `1,000 / 0,997 / 0,792 / 1,000` |
+| **`tiered_chain_geom`** | **`nominal`** | **`path2`** ($L \le 2$) | **`1,000 / 0,005 / 0,001`** | **1,0000** | **`1,000 / 0,000`** | **`1,000 / 0,998 / 1,000 / 1,000`** |
+| `tiered_chain_geom` | `marginal_norm` | `path2` | `1,000 / 0,005 / 0,001` | 1,0000 | `1,000 / 0,000` | `1,000 / 0,998 / 1,000 / 1,000` |
+| `tiered_chain_geom` | `all_zero` | `path2` | `1,000 / 0,005 / 0,001` | 1,0000 | `1,000 / 0,000` | `1,000 / 0,998 / 1,000 / 1,000` |
+
+→ In condizioni ideali `tiered_chain_geom + nominal + path2` raggiunge la separazione ottimale su **tutte** le classi negative contemporaneamente (risolvendo sia la cecità di `direct_all_ancestors` su `AnomalySwap` [`0,810 → 1,000`], sia la penalità di `legacy` sui cammini mediati `L=2` [`0,836 → 1,000`], sia la cecità di $S_{\text{str}}$ su `NarrativeInverted` [`0,500 → 1,000`]).
+
+#### RQ2a — Rumore Probabilistico Reale senza soglia `0.5` ([rq2a_probabilistic_noise.csv](experiments/synthetic_rq0_rq2/outputs/rq2a_probabilistic_noise.csv))
+- Il punteggio $S_{\text{str}}$ sui casi validi attenua **immediatamente e linearmente** fin da $\eta > 0$ (nessun plateau artificiale):
+  - **Oracolo:** $\eta=0.00 \to \mathbf{1,000}$, $\eta=0.10 \to 0,800$, $\eta=0.20 \to 0,600$, $\eta=0.30 \to 0,400$ (legge esatta $1 - 2\eta$).
+  - **Modello fittato da campioni finiti:** a $\eta=0.00$, $N=500 \to 0,833$, $N=2000 \to 0,901$, $N=5000 \to 0,919$; a $\eta=0.30$, scende a `0,210–0,235`, pur mantenendo il ranking AUROC `> 0,986` quando il DAG è corretto.
+
+#### RQ2b — Misspecificazione Strutturale del DAG ([rq2b_structural_misspecification.csv](experiments/synthetic_rq0_rq2/outputs/rq2b_structural_misspecification.csv))
+
+| Tipo di Misspecificazione | Livello 0 *(Ideale)* → Livello Max | SHD (0 → max) | $S_{\text{str}}$ AUROC (RSwap) | $S_{\text{nar}}$ AUROC (NarInv) | `CCS` AUROC (RSwap / NarInv) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **Edge Deletion** (FN) | `0% → 50%` archi rimossi | `0 → 24` | `0,998 → 0,730` | `1,000 → 0,917` | `0,998 → 0,607` / `1,000 → 0,728` |
+| **Edge Addition** (FP) | `0% → +100%` archi spuri | `0 → 48` | **`0,998 → 0,998`** | **`1,000 → 1,000`** | **`0,998 → 0,997`** / **`1,000 → 0,999`** |
+| **Edge Reversal** | `0% → 50%` archi invertiti | `0 → 24` | `0,998 → 0,737` | **`1,000 → 0,468`** | `0,998 → 0,624` / **`1,000 → 0,412`** |
+| **Unobserved Confounders** | `0 → 4` cause Tier 1 nascoste | `0 → 14,6` | `0,998 → 0,833` | `1,000 → 1,000` | `0,998 → 0,732` / `1,000 → 0,791` |
+
+→ **Scoperta chiave per il paper:** `CCS` è molto robusto agli **archi spuri moderati (FP)** (la regressione logistica azzera i pesi dei genitori indipendenti), ma è **altamente sensibile ad archi mancanti (FN), confounder latenti e soprattutto inversioni di archi** (dove $S_{\text{nar}}$ crolla a `0,468`). Ciò fornisce la giustificazione teorica ed empirica esatta della nostra scelta nel Punto 2 (*Causal Tiers* per impedire inversioni + `DAGMA-Linear+Bias` ad alto recall).
+
+#### RQ2c — Discovery Causale End-to-End sul Sintetico ([rq2c_end_to_end_discovery.csv](experiments/synthetic_rq0_rq2/outputs/rq2c_end_to_end_discovery.csv))
+
+| Sorgente DAG ($N=3000, \eta=0.05$) | Archi | Edge F1 | SHD | $S_{\text{str}}$ AUROC (RSwap / ASwap) | $S_{\text{nar}}$ AUROC (Rand / NarInv) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Oracle DAG** *(upper bound)* | 48,0 | 1,000 | 0,0 | `0,9984 / 1,0000` | `0,9992 / 1,0000` |
+| **`DAGMA-Linear+Bias` (v2)** | **50,0** | **0,980** | **2,0** | **`0,9983 / 1,0000`** | **`0,9992 / 1,0000`** |
+| `DAGMA-Linear` *(NoBias, legacy)* | 123,8 | 0,538 | 79,4 | `0,9955 / 0,9973` | `0,9938 / 1,0000` |
+
+- **Output salvati:** [rq0_sanity_check.csv](experiments/synthetic_rq0_rq2/outputs/rq0_sanity_check.csv), [rq2a_probabilistic_noise.csv](experiments/synthetic_rq0_rq2/outputs/rq2a_probabilistic_noise.csv), [rq2b_structural_misspecification.csv](experiments/synthetic_rq0_rq2/outputs/rq2b_structural_misspecification.csv), [rq2c_end_to_end_discovery.csv](experiments/synthetic_rq0_rq2/outputs/rq2c_end_to_end_discovery.csv), [rq0_rq2_summary.json](experiments/synthetic_rq0_rq2/outputs/rq0_rq2_summary.json), [rq2_stress_tests.pdf](experiments/synthetic_rq0_rq2/outputs/rq2_stress_tests.pdf) / `.png`.
+
+---
+
+## Backlog / TODO Futuri (richiesti dall'utente)
+
+- [ ] **Raffinamento del modello causale ASRS con un LLM di frontiera** (es. revisione/validazione guidata da LLM di frontiera sugli archi appresi da `DAGMA-Linear+Bias` — rimozione di archi implausibili, verifica direzioni intra-tier, confronto ablation `DAGMA-Linear+Bias` puro vs *LLM-refined DAG*).
+- [ ] **Upgrade della Pipeline Narrativa v2 (Punto 4)** con un modello LLM più performante (`qwen3` 27B/32B o LLM di frontiera) + retrieval con char n-gram / dense embeddings neutrale rispetto ai Tier (per eliminare il mismatch morfologico osservato su `cancellation/cancelled`).

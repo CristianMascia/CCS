@@ -1,0 +1,9 @@
+scope,baseline,nar_variant,valid_s_str_mean,valid_s_nar_mean,valid_ccs_mean,rand_ccs_mean,rswap_s_str_mean,aswap_s_str_mean,narinv_s_nar_mean,auroc_s_str_vs_rand,auroc_s_str_vs_rswap,auroc_s_str_vs_aswap,auroc_s_str_vs_narinv,auroc_s_nar_vs_rand,auroc_s_nar_vs_narinv,auroc_ccs_vs_rand,auroc_ccs_vs_rswap,auroc_ccs_vs_aswap,auroc_ccs_vs_narinv
+direct_all_ancestors,nominal,legacy,1.0,0.8356,0.9187,0.2436,0.005,0.38,0.0,0.7875,0.9975,0.81,0.5,0.9997,1.0,0.9999,0.9974,0.7924,1.0
+direct_all_ancestors,nominal,path2,1.0,1.0,1.0,0.2569,0.005,0.38,0.0,0.7875,0.9975,0.81,0.5,0.9992,1.0,1.0,0.9975,0.81,1.0
+direct_all_ancestors,marginal_norm,legacy,1.0,0.8356,0.9187,0.2436,0.005,0.38,0.0,0.7875,0.9975,0.81,0.5,0.9997,1.0,0.9999,0.9974,0.7924,1.0
+direct_all_ancestors,all_zero,legacy,1.0,0.8356,0.9187,0.2436,0.005,0.38,0.0,0.7875,0.9975,0.81,0.5,0.9997,1.0,0.9999,0.9974,0.7924,1.0
+tiered_chain_geom,nominal,legacy,1.0,0.8356,0.9187,0.1163,0.005,0.0012,0.0,0.9525,0.9975,1.0,0.5,0.9997,1.0,1.0,0.9974,0.9998,1.0
+tiered_chain_geom,nominal,path2,1.0,1.0,1.0,0.1296,0.005,0.0012,0.0,0.9525,0.9975,1.0,0.5,0.9992,1.0,1.0,0.9975,1.0,1.0
+tiered_chain_geom,marginal_norm,path2,1.0,1.0,1.0,0.1296,0.005,0.0012,0.0,0.9525,0.9975,1.0,0.5,0.9992,1.0,1.0,0.9975,1.0,1.0
+tiered_chain_geom,all_zero,path2,1.0,1.0,1.0,0.1296,0.005,0.0012,0.0,0.9525,0.9975,1.0,0.5,0.9992,1.0,1.0,0.9975,1.0,1.0
