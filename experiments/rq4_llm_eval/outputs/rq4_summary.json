@@ -1,0 +1,71 @@
+{
+  "schema_alignment": {
+    "n_rows": 240,
+    "matched_exact": 113,
+    "matched_norm": 11,
+    "matched_leaf_or": 12,
+    "total_matched": 136,
+    "n_unmatched_legacy_missing": 29,
+    "n_rows_with_active_result": 233
+  },
+  "used_nar_v2": false,
+  "legacy_bug_mean_distortion": 0.0711,
+  "legacy_bug_max_abs_distortion": 0.273,
+  "dag_ranking_stability": [
+    {
+      "dag_config": "DAGMA+Bias (tiered, v2)",
+      "spearman_rho_vs_v2": 1.0,
+      "spearman_p": 0.0,
+      "kendall_tau_vs_v2": 1.0,
+      "kendall_p": 1.18196891519032e-05,
+      "top1_config": "llama3_1_fewshot_ft",
+      "top1_score": 0.2759
+    },
+    {
+      "dag_config": "DAGMA+Bias (minimal_old)",
+      "spearman_rho_vs_v2": 0.7314,
+      "spearman_p": 0.006861853068886606,
+      "kendall_tau_vs_v2": 0.5556,
+      "kendall_p": 0.014940159121897166,
+      "top1_config": "llama3_1_fewshot_no_ft",
+      "top1_score": 0.2501
+    },
+    {
+      "dag_config": "DAGMA+Bias (unconstrained)",
+      "spearman_rho_vs_v2": 0.4629,
+      "spearman_p": 0.12966923431795727,
+      "kendall_tau_vs_v2": 0.3651,
+      "kendall_p": 0.1097380531478473,
+      "top1_config": "ministral_fewshot_no_ft",
+      "top1_score": 0.1113
+    },
+    {
+      "dag_config": "DirectLiNGAM (tiered)",
+      "spearman_rho_vs_v2": 0.9717,
+      "spearman_p": 1.355801142015012e-07,
+      "kendall_tau_vs_v2": 0.9048,
+      "kendall_p": 7.380931892145895e-05,
+      "top1_config": "llama3_1_zeroshot_ft",
+      "top1_score": 0.2743
+    },
+    {
+      "dag_config": "BOSS-BIC (tiered)",
+      "spearman_rho_vs_v2": 0.9435,
+      "spearman_p": 4.135700972662494e-06,
+      "kendall_tau_vs_v2": 0.873,
+      "kendall_p": 0.00013099290872679764,
+      "top1_config": "llama3_1_fewshot_ft",
+      "top1_score": 0.2509
+    },
+    {
+      "dag_config": "Old_CCS (NoBias + all_zero)",
+      "spearman_rho_vs_v2": 0.3004,
+      "spearman_p": 0.34284252849327235,
+      "kendall_tau_vs_v2": 0.2063,
+      "kendall_p": 0.36599929459766267,
+      "top1_config": "llama3_1_fewshot_ft",
+      "top1_score": 0.0195
+    }
+  ],
+  "elapsed_sec": 175.9
+}

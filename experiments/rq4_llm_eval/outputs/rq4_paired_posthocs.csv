@@ -1,0 +1,86 @@
+metric,family,comparison,n_pairs,mean_A,mean_B,mean_diff_A_minus_B,cliffs_delta,p_raw,p_holm,sig_holm_005
+S_str_v2,LLM_pairwise,llama3_1 vs ministral,20,0.2606,0.2015,0.0591,0.35,0.11398696899414062,0.11398696899414062,False
+S_str_v2,LLM_pairwise,llama3_1 vs qwen2_5,20,0.2606,0.1032,0.1574,0.7175,4.76837158203125e-05,0.0001430511474609375,True
+S_str_v2,LLM_pairwise,ministral vs qwen2_5,20,0.2015,0.1032,0.0983,0.63,0.0023250579833984375,0.004650115966796875,True
+S_str_v2,Prompt_main,fewshot vs zeroshot (all),120,0.1922,0.1847,0.0075,0.0019,0.9513864391405958,0.9513864391405958,False
+S_str_v2,Prompt_by_cell,llama3_1/no_ft: fewshot vs zeroshot,20,0.2389,0.2637,-0.0249,-0.105,0.5277266198659963,1.0,False
+S_str_v2,Prompt_by_cell,llama3_1/ft: fewshot vs zeroshot,20,0.2759,0.2637,0.0122,0.01,0.8405336616716674,1.0,False
+S_str_v2,Prompt_by_cell,ministral/no_ft: fewshot vs zeroshot,20,0.2139,0.2072,0.0066,-0.02,0.9854354858398438,1.0,False
+S_str_v2,Prompt_by_cell,ministral/ft: fewshot vs zeroshot,20,0.1777,0.2072,-0.0295,-0.165,0.49800872802734375,1.0,False
+S_str_v2,Prompt_by_cell,qwen2_5/no_ft: fewshot vs zeroshot,20,0.1201,0.083,0.037,-0.065,0.46911315243545415,1.0,False
+S_str_v2,Prompt_by_cell,qwen2_5/ft: fewshot vs zeroshot,20,0.1266,0.083,0.0435,0.095,0.35466939531524566,1.0,False
+S_str_v2,FT_main,ft vs no_ft (all),120,0.189,0.1878,0.0012,0.0253,0.45640239551604367,0.45640239551604367,False
+S_str_v2,FT_by_cell,llama3_1/zeroshot: ft vs no_ft,20,0.2637,0.2637,0.0,0.0,1.0,1.0,False
+S_str_v2,FT_by_cell,llama3_1/fewshot: ft vs no_ft,20,0.2759,0.2389,0.037,0.1375,0.21453736472050733,1.0,False
+S_str_v2,FT_by_cell,ministral/zeroshot: ft vs no_ft,20,0.2072,0.2072,0.0,0.0,1.0,1.0,False
+S_str_v2,FT_by_cell,ministral/fewshot: ft vs no_ft,20,0.1777,0.2139,-0.0362,-0.125,0.7011814117431641,1.0,False
+S_str_v2,FT_by_cell,qwen2_5/zeroshot: ft vs no_ft,20,0.083,0.083,0.0,0.0,1.0,1.0,False
+S_str_v2,FT_by_cell,qwen2_5/fewshot: ft vs no_ft,20,0.1266,0.1201,0.0065,0.15,0.5349252131384397,1.0,False
+CCS_v2,LLM_pairwise,llama3_1 vs ministral,20,0.2586,0.2009,0.0577,0.45,0.029575347900390625,0.029575347900390625,True
+CCS_v2,LLM_pairwise,llama3_1 vs qwen2_5,20,0.2586,0.1213,0.1373,0.81,1.33514404296875e-05,4.00543212890625e-05,True
+CCS_v2,LLM_pairwise,ministral vs qwen2_5,20,0.2009,0.1213,0.0797,0.725,0.000209808349609375,0.00041961669921875,True
+CCS_v2,Prompt_main,fewshot vs zeroshot (all),120,0.1988,0.1883,0.0105,0.0205,0.6609072260359767,0.6609072260359767,False
+CCS_v2,Prompt_by_cell,llama3_1/no_ft: fewshot vs zeroshot,20,0.2412,0.2573,-0.0161,-0.11,0.6215133666992188,1.0,False
+CCS_v2,Prompt_by_cell,llama3_1/ft: fewshot vs zeroshot,20,0.2806,0.2553,0.0253,0.0575,0.5458755493164062,1.0,False
+CCS_v2,Prompt_by_cell,ministral/no_ft: fewshot vs zeroshot,20,0.2121,0.2012,0.011,0.04,0.8694877624511719,1.0,False
+CCS_v2,Prompt_by_cell,ministral/ft: fewshot vs zeroshot,20,0.1869,0.2035,-0.0166,-0.115,0.5458755493164062,1.0,False
+CCS_v2,Prompt_by_cell,qwen2_5/no_ft: fewshot vs zeroshot,20,0.132,0.1068,0.0252,-0.0625,0.7841262817382812,1.0,False
+CCS_v2,Prompt_by_cell,qwen2_5/ft: fewshot vs zeroshot,20,0.1402,0.106,0.0343,0.155,0.3117942810058594,1.0,False
+CCS_v2,FT_main,ft vs no_ft (all),120,0.1954,0.1918,0.0036,0.0281,0.5528563687396011,0.5528563687396011,False
+CCS_v2,FT_by_cell,llama3_1/zeroshot: ft vs no_ft,20,0.2553,0.2573,-0.0021,-0.0075,0.6580087852326646,1.0,False
+CCS_v2,FT_by_cell,llama3_1/fewshot: ft vs no_ft,20,0.2806,0.2412,0.0394,0.1825,0.20244979858398438,1.0,False
+CCS_v2,FT_by_cell,ministral/zeroshot: ft vs no_ft,20,0.2035,0.2012,0.0024,0.0025,0.4939012303138084,1.0,False
+CCS_v2,FT_by_cell,ministral/fewshot: ft vs no_ft,20,0.1869,0.2121,-0.0252,-0.125,0.5458755493164062,1.0,False
+CCS_v2,FT_by_cell,qwen2_5/zeroshot: ft vs no_ft,20,0.106,0.1068,-0.0008,-0.005,0.8665741146077683,1.0,False
+CCS_v2,FT_by_cell,qwen2_5/fewshot: ft vs no_ft,20,0.1402,0.132,0.0082,0.145,0.3299827575683594,1.0,False
+Legacy_CCS_Fixed,LLM_pairwise,llama3_1 vs ministral,20,0.1686,0.0929,0.0757,0.665,8.20159912109375e-05,0.0002460479736328125,True
+Legacy_CCS_Fixed,LLM_pairwise,llama3_1 vs qwen2_5,20,0.1686,0.0658,0.1028,0.89,8.844915021211901e-05,0.0002460479736328125,True
+Legacy_CCS_Fixed,LLM_pairwise,ministral vs qwen2_5,20,0.0929,0.0658,0.0271,0.57,0.005580902099609375,0.005580902099609375,True
+Legacy_CCS_Fixed,Prompt_main,fewshot vs zeroshot (all),120,0.1459,0.0723,0.0737,0.3621,2.4856989854637297e-08,2.4856989854637297e-08,True
+Legacy_CCS_Fixed,Prompt_by_cell,llama3_1/no_ft: fewshot vs zeroshot,20,0.2047,0.0972,0.1075,0.425,0.026641845703125,0.079925537109375,False
+Legacy_CCS_Fixed,Prompt_by_cell,llama3_1/ft: fewshot vs zeroshot,20,0.2811,0.0915,0.1896,0.6325,0.0003948211669921875,0.002368927001953125,True
+Legacy_CCS_Fixed,Prompt_by_cell,ministral/no_ft: fewshot vs zeroshot,20,0.1361,0.0682,0.0679,0.395,0.01923370361328125,0.076934814453125,False
+Legacy_CCS_Fixed,Prompt_by_cell,ministral/ft: fewshot vs zeroshot,20,0.0972,0.0701,0.0272,0.1825,0.15364646911621094,0.15364646911621094,False
+Legacy_CCS_Fixed,Prompt_by_cell,qwen2_5/no_ft: fewshot vs zeroshot,20,0.0776,0.0537,0.0239,0.35,0.0758514404296875,0.151702880859375,False
+Legacy_CCS_Fixed,Prompt_by_cell,qwen2_5/ft: fewshot vs zeroshot,20,0.0789,0.0529,0.0259,0.39,0.015231184023652616,0.07615592011826308,False
+Legacy_CCS_Fixed,FT_main,ft vs no_ft (all),120,0.1119,0.1062,0.0057,0.0196,0.8414284892352146,0.8414284892352146,False
+Legacy_CCS_Fixed,FT_by_cell,llama3_1/zeroshot: ft vs no_ft,20,0.0915,0.0972,-0.0057,-0.075,0.1402746795029888,0.8416480770179329,False
+Legacy_CCS_Fixed,FT_by_cell,llama3_1/fewshot: ft vs no_ft,20,0.2811,0.2047,0.0764,0.265,0.16495704650878906,0.8416480770179329,False
+Legacy_CCS_Fixed,FT_by_cell,ministral/zeroshot: ft vs no_ft,20,0.0701,0.0682,0.0019,0.085,0.8405336616716674,1.0,False
+Legacy_CCS_Fixed,FT_by_cell,ministral/fewshot: ft vs no_ft,20,0.0972,0.1361,-0.0389,-0.11,0.3117942810058594,1.0,False
+Legacy_CCS_Fixed,FT_by_cell,qwen2_5/zeroshot: ft vs no_ft,20,0.0529,0.0537,-0.0008,-0.015,0.6142059571560154,1.0,False
+Legacy_CCS_Fixed,FT_by_cell,qwen2_5/fewshot: ft vs no_ft,20,0.0789,0.0776,0.0013,0.0575,0.6873736155096972,1.0,False
+CCS_narr,LLM_pairwise,llama3_1 vs ministral,20,0.271,0.2,0.071,0.465,0.009435653686523438,0.018871307373046875,True
+CCS_narr,LLM_pairwise,llama3_1 vs qwen2_5,20,0.271,0.1656,0.1054,0.735,1.9073486328125e-05,5.7220458984375e-05,True
+CCS_narr,LLM_pairwise,ministral vs qwen2_5,20,0.2,0.1656,0.0344,0.385,0.017181396484375,0.018871307373046875,True
+CCS_narr,Prompt_main,fewshot vs zeroshot (all),120,0.2315,0.1929,0.0386,0.1474,0.019685531210001626,0.019685531210001626,True
+CCS_narr,Prompt_by_cell,llama3_1/no_ft: fewshot vs zeroshot,20,0.2589,0.2396,0.0193,0.115,0.7285060882568359,1.0,False
+CCS_narr,Prompt_by_cell,llama3_1/ft: fewshot vs zeroshot,20,0.3478,0.2375,0.1103,0.2875,0.11682388159165906,0.7009432895499543,False
+CCS_narr,Prompt_by_cell,ministral/no_ft: fewshot vs zeroshot,20,0.225,0.1847,0.0403,0.1425,0.19783306556714142,0.9891653278357071,False
+CCS_narr,Prompt_by_cell,ministral/ft: fewshot vs zeroshot,20,0.208,0.1823,0.0257,0.2975,0.3134209087922204,1.0,False
+CCS_narr,Prompt_by_cell,qwen2_5/no_ft: fewshot vs zeroshot,20,0.1617,0.1565,0.0052,0.1,0.8123550415039062,1.0,False
+CCS_narr,Prompt_by_cell,qwen2_5/ft: fewshot vs zeroshot,20,0.1875,0.1567,0.0309,0.2325,0.3702195818880961,1.0,False
+CCS_narr,FT_main,ft vs no_ft (all),120,0.22,0.2044,0.0156,0.0397,0.6171303462593822,0.6171303462593822,False
+CCS_narr,FT_by_cell,llama3_1/zeroshot: ft vs no_ft,20,0.2375,0.2396,-0.0021,-0.0325,0.6790730414946473,1.0,False
+CCS_narr,FT_by_cell,llama3_1/fewshot: ft vs no_ft,20,0.3478,0.2589,0.089,0.15,0.1569060198923466,0.9414361193540796,False
+CCS_narr,FT_by_cell,ministral/zeroshot: ft vs no_ft,20,0.1823,0.1847,-0.0024,0.0275,0.7627687636819157,1.0,False
+CCS_narr,FT_by_cell,ministral/fewshot: ft vs no_ft,20,0.208,0.225,-0.017,0.0925,0.8721180313900541,1.0,False
+CCS_narr,FT_by_cell,qwen2_5/zeroshot: ft vs no_ft,20,0.1567,0.1565,0.0002,-0.0375,0.8227452173339953,1.0,False
+CCS_narr,FT_by_cell,qwen2_5/fewshot: ft vs no_ft,20,0.1875,0.1617,0.0259,0.08,0.4688451964332785,1.0,False
+CCS_cross,LLM_pairwise,llama3_1 vs ministral,20,0.4064,0.4393,-0.0329,-0.1875,0.47490501403808594,0.47490501403808594,False
+CCS_cross,LLM_pairwise,llama3_1 vs qwen2_5,20,0.4064,0.4848,-0.0785,-0.5,0.006389617919921875,0.019168853759765625,True
+CCS_cross,LLM_pairwise,ministral vs qwen2_5,20,0.4393,0.4848,-0.0456,-0.325,0.12209548134133213,0.24419096268266427,False
+CCS_cross,Prompt_main,fewshot vs zeroshot (all),120,0.484,0.4029,0.0811,0.2772,0.0018353067166299122,0.0018353067166299122,True
+CCS_cross,Prompt_by_cell,llama3_1/no_ft: fewshot vs zeroshot,20,0.4218,0.343,0.0789,0.215,0.2457397353851568,0.7372192061554704,False
+CCS_cross,Prompt_by_cell,llama3_1/ft: fewshot vs zeroshot,20,0.5058,0.3548,0.151,0.42,0.04646765495748104,0.2652506311481826,False
+CCS_cross,Prompt_by_cell,ministral/no_ft: fewshot vs zeroshot,20,0.4495,0.4414,0.0081,0.05,0.8445556975894672,0.9794898778316106,False
+CCS_cross,Prompt_by_cell,ministral/ft: fewshot vs zeroshot,20,0.4747,0.3915,0.0832,0.3425,0.1587790833868492,0.6351163335473968,False
+CCS_cross,Prompt_by_cell,qwen2_5/no_ft: fewshot vs zeroshot,20,0.5344,0.425,0.1094,0.4575,0.0442084385246971,0.2652506311481826,False
+CCS_cross,Prompt_by_cell,qwen2_5/ft: fewshot vs zeroshot,20,0.5179,0.4619,0.056,0.1975,0.4897449389158053,0.9794898778316106,False
+CCS_cross,FT_main,ft vs no_ft (all),120,0.4511,0.4359,0.0152,0.051,0.5000036661337045,0.5000036661337045,False
+CCS_cross,FT_by_cell,llama3_1/zeroshot: ft vs no_ft,20,0.3548,0.343,0.0118,0.05,0.6566419342620566,1.0,False
+CCS_cross,FT_by_cell,llama3_1/fewshot: ft vs no_ft,20,0.5058,0.4218,0.084,0.33,0.139929002239472,0.559716008957888,False
+CCS_cross,FT_by_cell,ministral/zeroshot: ft vs no_ft,20,0.3915,0.4414,-0.0499,-0.1625,0.07200285542262914,0.4320171325357749,False
+CCS_cross,FT_by_cell,ministral/fewshot: ft vs no_ft,20,0.4747,0.4495,0.0251,0.0625,0.779443889885012,1.0,False
+CCS_cross,FT_by_cell,qwen2_5/zeroshot: ft vs no_ft,20,0.4619,0.425,0.0369,0.145,0.09741230274587208,0.4870615137293604,False
+CCS_cross,FT_by_cell,qwen2_5/fewshot: ft vs no_ft,20,0.5179,0.5344,-0.0165,-0.165,0.8959654725392853,1.0,False

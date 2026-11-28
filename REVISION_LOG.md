@@ -15,8 +15,8 @@ Questo documento traccia in modo incrementale **tutte le modifiche metodologiche
 | **3** | Formulazione $S_{\text{str}}$, baseline in-support vs `do(X=0)`, gestione CI epistemici | AE, R1.2, R1.3, R3.3, R3.4 (parte CI) | **Completato** | `a3bfbc1` |
 | **4** | Componente narrativa $S_{\text{nar}}$ v2 da zero (zero-shot, `qwen3:4b`), fix bug `CCS.py:203`, fix 61% missing RQ3, validazione estrattore LLM | R2.3, R3.5 | **Completato** | `910aa2f` |
 | **5** | Estensione validazione sintetica **RQ0 (sanity check)** + **RQ2** (rumore senza soglia 0.5, misspecificazione strutturale, discovery end-to-end) | R3.2 | **Completato** | `0632eae`, `fd4ac5e` |
-| **6** | Rafforzamento **RQ3** su intero `ASRS_test` (`N=941`): 5 coorti (*near-valid* hard negatives), 4 baseline non-causali, ablation DAG/vincoli, monotonicità stratificata | R3.1, R1.5, R1.3, R3.4 | **Completato** | *(in corso)* |
-| **7** | Ricalcolo e analisi statistica corretta RQ4 (`3×2×2`, $N=240$, pairing, test multipli, effect size) | R3.6 | Da iniziare | — |
+| **6** | Rafforzamento **RQ3** su intero `ASRS_test` (`N=941`): 5 coorti (*near-valid* hard negatives), 4 baseline non-causali, ablation DAG/vincoli, monotonicità stratificata | R3.1, R1.5, R1.3, R3.4 | **Completato** | `081fd49` |
+| **7** | Ricalcolo e analisi statistica corretta **RQ4** (`3×2×2` ART-ANOVA con blocco `REP`, Holm-Bonferroni, CI bootstrap 95%, stabilità ranking tra DAG, audit dati) | R3.6, R3.7, R1.5 | **Completato** *(su 240 scenari esistenti)* | *(in corso)* |
 
 ---
 
@@ -319,7 +319,49 @@ Valutazione su **tutti i `941` eventi operativi di `ASRS_test`** (zero leakage, 
 
 ---
 
+## Punto 7 — Ricalcolo e Analisi Statistica Fattoriale Corretta di RQ4 (`3 × 2 × 2`, $N = 240$)
+
+**Cartella sperimentale dedicata (separata da `results/rq4/`):** `experiments/rq4_llm_eval/`
+- [run_rq4_eval.py](experiments/rq4_llm_eval/run_rq4_eval.py) *(supporta anche `--run-nar-v2` per rilanciare l'estrazione narrativa v2 sui 240 scenari o sui futuri scenari rigenerati)*
+
+### Scoperte critiche dall'audit dei vecchi dati RQ4
+1. **Distorsione quantificata del bug `code/CCS.py:203`:** sostituendo `CCS_cross` con il vero `S_nar` nella vecchia formula, `qwen2_5 | fewshot | no_ft` crolla da `0,202` (`LegBuggy`, gonfiato da `Cross=0,534`) a **`0,078`** (`LegFixed`, −0,124!). Il bug distorceva il ranking favorendo i modelli con alta *cross-consistency* lessicale ma bassa consistenza causale.
+2. **Duplicazione silenziosa di tutti i 60 file `ft/zeroshot` nei dati generati originali:** in `data/events/llm_generations/ft/zeroshot/`, **60/60 file (20/20 per `llama3_1`, `ministral`, `qwen2_5`) sono copie byte-per-byte identiche a `no_ft/zeroshot`** (stesso testo e stessa struttura, mentre i `fewshot` sono distinti). Questa scoperta motiva direttamente la rigenerazione completa di RQ4 pianificata nel Backlog.
+3. **Allineamento schema:** 136/165 nodi del DAG pulito del Punto 1 mappano esattamente sui 240 scenari esistenti (`233/240` con almeno un `Result.*` operativo attivo; 29 colonne recuperate nel Punto 1 non erano presenti nel vecchio prompt di generazione).
+
+### Nuova Tabella II (`N = 240`, 12 configurazioni, CI Bootstrap 95%, [rq4_table2_v2.csv](experiments/rq4_llm_eval/outputs/rq4_table2_v2.csv))
+
+| LLM | Prompt | FT | $S_{\text{str}}$ v2 `[95% Boot CI]` | $S_{\text{nar}}$ | Cross *(separata)* | **`CCS v2` *(Eq. 9–10 corretta)*** | Legacy Buggy → Fixed |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **`llama3_1`** | `fewshot` | `ft` | **0,276** `[0,208, 0,343]` | **0,348** | 0,506 | **0,281** | 0,319 → 0,281 |
+| `llama3_1` | `fewshot` | `no_ft` | 0,239 `[0,168, 0,312]` | 0,259 | 0,422 | 0,241 | 0,238 → 0,205 |
+| `llama3_1` | `zeroshot` | `ft` / `no_ft` | 0,264 `[0,197, 0,325]` | 0,237 / 0,240 | 0,355 / 0,343 | 0,255 / 0,257 | 0,133 → 0,091 / 0,097 |
+| `ministral` | `fewshot` | `no_ft` | 0,214 `[0,142, 0,296]` | 0,225 | 0,450 | 0,212 | 0,204 → 0,136 |
+| `ministral` | `fewshot` | `ft` | 0,178 `[0,127, 0,237]` | 0,208 | 0,475 | 0,187 | 0,171 → 0,097 |
+| `ministral` | `zeroshot` | `ft` / `no_ft` | 0,207 `[0,140, 0,276]` | 0,182 / 0,185 | 0,392 / 0,441 | 0,203 / 0,201 | 0,139 / 0,149 → 0,070 / 0,068 |
+| `qwen2_5` | `fewshot` | `ft` | 0,127 `[0,068, 0,188]` | 0,188 | 0,518 | 0,140 | 0,177 → 0,079 |
+| `qwen2_5` | `fewshot` | `no_ft` | 0,120 `[0,055, 0,197]` | 0,162 | 0,534 | 0,132 | 0,202 → 0,078 |
+| `qwen2_5` | `zeroshot` | `ft` / `no_ft` | 0,083 `[0,050, 0,119]` | 0,157 / 0,157 | 0,462 / 0,425 | 0,106 / 0,107 | 0,154 / 0,143 → 0,053 / 0,054 |
+
+### Analisi Statistica `3 × 2 × 2` ART-ANOVA (con blocco `REP` e Holm-Bonferroni, R3.6)
+- **Fattore significativo dominante (`CCS_v2`, [rq4_art_anova_3x2x2.csv](experiments/rq4_llm_eval/outputs/rq4_art_anova_3x2x2.csv)):** **`LLM`** ($F(2,209) = 9.178$, $p_{\text{Holm}} = 0.0011$, $\eta^2_p = 0.0807$); analogo su `S_str_v2` ($F = 7.612$, $p_{\text{Holm}} = 0.0045$, $\eta^2_p = 0.0679$). `Prompting`, `FT` e interazioni non raggiungono significatività globale sui 240 scenari esistenti (anche a causa della duplicazione `ft/zeroshot`).
+- **Post-hoc appaiati su blocco `REP` (Wilcoxon + Holm-Bonferroni + Cliff's $\delta$, [rq4_paired_posthocs.csv](experiments/rq4_llm_eval/outputs/rq4_paired_posthocs.csv)):** su `CCS_v2` tutti e 3 i modelli sono separati in modo significativo:
+  - `Llama-3.1-8B > Ministral-8B`: $\Delta = +0,058$, Cliff's $\delta = +0,450$, $p_{\text{Holm}} = 0,030$;
+  - `Llama-3.1-8B > Qwen2.5-7B`: $\Delta = +0,137$, Cliff's $\delta = +0,810$, $p_{\text{Holm}} = 4.0\cdot 10^{-5}$;
+  - `Ministral-8B > Qwen2.5-7B`: $\Delta = +0,080$, Cliff's $\delta = +0,725$, $p_{\text{Holm}} = 4.2\cdot 10^{-4}$.
+
+### Stabilità del Ranking RQ4 tra Algoritmi e Vincoli del DAG (R1.5, [rq4_dag_ranking_stability.csv](experiments/rq4_llm_eval/outputs/rq4_dag_ranking_stability.csv))
+- Tra tutti e tre i DAG con *Causal Tiers*, il ranking delle 12 configurazioni è **altamente coerente**:
+  - `DAGMA+Bias (tiered)` vs **`DirectLiNGAM (tiered)`**: **Spearman $\rho = 0,9717$ ($p = 1.4\cdot 10^{-7}$)**, Kendall $\tau = 0,9048$;
+  - `DAGMA+Bias (tiered)` vs **`BOSS-BIC (tiered)`**: **Spearman $\rho = 0,9435$ ($p = 4.1\cdot 10^{-6}$)**, Kendall $\tau = 0,8730$ (stesso Top-1 `llama3_1_fewshot_ft`).
+- Al contrario, rimuovendo i *Causal Tiers* (`unconstrained`: $\rho = 0,463, p = 0,13$) o usando il vecchio `Old_CCS (NoBias)` ($\rho = 0,300, p = 0,34$), il ranking diventa instabile.
+
+- **Output salvati:** [rq4_240_scores_v2.csv](experiments/rq4_llm_eval/outputs/rq4_240_scores_v2.csv), [rq4_table2_v2.csv](experiments/rq4_llm_eval/outputs/rq4_table2_v2.csv), [rq4_art_anova_3x2x2.csv](experiments/rq4_llm_eval/outputs/rq4_art_anova_3x2x2.csv), [rq4_paired_posthocs.csv](experiments/rq4_llm_eval/outputs/rq4_paired_posthocs.csv), [rq4_dag_ranking_stability.csv](experiments/rq4_llm_eval/outputs/rq4_dag_ranking_stability.csv), [rq4_summary.json](experiments/rq4_llm_eval/outputs/rq4_summary.json), [rq4_factorial_comparison.pdf](experiments/rq4_llm_eval/outputs/rq4_factorial_comparison.pdf) / `.png`.
+
+---
+
 ## Backlog / TODO Futuri (richiesti dall'utente)
 
-- [ ] **Raffinamento del modello causale ASRS con un LLM di frontiera** (es. revisione/validazione guidata da LLM di frontiera sugli archi appresi da `DAGMA-Linear+Bias` — rimozione di archi implausibili, verifica direzioni intra-tier, confronto ablation `DAGMA-Linear+Bias` puro vs *LLM-refined DAG*).
+- [ ] **Raffinamento del modello causale ASRS con un LLM di frontiera** (revisione/validazione guidata da LLM di frontiera sugli archi appresi da `DAGMA-Linear+Bias` — rimozione di archi implausibili, verifica direzioni intra-tier, confronto ablation `DAGMA-Linear+Bias` puro vs *LLM-refined DAG*).
 - [ ] **Upgrade della Pipeline Narrativa v2 (Punto 4)** con un modello LLM più performante (`qwen3` 27B/32B o LLM di frontiera) + retrieval con char n-gram / dense embeddings neutrale rispetto ai Tier (per eliminare il mismatch morfologico osservato su `cancellation/cancelled`).
+- [ ] **Revisione e rigenerazione completa della pipeline di generazione e fine-tuning RQ4** *(da eseguire su macchina con GPU adeguata)*: aggiornare prompt/fine-tuning allo schema pulito a 165 nodi del Punto 1 (recuperando i 29 campi persi), correggere il bug che aveva duplicato i 60 file `ft/zeroshot` = `no_ft/zeroshot`, migliorare la pipeline di tuning/generazione, e rilanciare [run_rq4_eval.py](experiments/rq4_llm_eval/run_rq4_eval.py) con `--run-nar-v2` sui nuovi scenari generati.

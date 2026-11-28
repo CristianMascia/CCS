@@ -1,0 +1,7 @@
+dag_config,spearman_rho_vs_v2,spearman_p,kendall_tau_vs_v2,kendall_p,top1_config,top1_score
+"DAGMA+Bias (tiered, v2)",1.0,0.0,1.0,1.18196891519032e-05,llama3_1_fewshot_ft,0.2759
+DAGMA+Bias (minimal_old),0.7314,0.006861853068886606,0.5556,0.014940159121897166,llama3_1_fewshot_no_ft,0.2501
+DAGMA+Bias (unconstrained),0.4629,0.12966923431795727,0.3651,0.1097380531478473,ministral_fewshot_no_ft,0.1113
+DirectLiNGAM (tiered),0.9717,1.355801142015012e-07,0.9048,7.380931892145895e-05,llama3_1_zeroshot_ft,0.2743
+BOSS-BIC (tiered),0.9435,4.135700972662494e-06,0.873,0.00013099290872679764,llama3_1_fewshot_ft,0.2509
+Old_CCS (NoBias + all_zero),0.3004,0.34284252849327235,0.2063,0.36599929459766267,llama3_1_fewshot_ft,0.0195
