@@ -1,0 +1,9 @@
+method,real_mean,auroc_Random,delta_Random,auroc_NearValid_CrossMix,delta_NearValid_CrossMix,auroc_HardNeg_AnomalySwap,delta_HardNeg_AnomalySwap,auroc_HardNeg_ResultSwap,delta_HardNeg_ResultSwap,auroc_HardNeg_SingleCausalFlip,delta_HardNeg_SingleCausalFlip,mean_auroc_5cohorts
+Old_CCS (LegacyDAG + all_zero + direct),0.0626,0.728,0.456,0.6504,0.3008,0.5111,0.0221,0.6715,0.3431,0.5555,0.111,0.6233
+Old_Formula_on_New_DAG (all_zero + direct),0.3311,0.9523,0.9045,0.7013,0.4025,0.8155,0.6309,0.9252,0.8505,0.7651,0.5302,0.8319
+New_CCS_v2 (NewDAG + nominal + tiered_geom),0.3434,0.9627,0.9253,0.9301,0.8603,0.9519,0.9037,0.8817,0.7633,0.8316,0.6633,0.9116
+New_CCS_v2 (NewDAG + marginal_norm + tiered_geom),0.303,0.9197,0.8393,0.8942,0.7885,0.9108,0.8216,0.8536,0.7072,0.8066,0.6132,0.877
+Corr_LogReg_Raw,0.3916,0.9633,0.9266,0.7607,0.5214,0.8264,0.6528,0.9396,0.8792,0.7504,0.5009,0.8481
+Corr_LogReg_Lift,0.3142,0.9292,0.8583,0.7495,0.4991,0.8227,0.6454,0.9027,0.8054,0.7476,0.4952,0.8303
+Corr_HGB_Lift,0.3016,0.9409,0.8817,0.7581,0.5162,0.859,0.718,0.9154,0.8309,0.7737,0.5474,0.8494
+Corr_PMI,0.4517,0.7035,0.407,0.7376,0.4753,0.6254,0.2508,0.8069,0.6139,0.6094,0.2187,0.6966

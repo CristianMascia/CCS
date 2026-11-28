@@ -1,0 +1,7 @@
+model,regime,score_p0,score_p05,abs_drop_0_to_05,rel_drop_pct,mean_spearman_rho,pct_events_neg_rho,cliffs_delta_p0_vs_p05,wilcoxon_p_p0_vs_p05
+New_CCS_v2,Targeted_Causal,0.3172,0.0626,0.2546,80.3,-0.7728,95.9,0.8039,1.1608633376091591e-32
+New_CCS_v2,Random_AllGroups,0.3172,0.1131,0.2041,64.3,-0.7332,93.0,0.6847,1.302172778973496e-32
+New_CCS_v2,Irrelevant_Metadata_Only,0.3172,0.3037,0.0135,4.3,-0.2702,71.5,0.0436,7.527162574798502e-10
+Old_CCS,Targeted_Causal,0.0547,0.037,0.0177,32.4,-0.1994,60.9,0.034,3.134105230251642e-05
+Old_CCS,Random_AllGroups,0.0547,0.0344,0.0203,37.1,-0.1485,57.4,0.0254,2.69245586614529e-08
+Old_CCS,Irrelevant_Metadata_Only,0.0547,0.0531,0.0016,2.9,-0.1114,58.8,-0.0083,0.01041764184075575

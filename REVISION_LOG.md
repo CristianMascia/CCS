@@ -14,8 +14,8 @@ Questo documento traccia in modo incrementale **tutte le modifiche metodologiche
 | **2** | Causal Tiers, stabilità DAGMA (sweep $\tau$, ablation, 20× bootstrap), benchmark algoritmi causal discovery | AE, R1.2, R1.4, R1.5, R2.5, R3.3 | **Completato** | `6c9caa1` |
 | **3** | Formulazione $S_{\text{str}}$, baseline in-support vs `do(X=0)`, gestione CI epistemici | AE, R1.2, R1.3, R3.3, R3.4 (parte CI) | **Completato** | `a3bfbc1` |
 | **4** | Componente narrativa $S_{\text{nar}}$ v2 da zero (zero-shot, `qwen3:4b`), fix bug `CCS.py:203`, fix 61% missing RQ3, validazione estrattore LLM | R2.3, R3.5 | **Completato** | `910aa2f` |
-| **5** | Estensione validazione sintetica **RQ0 (sanity check)** + **RQ2** (rumore senza soglia 0.5, misspecificazione strutturale, discovery end-to-end) | R3.2 | **Completato** | *(in corso)* |
-| **6** | Rafforzamento RQ3 (hard negatives *near-valid* + baseline correlazionale + monotonicità) | R3.1, R3.4 | Da iniziare | — |
+| **5** | Estensione validazione sintetica **RQ0 (sanity check)** + **RQ2** (rumore senza soglia 0.5, misspecificazione strutturale, discovery end-to-end) | R3.2 | **Completato** | `0632eae`, `fd4ac5e` |
+| **6** | Rafforzamento **RQ3** su intero `ASRS_test` (`N=941`): 5 coorti (*near-valid* hard negatives), 4 baseline non-causali, ablation DAG/vincoli, monotonicità stratificata | R3.1, R1.5, R1.3, R3.4 | **Completato** | *(in corso)* |
 | **7** | Ricalcolo e analisi statistica corretta RQ4 (`3×2×2`, $N=240$, pairing, test multipli, effect size) | R3.6 | Da iniziare | — |
 
 ---
@@ -270,6 +270,52 @@ Diagnostica eseguita su `ASRS_train` (4.177 × 165):
 | `DAGMA-Linear` *(NoBias, legacy)* | 123,8 | 0,538 | 79,4 | `0,9955 / 0,9973` | `0,9938 / 1,0000` |
 
 - **Output salvati:** [rq0_sanity_check.csv](experiments/synthetic_rq0_rq2/outputs/rq0_sanity_check.csv), [rq2a_probabilistic_noise.csv](experiments/synthetic_rq0_rq2/outputs/rq2a_probabilistic_noise.csv), [rq2b_structural_misspecification.csv](experiments/synthetic_rq0_rq2/outputs/rq2b_structural_misspecification.csv), [rq2c_end_to_end_discovery.csv](experiments/synthetic_rq0_rq2/outputs/rq2c_end_to_end_discovery.csv), [rq0_rq2_summary.json](experiments/synthetic_rq0_rq2/outputs/rq0_rq2_summary.json), [rq2_stress_tests.pdf](experiments/synthetic_rq0_rq2/outputs/rq2_stress_tests.pdf) / `.png`.
+
+---
+
+## Punto 6 — Rafforzamento Completo RQ3 su `ASRS_test` (`N = 941` eventi operativi)
+
+**Cartella sperimentale dedicata (separata da `results/rq3/`):** `experiments/rq3_asrs/`
+- [run_rq3_asrs.py](experiments/rq3_asrs/run_rq3_asrs.py)
+
+### Parte A — Confronto Diretto: Vecchia CCS vs Nuova CCS v2 vs 4 Baseline Non-Causali (R3.1, R1.3)
+Valutazione su **tutti i `941` eventi operativi di `ASRS_test`** (zero leakage, training esclusivamente su `ASRS_train`) contro 5 classi negative a difficoltà crescente ([rq3_partA_summary_table.csv](experiments/rq3_asrs/outputs/rq3_partA_summary_table.csv)):
+
+| Metodo | Random | NearValid CrossMix | HardNeg AnomalySwap | HardNeg ResultSwap | HardNeg SingleCausalFlip | **Media AUROC (5 coorti)** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `Old_CCS` *(Legacy DAG NoBias + `all_zero` + `direct`)* | 0,7280 | 0,6504 | 0,5111 | 0,6715 | 0,5555 | **0,6233** |
+| `Old_Formula_on_New_DAG` *(`DAGMA+Bias` + `all_zero` + `direct`)* | 0,9523 | 0,7013 | 0,8155 | 0,9252 | 0,7651 | **0,8319** |
+| **`New_CCS_v2` (`DAGMA+Bias` + `nominal` + `tiered_geom`)** | **0,9627** | **0,9301** | **0,9519** | 0,8817 | **0,8316** | **0,9116** |
+| `New_CCS_v2` *(`DAGMA+Bias` + `marginal_norm` + `tiered_geom`)* | 0,9197 | 0,8942 | 0,9108 | 0,8536 | 0,8066 | **0,8770** |
+| `Corr_HGB_Lift` *(ML non-lineare, non-causale)* | 0,9409 | 0,7581 | 0,8590 | 0,9154 | 0,7737 | 0,8494 |
+| `Corr_LogReg_Raw` *(regressione piatta, non-causale)* | 0,9633 | 0,7607 | 0,8264 | **0,9396** | 0,7504 | 0,8481 |
+| `Corr_LogReg_Lift` *(regressione piatta normalizzata)* | 0,9292 | 0,7495 | 0,8227 | 0,9027 | 0,7476 | 0,8303 |
+| `Corr_PMI` *(co-occorrenza associativa)* | 0,7035 | 0,7376 | 0,6254 | 0,8069 | 0,6094 | 0,6966 |
+
+### Parte B — Ablation di Algoritmi e Vincoli di Dominio su RQ3 (R1.5, [rq3_partB_dag_ablation.csv](experiments/rq3_asrs/outputs/rq3_partB_dag_ablation.csv))
+
+| Configurazione DAG (`tiered_chain_geom + nominal`) | Archi | Random | CrossMix | AnomalySwap | ResultSwap | SingleFlip | **Media AUROC** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`DAGMA-Linear+Bias (tiered)`** *(v2)* | 1.005 | **0,9627** | **0,9301** | 0,9519 | 0,8817 | **0,8316** | **0,9116** |
+| `DirectLiNGAM (tiered)` | 913 | 0,9508 | 0,9101 | **0,9536** | **0,8914** | 0,8208 | 0,9053 |
+| `BOSS-BIC (tiered)` | 412 | 0,9373 | 0,8820 | 0,9389 | 0,8433 | 0,8134 | 0,8830 |
+| `DAGMA-Linear+Bias (minimal_old)` | 885 | 0,9337 | 0,8701 | 0,9193 | 0,8459 | 0,8036 | 0,8745 |
+| `DAGMA-Linear+Bias (unconstrained)` | 1.056 | 0,8777 | 0,7736 | 0,8462 | 0,8102 | 0,7305 | 0,8076 |
+| `DAGMA-Linear NoBias (tiered)` *(legacy)* | 1.281 | 0,7034 | 0,7263 | 0,6889 | 0,6095 | 0,6262 | 0,6709 |
+| `DAGMA-Linear NoBias (unconstrained)` | 1.737 | 0,7324 | 0,6787 | 0,6942 | 0,6612 | 0,6040 | 0,6741 |
+
+### Parte C — Studio di Monotonicità Stratificato (`N = 200` × 5 repliche, [rq3_partC_monotonicity_trends.csv](experiments/rq3_asrs/outputs/rq3_partC_monotonicity_trends.csv))
+
+| Modello | Regime di Perturbazione | Score `p=0.0 → p=0.5` | Calo Relativo | Spearman $\rho$ (% eventi $< 0$) | Cliff's $\delta$ (`p=0` vs `p=0.5`) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **`New_CCS_v2`** | **Targeted Causal** *(Tier 1–2)* | `0,317 → 0,063` | **−80,3%** | **−0,773 (95,9%)** | **+0,804** |
+| **`New_CCS_v2`** | Random All-Groups *(legacy)* | `0,317 → 0,113` | −64,3% | −0,733 (93,0%) | +0,685 |
+| **`New_CCS_v2`** | **Irrelevant Metadata Control** *(Tier 0)* | `0,317 → 0,304` | **−4,3%** | −0,270 | **+0,044** *(invariante!)* |
+| `Old_CCS` | Targeted Causal *(Tier 1–2)* | `0,055 → 0,037` | −32,4% | −0,199 (60,9%) | +0,034 |
+| `Old_CCS` | Random All-Groups *(legacy)* | `0,055 → 0,034` | −37,1% | −0,148 (57,4%) | +0,025 |
+| `Old_CCS` | Irrelevant Metadata Control *(Tier 0)* | `0,055 → 0,053` | −2,9% | −0,111 | −0,008 |
+
+- **Output salvati:** [rq3_partA_summary_table.csv](experiments/rq3_asrs/outputs/rq3_partA_summary_table.csv), [rq3_partA_full_metrics.csv](experiments/rq3_asrs/outputs/rq3_partA_full_metrics.csv), [rq3_partB_dag_ablation.csv](experiments/rq3_asrs/outputs/rq3_partB_dag_ablation.csv), [rq3_partC_monotonicity_curves.csv](experiments/rq3_asrs/outputs/rq3_partC_monotonicity_curves.csv), [rq3_partC_monotonicity_trends.csv](experiments/rq3_asrs/outputs/rq3_partC_monotonicity_trends.csv), [rq3_summary.json](experiments/rq3_asrs/outputs/rq3_summary.json), [rq3_method_comparison.pdf](experiments/rq3_asrs/outputs/rq3_method_comparison.pdf) / `.png`, [rq3_monotonicity.pdf](experiments/rq3_asrs/outputs/rq3_monotonicity.pdf) / `.png`.
 
 ---
 

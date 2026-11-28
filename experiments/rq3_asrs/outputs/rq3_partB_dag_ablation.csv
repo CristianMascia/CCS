@@ -1,0 +1,8 @@
+dag_config,n_edges,real_mean,auroc_Random,auroc_NearValid_CrossMix,auroc_HardNeg_AnomalySwap,auroc_HardNeg_ResultSwap,auroc_HardNeg_SingleCausalFlip,mean_auroc_5cohorts
+DAGMA-Linear+Bias (tiered),1005,0.3434,0.9627,0.9301,0.9519,0.8817,0.8316,0.9116
+DAGMA-Linear+Bias (minimal_old),885,0.2834,0.9337,0.8701,0.9193,0.8459,0.8036,0.8745
+DAGMA-Linear+Bias (unconstrained),1056,0.2221,0.8777,0.7736,0.8462,0.8102,0.7305,0.8076
+DAGMA-Linear NoBias (tiered),1281,0.0916,0.7034,0.7263,0.6889,0.6095,0.6262,0.6709
+DAGMA-Linear NoBias (unconstrained),1737,0.1136,0.7324,0.6787,0.6942,0.6612,0.604,0.6741
+DirectLiNGAM (tiered),913,0.3314,0.9508,0.9101,0.9536,0.8914,0.8208,0.9053
+BOSS-BIC (tiered),412,0.2955,0.9373,0.882,0.9389,0.8433,0.8134,0.883
