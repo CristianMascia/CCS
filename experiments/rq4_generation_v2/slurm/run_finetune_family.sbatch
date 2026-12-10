@@ -3,7 +3,7 @@
 #SBATCH --partition=ingnormal
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=16
+#SBATCH --cpus-per-task=8
 #SBATCH --gres=gpu:2
 #SBATCH --mem=96G
 #SBATCH --propagate=NONE
@@ -44,7 +44,8 @@ elif command -v conda >/dev/null 2>&1; then
 fi
 conda activate "${CONDA_ENV}"
 
-# Safe HPC environment variables (stay well under 100G RAM, offline local models, cap threads on 256-core EPYC)
+# Safe SIBISCO HPC environment variables (<=10 CPU QOS, <100G RAM, offline local models)
+ulimit -v unlimited || true
 export HF_HOME="${HF_HOME:-$HOME/hf_cache}"
 export HF_MODELS_DIR="${HF_MODELS_DIR:-$HOME/hf_models}"
 export HF_HUB_DISABLE_XET="1"
@@ -52,10 +53,10 @@ export HF_HUB_OFFLINE="1"
 export TMPDIR="/tmp"
 export TOKENIZERS_PARALLELISM="false"
 export PYTORCH_CUDA_ALLOC_CONF="expandable_segments:True"
-export OMP_NUM_THREADS=4
-export OPENBLAS_NUM_THREADS=4
-export MKL_NUM_THREADS=4
-export RAYON_NUM_THREADS=4
+export OMP_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export RAYON_NUM_THREADS=2
 export ARROW_IO_THREADS=2
 export ARROW_NUM_THREADS=2
 export MALLOC_CONF="narenas:4,background_thread:false"
