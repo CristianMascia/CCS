@@ -184,8 +184,8 @@ def finetune_one(
             msgs = row["messages"]
             return {"prompt": msgs[:-1], "completion": [msgs[-1]]}
 
-    train_ds = split["train"].map(_to_prompt_completion, remove_columns=raw_ds.column_names)
-    eval_ds = split["test"].map(_to_prompt_completion, remove_columns=raw_ds.column_names)
+    train_ds = split["train"].map(_to_prompt_completion, remove_columns=raw_ds.column_names, keep_in_memory=True)
+    eval_ds = split["test"].map(_to_prompt_completion, remove_columns=raw_ds.column_names, keep_in_memory=True)
 
     epoch_history = []
 

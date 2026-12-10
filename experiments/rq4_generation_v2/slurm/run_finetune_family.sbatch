@@ -47,6 +47,7 @@ conda activate "${CONDA_ENV}"
 # Safe SIBISCO HPC environment variables (<=10 CPU QOS, <100G RAM, offline local models)
 ulimit -v unlimited || true
 export HF_HOME="${HF_HOME:-$HOME/hf_cache}"
+export HF_DATASETS_CACHE="/tmp/hf_datasets_${SLURM_JOB_ID}"
 export HF_MODELS_DIR="${HF_MODELS_DIR:-$HOME/hf_models}"
 export HF_HUB_DISABLE_XET="1"
 export TMPDIR="/tmp"
