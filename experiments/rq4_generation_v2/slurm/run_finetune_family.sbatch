@@ -49,7 +49,6 @@ ulimit -v unlimited || true
 export HF_HOME="${HF_HOME:-$HOME/hf_cache}"
 export HF_MODELS_DIR="${HF_MODELS_DIR:-$HOME/hf_models}"
 export HF_HUB_DISABLE_XET="1"
-export HF_HUB_OFFLINE="1"
 export TMPDIR="/tmp"
 export TOKENIZERS_PARALLELISM="false"
 export PYTORCH_CUDA_ALLOC_CONF="expandable_segments:True"

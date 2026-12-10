@@ -69,7 +69,9 @@ def finetune_one(
     from datasets import load_dataset
     from peft import LoraConfig, TaskType
     from transformers import (
+        AutoConfig,
         AutoModelForCausalLM,
+        AutoModelForImageTextToText,
         AutoTokenizer,
         BitsAndBytesConfig,
         TrainerCallback,
@@ -88,7 +90,7 @@ def finetune_one(
     split = raw_ds.train_test_split(test_size=0.05, seed=seed, shuffle=True)
 
     model_source = resolve_model_path(spec.model_id)
-    print(f"Loading model '{spec.label}' from: {model_source}")
+    print(f"Loading model '{spec.label}' from: {model_source}", flush=True)
     tokenizer = AutoTokenizer.from_pretrained(model_source)
     _configure_pad_token(tokenizer)
 
@@ -102,24 +104,61 @@ def finetune_one(
             bnb_4bit_compute_dtype=compute_dtype,
         )
 
-    model = AutoModelForCausalLM.from_pretrained(
-        model_source,
-        quantization_config=bnb_cfg,
-        device_map="auto",
-        low_cpu_mem_usage=True,
-        torch_dtype=compute_dtype,
-        attn_implementation="sdpa",
-    )
+    cfg = AutoConfig.from_pretrained(model_source)
+    # Mistral3 (Ministral-3 / Mistral-Small-3.2) is registered under AutoModelForImageTextToText
+    model_cls = AutoModelForImageTextToText if type(cfg) not in AutoModelForCausalLM._model_mapping else AutoModelForCausalLM
+
+    def _load_with_attn(attn_impl: str):
+        load_kwargs = dict(
+            quantization_config=bnb_cfg,
+            device_map="auto",
+            low_cpu_mem_usage=True,
+            dtype=compute_dtype,
+            attn_implementation=attn_impl,
+            use_kernels=False,  # Pure PyTorch fallback (avoids downloading/compiling kernels-community/fla on HPC)
+        )
+        for drop_key in ("use_kernels", "dtype", None):
+            try:
+                return model_cls.from_pretrained(model_source, **load_kwargs)
+            except TypeError:
+                if drop_key == "use_kernels" and "use_kernels" in load_kwargs:
+                    load_kwargs.pop("use_kernels")
+                elif drop_key == "dtype" and "dtype" in load_kwargs:
+                    load_kwargs["torch_dtype"] = load_kwargs.pop("dtype")
+                else:
+                    raise
+
+    try:
+        model = _load_with_attn("sdpa")
+    except ValueError as e:
+        if "eager" in str(e).lower() or "sdpa" in str(e).lower():
+            print(f"  [{spec.label}] Falling back to attn_implementation='eager' ({str(e).splitlines()[0][:100]})", flush=True)
+            model = _load_with_attn("eager")
+        else:
+            raise
     model.config.use_cache = False
 
-    # `all-linear` cleanly covers standard attention/MLP + Qwen 3.5 Gated DeltaNet projections
+    # Adapt all text/language-model linear layers (covers Qwen 3.5 Gated DeltaNet + Gemma 4 + Mistral3)
+    # while skipping unused vision/audio towers and lm_head.
+    skip_prefixes = ("vision", "visual", "audio", "multi_modal", "embed_vision", "embed_audio")
+    lm_linear_leafs = sorted(
+        {
+            name.split(".")[-1]
+            for name, mod in model.named_modules()
+            if isinstance(mod, torch.nn.Linear)
+            and name.split(".")[-1] != "lm_head"
+            and not any(part.startswith(skip_prefixes) for part in name.split("."))
+        }
+    )
+    print(f"  [{spec.label}] LoRA target_modules ({len(lm_linear_leafs)}): {lm_linear_leafs}", flush=True)
+
     peft_config = LoraConfig(
         r=lora_r,
         lora_alpha=lora_alpha,
         lora_dropout=0.05,
         bias="none",
         task_type=TaskType.CAUSAL_LM,
-        target_modules="all-linear",
+        target_modules=lm_linear_leafs if lm_linear_leafs else "all-linear",
     )
 
     def _to_prompt_completion(row):
