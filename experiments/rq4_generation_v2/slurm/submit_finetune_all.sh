@@ -9,8 +9,9 @@
 set -euo pipefail
 mkdir -p logs
 
-echo "Building clean SFT datasets once before submitting SLURM jobs..."
-python experiments/rq4_generation_v2/build_ft_datasets.py --size 3716 --seed 42
+echo "Building clean SFT datasets on compute node (--propagate=NONE) before submitting SLURM jobs..."
+srun --partition=ingnormal --propagate=NONE --cpus-per-task=2 --mem=16G --time=00:10:00 \
+    python experiments/rq4_generation_v2/build_ft_datasets.py --size 3716 --seed 42
 
 for FAM in qwen3_5 gemma4 mistral; do
     echo "Submitting fine-tuning job for family: ${FAM}"

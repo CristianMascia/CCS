@@ -6,6 +6,7 @@
 #SBATCH --cpus-per-task=16
 #SBATCH --gres=gpu:2
 #SBATCH --mem=96G
+#SBATCH --propagate=NONE
 #SBATCH --time=24:00:00
 #SBATCH --output=logs/ft_%x_%j.out
 #SBATCH --error=logs/ft_%x_%j.err

@@ -5,6 +5,7 @@
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=32G
+#SBATCH --propagate=NONE
 #SBATCH --time=08:00:00
 #SBATCH --output=logs/dl_models_%j.out
 #SBATCH --error=logs/dl_models_%j.err
