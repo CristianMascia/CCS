@@ -138,19 +138,23 @@ def finetune_one(
             raise
     model.config.use_cache = False
 
-    # Adapt all text/language-model linear layers (covers Qwen 3.5 Gated DeltaNet + Gemma 4 + Mistral3)
-    # while skipping unused vision/audio towers and lm_head.
+    # Adapt ONLY exact torch.nn.Linear layers inside the language model using FULL dotted module paths.
+    # Using full paths prevents PEFT from accidentally matching non-Linear wrappers with the same leaf name
+    # (e.g., Gemma4ClippableLinear inside Gemma 4's audio/vision towers).
     skip_prefixes = ("vision", "visual", "audio", "multi_modal", "embed_vision", "embed_audio")
-    lm_linear_leafs = sorted(
-        {
-            name.split(".")[-1]
-            for name, mod in model.named_modules()
-            if isinstance(mod, torch.nn.Linear)
-            and name.split(".")[-1] != "lm_head"
-            and not any(part.startswith(skip_prefixes) for part in name.split("."))
-        }
+    lm_linear_paths = [
+        name
+        for name, mod in model.named_modules()
+        if type(mod) is torch.nn.Linear
+        and name.split(".")[-1] != "lm_head"
+        and not any(part.startswith(skip_prefixes) for part in name.split("."))
+    ]
+    lm_leaf_summary = sorted({p.split(".")[-1] for p in lm_linear_paths})
+    print(
+        f"  [{spec.label}] LoRA target_modules: {len(lm_linear_paths)} exact Linear layers "
+        f"(types={lm_leaf_summary})",
+        flush=True,
     )
-    print(f"  [{spec.label}] LoRA target_modules ({len(lm_linear_leafs)}): {lm_linear_leafs}", flush=True)
 
     peft_config = LoraConfig(
         r=lora_r,
@@ -158,12 +162,27 @@ def finetune_one(
         lora_dropout=0.05,
         bias="none",
         task_type=TaskType.CAUSAL_LM,
-        target_modules=lm_linear_leafs if lm_linear_leafs else "all-linear",
+        target_modules=lm_linear_paths if lm_linear_paths else "all-linear",
     )
 
-    def _to_prompt_completion(row):
-        msgs = row["messages"]
-        return {"prompt": msgs[:-1], "completion": [msgs[-1]]}
+    # MistralCommonBackend (used by Ministral-3 / Mistral-Small-3.2 in transformers 5.x) rejects
+    # chat_template calls ending with role='assistant'. Pre-render the prompt (ending in 'user')
+    # via the exact native chat template and pass plain (prompt, completion) strings so TRL still
+    # applies exact completion_only_loss=True without triggering mistral_common's serving validator!
+    is_mistral_common = "mistral_common" in type(tokenizer).__module__ or spec.family == "mistral"
+    if is_mistral_common:
+        eos_str = tokenizer.eos_token or "</s>"
+
+        def _to_prompt_completion(row):
+            msgs = row["messages"]
+            prompt_txt = tokenizer.apply_chat_template(
+                msgs[:-1], tokenize=False, add_generation_prompt=True
+            )
+            return {"prompt": prompt_txt, "completion": msgs[-1]["content"] + eos_str}
+    else:
+        def _to_prompt_completion(row):
+            msgs = row["messages"]
+            return {"prompt": msgs[:-1], "completion": [msgs[-1]]}
 
     train_ds = split["train"].map(_to_prompt_completion, remove_columns=raw_ds.column_names)
     eval_ds = split["test"].map(_to_prompt_completion, remove_columns=raw_ds.column_names)
