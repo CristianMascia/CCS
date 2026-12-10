@@ -31,8 +31,10 @@ fi
 echo "=== SLURM Job ${SLURM_JOB_ID} | Node: $(hostname) | Family: ${FAMILY} | Epochs: ${EPOCHS} ==="
 nvidia-smi --query-gpu=index,name,memory.total --format=csv
 
-# Activate Conda environment
-if [[ -f "$HOME/miniconda3/etc/profile.d/conda.sh" ]]; then
+# Activate Conda / Miniforge environment
+if [[ -f "$HOME/miniforge3/etc/profile.d/conda.sh" ]]; then
+    source "$HOME/miniforge3/etc/profile.d/conda.sh"
+elif [[ -f "$HOME/miniconda3/etc/profile.d/conda.sh" ]]; then
     source "$HOME/miniconda3/etc/profile.d/conda.sh"
 elif [[ -f "$HOME/anaconda3/etc/profile.d/conda.sh" ]]; then
     source "$HOME/anaconda3/etc/profile.d/conda.sh"
@@ -41,8 +43,9 @@ elif command -v conda >/dev/null 2>&1; then
 fi
 conda activate "${CONDA_ENV}"
 
-# Safe HPC environment variables (stay well under 100G RAM & avoid Lustre /tmp issues)
+# Safe HPC environment variables (stay well under 100G RAM & avoid Lustre Bad address / xet bugs)
 export HF_HOME="${HF_HOME:-$HOME/hf_cache}"
+export HF_HUB_DISABLE_XET="1"
 export TMPDIR="/tmp"
 export TOKENIZERS_PARALLELISM="false"
 export PYTORCH_CUDA_ALLOC_CONF="expandable_segments:True"

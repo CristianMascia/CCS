@@ -31,7 +31,9 @@ fi
 echo "=== SLURM Job ${SLURM_JOB_ID} | Node: $(hostname) | Family: ${FAMILY} | Reps: ${N_REPS} | Adapter: ${ADAPTER_SUBDIR} ==="
 nvidia-smi --query-gpu=index,name,memory.total --format=csv
 
-if [[ -f "$HOME/miniconda3/etc/profile.d/conda.sh" ]]; then
+if [[ -f "$HOME/miniforge3/etc/profile.d/conda.sh" ]]; then
+    source "$HOME/miniforge3/etc/profile.d/conda.sh"
+elif [[ -f "$HOME/miniconda3/etc/profile.d/conda.sh" ]]; then
     source "$HOME/miniconda3/etc/profile.d/conda.sh"
 elif [[ -f "$HOME/anaconda3/etc/profile.d/conda.sh" ]]; then
     source "$HOME/anaconda3/etc/profile.d/conda.sh"
@@ -41,6 +43,7 @@ fi
 conda activate "${CONDA_ENV}"
 
 export HF_HOME="${HF_HOME:-$HOME/hf_cache}"
+export HF_HUB_DISABLE_XET="1"
 export TMPDIR="/tmp"
 export TOKENIZERS_PARALLELISM="false"
 export VLLM_WORKER_MULTIPROC_METHOD="spawn"
