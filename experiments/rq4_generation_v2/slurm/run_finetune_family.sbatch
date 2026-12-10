@@ -43,13 +43,18 @@ elif command -v conda >/dev/null 2>&1; then
 fi
 conda activate "${CONDA_ENV}"
 
-# Safe HPC environment variables (stay well under 100G RAM & avoid Lustre Bad address / xet bugs)
+# Safe HPC environment variables (stay well under 100G RAM, offline local models, cap threads on 256-core EPYC)
 export HF_HOME="${HF_HOME:-$HOME/hf_cache}"
+export HF_MODELS_DIR="${HF_MODELS_DIR:-$HOME/hf_models}"
 export HF_HUB_DISABLE_XET="1"
+export HF_HUB_OFFLINE="1"
 export TMPDIR="/tmp"
 export TOKENIZERS_PARALLELISM="false"
 export PYTORCH_CUDA_ALLOC_CONF="expandable_segments:True"
 export OMP_NUM_THREADS=4
+export OPENBLAS_NUM_THREADS=4
+export MKL_NUM_THREADS=4
+export RAYON_NUM_THREADS=4
 mkdir -p "$HF_HOME" logs
 
 cd "${SLURM_SUBMIT_DIR}"

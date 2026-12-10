@@ -43,11 +43,16 @@ fi
 conda activate "${CONDA_ENV}"
 
 export HF_HOME="${HF_HOME:-$HOME/hf_cache}"
+export HF_MODELS_DIR="${HF_MODELS_DIR:-$HOME/hf_models}"
 export HF_HUB_DISABLE_XET="1"
+export HF_HUB_OFFLINE="1"
 export TMPDIR="/tmp"
 export TOKENIZERS_PARALLELISM="false"
 export VLLM_WORKER_MULTIPROC_METHOD="spawn"
 export OMP_NUM_THREADS=4
+export OPENBLAS_NUM_THREADS=4
+export MKL_NUM_THREADS=4
+export RAYON_NUM_THREADS=4
 mkdir -p "$HF_HOME" logs
 
 cd "${SLURM_SUBMIT_DIR}"
