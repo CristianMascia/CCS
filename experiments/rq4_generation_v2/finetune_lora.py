@@ -187,6 +187,10 @@ def finetune_one(
             )
             print(f"  [{spec.label}/{ptype} Epoch {ep_num}] Saved vLLM-ready LoRA -> {ep_dir} (eval_loss={ev_loss:.4f})")
 
+    total_steps = max(1, (len(train_ds) // max(1, bs * ga)) * epochs)
+    warmup_steps = max(1, int(round(0.1 * total_steps)))
+
+    valid_sft_params = set(inspect.signature(SFTConfig.__init__).parameters.keys())
     sft_kwargs = dict(
         output_dir=os.path.join(run_dir, "trainer_checkpoints"),
         num_train_epochs=epochs,
@@ -194,7 +198,7 @@ def finetune_one(
         gradient_accumulation_steps=ga,
         per_device_eval_batch_size=bs,
         learning_rate=lr,
-        warmup_ratio=0.1,
+        warmup_steps=warmup_steps,  # Universal across transformers 4.x & 5.x (replaces deprecated warmup_ratio)
         lr_scheduler_type="cosine",
         optim="paged_adamw_8bit" if use_4bit_qlora else "adamw_torch_fused",
         bf16=torch.cuda.is_bf16_supported(),
@@ -208,14 +212,24 @@ def finetune_one(
         load_best_model_at_end=True,
         metric_for_best_model="eval_loss",
         greater_is_better=False,
-        max_length=max_seq_len,
         completion_only_loss=True,
         report_to="none",
         seed=seed,
     )
-    # Disable thinking mode cleanly in TRL SFTConfig when supported by installed TRL version
-    if spec.supports_thinking_toggle and "chat_template_kwargs" in inspect.signature(SFTConfig.__init__).parameters:
+    if "max_length" in valid_sft_params:
+        sft_kwargs["max_length"] = max_seq_len
+    elif "max_seq_length" in valid_sft_params:
+        sft_kwargs["max_seq_length"] = max_seq_len
+
+    if spec.supports_thinking_toggle and "chat_template_kwargs" in valid_sft_params:
         sft_kwargs["chat_template_kwargs"] = {"enable_thinking": False}
+
+    # Drop any argument unsupported by the installed transformers/trl version
+    dropped = [k for k in list(sft_kwargs.keys()) if k not in valid_sft_params]
+    if dropped:
+        print(f"  [{spec.label}] Dropping unsupported SFTConfig args for installed TRL: {dropped}", flush=True)
+        for k in dropped:
+            sft_kwargs.pop(k)
 
     sft_args = SFTConfig(**sft_kwargs)
 
