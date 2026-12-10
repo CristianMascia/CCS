@@ -55,6 +55,10 @@ export OMP_NUM_THREADS=4
 export OPENBLAS_NUM_THREADS=4
 export MKL_NUM_THREADS=4
 export RAYON_NUM_THREADS=4
+export ARROW_IO_THREADS=2
+export ARROW_NUM_THREADS=2
+export MALLOC_CONF="narenas:4,background_thread:false"
+export GLIBC_TUNABLES="glibc.malloc.arena_max=4"
 mkdir -p "$HF_HOME" logs
 
 cd "${SLURM_SUBMIT_DIR}"
