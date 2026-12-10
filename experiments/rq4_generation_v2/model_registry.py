@@ -10,6 +10,7 @@ All 9 generator models are:
 
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass
 from typing import List, Optional
 
@@ -43,6 +44,21 @@ MODEL_REGISTRY: List[ModelSpec] = [
 
 # 4th independent family for unbiased S_nar v2 narrative extraction & causal DAG refinement
 INDEPENDENT_EXTRACTOR_MODEL = "openai/gpt-oss-120b"
+
+
+def local_model_dir(model_id: str, models_root: Optional[str] = None) -> str:
+    """Deterministic local directory path under `HF_MODELS_DIR` (default: `$HOME/hf_models`)."""
+    root = models_root or os.environ.get("HF_MODELS_DIR", os.path.expanduser("~/hf_models"))
+    safe_name = model_id.replace("/", "__")
+    return os.path.join(root, safe_name)
+
+
+def resolve_model_path(model_id: str, models_root: Optional[str] = None) -> str:
+    """Return pre-downloaded local model folder if present (contains config.json), else Hub repo_id."""
+    ldir = local_model_dir(model_id, models_root=models_root)
+    if os.path.isfile(os.path.join(ldir, "config.json")):
+        return ldir
+    return model_id
 
 
 def select_models(

@@ -25,7 +25,7 @@ from typing import Any, Dict, List
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from model_registry import MODEL_REGISTRY, ModelSpec, select_models
+from model_registry import MODEL_REGISTRY, ModelSpec, resolve_model_path, select_models
 from schema_prompts import (
     ASRS_TRAIN_PATH,
     build_few_shot_messages,
@@ -121,8 +121,9 @@ def run_generation(
 
     for ft_mode in ft_modes:
         for spec in models:
+            model_source = resolve_model_path(spec.model_id)
             if ft_mode == "no_ft":
-                with vllm_server(spec.model_id, lora_adapter=None, quantization=quantization, port=port) as (base_url, served_id):
+                with vllm_server(model_source, lora_adapter=None, quantization=quantization, port=port) as (base_url, served_id):
                     client = OpenAI(base_url=f"{base_url}/v1", api_key="EMPTY")
                     for ptype in ptypes:
                         _generate_block(
@@ -135,7 +136,7 @@ def run_generation(
                     adapter_dir = os.path.join(base_ad_dir, adapter_subdir) if adapter_subdir else base_ad_dir
                     if not os.path.isdir(adapter_dir):
                         raise FileNotFoundError(f"Missing LoRA adapter directory: {adapter_dir}")
-                    with vllm_server(spec.model_id, lora_adapter=adapter_dir, quantization=quantization, port=port) as (base_url, served_id):
+                    with vllm_server(model_source, lora_adapter=adapter_dir, quantization=quantization, port=port) as (base_url, served_id):
                         assert served_id == "adapter", f"Refusing to run FT without active LoRA adapter! Got {served_id}"
                         client = OpenAI(base_url=f"{base_url}/v1", api_key="EMPTY")
                         _generate_block(

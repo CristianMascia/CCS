@@ -26,7 +26,7 @@ import sys
 from typing import Optional
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from model_registry import ModelSpec, select_models
+from model_registry import ModelSpec, resolve_model_path, select_models
 
 
 def flush_gpu():
@@ -87,7 +87,9 @@ def finetune_one(
     raw_ds = load_dataset("json", data_files=dataset_jsonl, split="train")
     split = raw_ds.train_test_split(test_size=0.05, seed=seed, shuffle=True)
 
-    tokenizer = AutoTokenizer.from_pretrained(spec.model_id)
+    model_source = resolve_model_path(spec.model_id)
+    print(f"Loading model '{spec.label}' from: {model_source}")
+    tokenizer = AutoTokenizer.from_pretrained(model_source)
     _configure_pad_token(tokenizer)
 
     compute_dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
@@ -101,7 +103,7 @@ def finetune_one(
         )
 
     model = AutoModelForCausalLM.from_pretrained(
-        spec.model_id,
+        model_source,
         quantization_config=bnb_cfg,
         device_map="auto",
         low_cpu_mem_usage=True,
