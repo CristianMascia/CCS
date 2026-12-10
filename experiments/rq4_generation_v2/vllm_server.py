@@ -82,7 +82,7 @@ def vllm_server(
         cmd.extend(["--quantization", quantization])
 
     if lora_adapter:
-        cmd.extend(["--enable-lora", "--lora-modules", f"{adapter_name}={lora_adapter}"])
+        cmd.extend(["--enable-lora", "--max-lora-rank", "32", "--lora-modules", f"{adapter_name}={lora_adapter}"])
         served_model_name = adapter_name
     else:
         served_model_name = model_path

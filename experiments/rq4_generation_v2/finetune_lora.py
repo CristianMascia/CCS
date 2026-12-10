@@ -104,6 +104,7 @@ def finetune_one(
         spec.model_id,
         quantization_config=bnb_cfg,
         device_map="auto",
+        low_cpu_mem_usage=True,
         torch_dtype=compute_dtype,
         attn_implementation="sdpa",
     )
