@@ -93,7 +93,7 @@ def run_generation(
     n_reps: int = 30,
     base_seed: int = 42,
     temperature: float = 0.6,
-    max_tokens: int = 1024,
+    max_tokens: int = 2048,
     quantization: str | None = None,
     port: int = 8080,
 ) -> None:
@@ -175,21 +175,38 @@ def _generate_block(
         if os.path.exists(out_json):
             continue
         msgs = zs_msgs if ptype == "zeroshot" else fs_msgs_by_rep[rep]
-        gen_seed = base_seed + rep + (0 if ft_mode == "no_ft" else 1000) + (0 if ptype == "zeroshot" else 500)
-        create_kwargs: Dict[str, Any] = dict(
-            model=served_id,
-            messages=msgs,
-            max_tokens=max_tokens,
-            temperature=temperature,
-            seed=gen_seed,
-            response_format=response_format,
-        )
-        if extra_body is not None:
-            create_kwargs["extra_body"] = extra_body
+        base_gen_seed = base_seed + rep + (0 if ft_mode == "no_ft" else 1000) + (0 if ptype == "zeroshot" else 500)
 
-        comp = client.chat.completions.create(**create_kwargs)
-        raw_txt = comp.choices[0].message.content.strip()
-        event_obj = json.loads(raw_txt)
+        event_obj = None
+        gen_seed = base_gen_seed
+        last_err = None
+        for attempt in range(4):
+            gen_seed = base_gen_seed + attempt * 10000
+            create_kwargs: Dict[str, Any] = dict(
+                model=served_id,
+                messages=msgs,
+                max_tokens=max_tokens,
+                temperature=temperature,
+                seed=gen_seed,
+                response_format=response_format,
+            )
+            if extra_body is not None:
+                create_kwargs["extra_body"] = extra_body
+
+            try:
+                comp = client.chat.completions.create(**create_kwargs)
+                raw_txt = (comp.choices[0].message.content or "").strip()
+                finish_reason = getattr(comp.choices[0], "finish_reason", None)
+                event_obj = json.loads(raw_txt)
+                break
+            except Exception as e:
+                last_err = f"attempt={attempt+1} finish_reason={locals().get('finish_reason')} err={type(e).__name__}: {e}"
+                print(f"  [WARN {ft_mode}|{ptype}|{spec.label}|rep={rep}] {last_err}", flush=True)
+
+        if event_obj is None:
+            print(f"  [SKIP {ft_mode}|{ptype}|{spec.label}|rep={rep}] Failed after 4 attempts: {last_err}", flush=True)
+            continue
+
         _, inv = event_dict_to_binary_row(event_obj, schema)
         record = {
             "FAMILY": spec.family,
@@ -207,7 +224,7 @@ def _generate_block(
         }
         with open(out_json, "w", encoding="utf-8") as f:
             json.dump(record, f, indent=2, ensure_ascii=False)
-        print(f"  [{ft_mode:<5} | {ptype:<8} | {spec.label:<11} | rep={rep:2d}] model={served_id} invalid={len(inv)}")
+        print(f"  [{ft_mode:<5} | {ptype:<8} | {spec.label:<11} | rep={rep:2d}] model={served_id} invalid={len(inv)}", flush=True)
 
 
 def run_dry_run_self_test() -> None:
@@ -261,7 +278,7 @@ def main():
     parser.add_argument("--n-reps", type=int, default=30)
     parser.add_argument("--base-seed", type=int, default=42)
     parser.add_argument("--temperature", type=float, default=0.6)
-    parser.add_argument("--max-tokens", type=int, default=1024)
+    parser.add_argument("--max-tokens", type=int, default=2048)
     parser.add_argument("--quantization", default=None)
     parser.add_argument("--port", type=int, default=8080)
     args = parser.parse_args()
