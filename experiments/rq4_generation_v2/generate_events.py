@@ -76,7 +76,9 @@ def aggregate_generated_jsons(gen_root: str, schema: Dict[str, List[str]], out_c
     df = pd.DataFrame(rows)
     if not df.empty:
         df = df.sort_values(["FAMILY", "PARAMS_B", "LLM", "PTYPE", "FT", "REP"]).reset_index(drop=True)
-    df.to_csv(out_csv, index=False)
+    tmp_csv = f"{out_csv}.tmp.{os.getpid()}"
+    df.to_csv(tmp_csv, index=False)
+    os.replace(tmp_csv, out_csv)
     print(f"Aggregated {len(df)} scenarios into {out_csv} (invalid field values across all files: {invalid_total})")
     return df
 

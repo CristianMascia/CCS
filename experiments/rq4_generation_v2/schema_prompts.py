@@ -123,7 +123,6 @@ def build_generation_json_schema(schema: Dict[str, List[str]]) -> Dict[str, Any]
             "type": "array",
             "items": {"type": "string", "enum": allowed_vals},
             "minItems": min_items,
-            "uniqueItems": True,
         }
         required.append(group)
 
