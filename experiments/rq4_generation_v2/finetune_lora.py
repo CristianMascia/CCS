@@ -188,6 +188,7 @@ def finetune_one(
     eval_ds = split["test"].map(_to_prompt_completion, remove_columns=raw_ds.column_names, keep_in_memory=True)
 
     epoch_history = []
+    seen_epochs = set()
 
     class ExportEpochAdapterCallback(TrainerCallback):
         """Export a clean, vLLM-ready LoRA adapter folder (`epoch_1/`, `epoch_2/`, ...) at the end of every epoch."""
@@ -196,6 +197,9 @@ def finetune_one(
             if model is None or state.epoch is None:
                 return
             ep_num = int(round(state.epoch))
+            if ep_num in seen_epochs:
+                return
+            seen_epochs.add(ep_num)
             ep_dir = os.path.join(run_dir, f"epoch_{ep_num}")
             os.makedirs(ep_dir, exist_ok=True)
             model.save_pretrained(ep_dir)
